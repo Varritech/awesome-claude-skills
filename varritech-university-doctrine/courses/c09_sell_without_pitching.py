@@ -5,29 +5,29 @@
 #          discovery-first call scripts, change orders; c04_sales_outreach_comms.py
 
 COURSE = {
-    "slug": "sell-without-pitching",
-    "title": "Sell Without Pitching",
-    "subtitle": "Diagnose first, refuse unpaid spec work, price in three options, and get through procurement, MSAs and security review",
-    "category": "Business",
-    "badge": "Enterprise Track",
-    "badge_color": "purple",
-    "level": "Advanced",
-    "level_color": "purple",
-    "instructor": "Cristiano Varriale",
-    "initials": "CV",
-    "duration": "4h",
-    "price": None,
-    "cta_label": "Start Course",
-    "cta_color": "green",
-    "sort_order": 26,
-    "published": True,
+    'slug': 'sell-without-pitching',
+    'title': 'Sell Without Pitching',
+    'subtitle': 'Diagnose first, refuse unpaid spec work, price in three options, and get through procurement, MSAs and security review',
+    'category': 'Business',
+    'badge': 'Enterprise Track',
+    'badge_color': 'purple',
+    'level': 'Advanced',
+    'level_color': 'purple',
+    'instructor': 'Cristiano Varriale',
+    'initials': 'CV',
+    'duration': '4h',
+    'price': None,
+    'cta_label': 'Start Course',
+    'cta_color': 'green',
+    'sort_order': 26,
+    'published': True,
     "modules": [
         {
-            "title": "Module 1: Diagnose Before You Prescribe",
+            "title": 'Module 1: Diagnose Before You Prescribe',
             "lessons": [
                 {
-                    "title": "Why the pitch loses and the diagnosis wins",
-                    "duration": "14 min",
+                    "title": 'Why the pitch loses and the diagnosis wins',
+                    "duration": '14 min',
                     "body_md": """Blair Enns, in his Win Without Pitching Manifesto, argues that agencies lose their power the moment they present a solution before they have earned the right to. A pitch puts you in the position of a seller waiting to be judged. A diagnosis puts you in the position of an expert who is paid to find out what is wrong. This course follows his core ideas, described here in our own words, and shows how Varritech applies them to enterprise work.
 
 ## The two positions
@@ -78,8 +78,8 @@ The same principle shapes how Varritech sells from a menu of fixed products. The
 - Running the call without a defined next step.""",
                 },
                 {
-                    "title": "The diagnostic call, question by question",
-                    "duration": "16 min",
+                    "title": 'The diagnostic call, question by question',
+                    "duration": '16 min',
                     "body_md": """A diagnostic call is a structured conversation, not an interrogation. Each question has a job. This lesson gives you a working sequence that you can adapt to enterprise buyers, based on the discovery-first approach Varritech uses in its own call scripts and sales-trainer rubric.
 
 ## The sequence
@@ -130,8 +130,8 @@ The play-back also protects you in delivery. Varritech's own rule is to read the
 - Skipping the written summary.""",
                 },
                 {
-                    "title": "Reading the answers and choosing the next step",
-                    "duration": "15 min",
+                    "title": 'Reading the answers and choosing the next step',
+                    "duration": '15 min',
                     "body_md": """The diagnostic call ends with a decision: is this a fit, and what is the next step? Enns's idea is that the expert is willing to walk away, because a deal you should not take is a deal that costs you. This lesson turns the answers into a clear, honest decision.
 
 ## Qualify on five signals
@@ -179,64 +179,44 @@ Varritech also applies the principle to its qualification. Its sales guidance ro
 - Letting enthusiasm override a weak trigger.
 - A next step with no date.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "What is the main difference between the seller position and the expert position?",
-                                "options": [
-                                    "The expert charges less",
-                                    "The expert diagnoses and charges for thinking; the seller presents ideas to win the chance",
-                                    "The seller asks more questions",
-                                    "There is no difference"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "In Enns's framing, the expert earns the right to prescribe through diagnosis and does not give thinking away."
+                                "prompt": 'What is the main difference between the seller position and the expert position?',
+                                "options": ['The expert diagnoses and charges for thinking; the seller presents ideas to win the chance', 'The expert charges less', 'The seller asks more questions', 'There is no difference'],
+                                "correct_index": 0,
+                                "explanation": "In Enns's framing, the expert earns the right to prescribe through diagnosis and does not give thinking away.",
                             },
                             {
-                                "prompt": "Why ask money questions in ranges?",
-                                "options": [
-                                    "Ranges are easier for buyers to answer",
-                                    "Exact figures are illegal to ask",
-                                    "Ranges produce higher prices",
-                                    "It saves time"
-                                ],
-                                "correct_index": 0,
-                                "explanation": "A range is easier to give, so buyers stay open instead of guarded."
+                                "prompt": 'Why ask money questions in ranges?',
+                                "options": ['Exact figures are illegal to ask', 'Ranges are easier for buyers to answer', 'Ranges produce higher prices', 'It saves time'],
+                                "correct_index": 1,
+                                "explanation": 'A range is easier to give, so buyers stay open instead of guarded.',
                             },
                             {
                                 "prompt": "What is the purpose of the 1 to 10 commitment question followed by 'why not a lower number?'",
-                                "options": [
-                                    "To pressure the buyer into signing",
-                                    "To have the buyer argue for the change in their own words",
-                                    "To find out your price",
-                                    "To end the call quickly"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "When the buyer explains why the number is not lower, they sell themselves on solving the problem."
+                                "options": ['To pressure the buyer into signing', 'To find out your price', 'To have the buyer argue for the change in their own words', 'To end the call quickly'],
+                                "correct_index": 2,
+                                "explanation": 'When the buyer explains why the number is not lower, they sell themselves on solving the problem.',
                             },
                             {
-                                "prompt": "A prospect scores weak on trigger, access and budget. What should you do?",
-                                "options": [
-                                    "Send a proposal anyway",
-                                    "Decline or hold, say why, and set a date to revisit",
-                                    "Offer a large discount",
-                                    "Start unpaid sample work"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Walking away from a weak fit protects your time and the relationship."
-                            }
-                        ]
-                    }
-                }
-            ]
+                                "prompt": 'A prospect scores weak on trigger, access and budget. What should you do?',
+                                "options": ['Send a proposal anyway', 'Offer a large discount', 'Start unpaid sample work', 'Decline or hold, say why, and set a date to revisit'],
+                                "correct_index": 3,
+                                "explanation": 'Walking away from a weak fit protects your time and the relationship.',
+                            },
+                        ],
+                    },
+                },
+            ],
         },
         {
-            "title": "Module 2: Refuse Unpaid Spec Work",
+            "title": 'Module 2: Refuse Unpaid Spec Work',
             "lessons": [
                 {
-                    "title": "What unpaid spec work really costs",
-                    "duration": "14 min",
+                    "title": 'What unpaid spec work really costs',
+                    "duration": '14 min',
                     "body_md": """Spec work is any creative or strategic work done for a prospect before they have agreed to pay you. Blair Enns argues that it undermines the whole relationship: it tells the buyer your thinking has no price, it favours the biggest firm with the most unpaid hours, and it often feeds a decision the buyer has already made. This lesson sets out the cost in plain numbers and gives you the language to decline.
 
 ## The real cost
@@ -284,8 +264,8 @@ The principle extends to how Varritech handles requests for sample work during s
 - Writing a long decline email that invites argument.""",
                 },
                 {
-                    "title": "What to offer instead",
-                    "duration": "15 min",
+                    "title": 'What to offer instead',
+                    "duration": '15 min',
                     "body_md": """Refusing spec work is only half the job. You must give the buyer a way to reduce their risk without you working for nothing. There are several honest options, and each puts a price on your thinking.
 
 ## The alternatives
@@ -334,8 +314,8 @@ When a prospect asks for response-rate data that does not exist, the move is the
 - Estimating from convention instead of measured throughput.""",
                 },
                 {
-                    "title": "Handling the RFP and the competitive pitch",
-                    "duration": "15 min",
+                    "title": 'Handling the RFP and the competitive pitch',
+                    "duration": '15 min',
                     "body_md": """The hardest test of this discipline is a formal request for proposal. The buyer sends a long document, a deadline and often a competing set of firms. Refusing to participate can feel like refusing business. This lesson gives a rule for deciding, and a way to respond that protects your time.
 
 ## Decide whether to respond
@@ -383,64 +363,44 @@ When a proposal is written, Varritech's standing mechanics apply: the offer has 
 - Never asking whether finalists are paid.
 - Not tracking hours, so no one sees the cost.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Why does Varritech not write bespoke proposals per prospect?",
-                                "options": [
-                                    "It cannot write them",
-                                    "Bespoke proposals are unpaid scoping that hands the buyer new terms to negotiate",
-                                    "Buyers dislike documents",
-                                    "Proposals are illegal"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Fixed, menu-based offers are already scoped and priced, so bespoke documents add cost and negotiation room."
+                                "prompt": 'Why does Varritech not write bespoke proposals per prospect?',
+                                "options": ['Bespoke proposals are unpaid scoping that hands the buyer new terms to negotiate', 'It cannot write them', 'Buyers dislike documents', 'Proposals are illegal'],
+                                "correct_index": 0,
+                                "explanation": 'Fixed, menu-based offers are already scoped and priced, so bespoke documents add cost and negotiation room.',
                             },
                             {
-                                "prompt": "What should accompany a decline of spec work?",
-                                "options": [
-                                    "A long explanation of your values",
-                                    "A paid alternative, such as a diagnostic or a capped first phase",
-                                    "A smaller piece of spec work",
-                                    "Nothing"
-                                ],
+                                "prompt": 'What should accompany a decline of spec work?',
+                                "options": ['A long explanation of your values', 'A paid alternative, such as a diagnostic or a capped first phase', 'A smaller piece of spec work', 'Nothing'],
                                 "correct_index": 1,
-                                "explanation": "The buyer needs a way to reduce risk. A paid first step provides it without unpaid work."
+                                "explanation": 'The buyer needs a way to reduce risk. A paid first step provides it without unpaid work.',
                             },
                             {
-                                "prompt": "Which type of request does the enterprise research suggest answering?",
-                                "options": [
-                                    "Blind bids against an incumbent",
-                                    "Requests for information and sources-sought notices where you can shape the work",
-                                    "Every request, to keep pipeline full",
-                                    "Only those with the biggest budget"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Where you can shape requirements the odds improve. Blind bids against an incumbent rarely pay."
+                                "prompt": 'Which type of request does the enterprise research suggest answering?',
+                                "options": ['Blind bids against an incumbent', 'Every request, to keep pipeline full', 'Requests for information and sources-sought notices where you can shape the work', 'Only those with the biggest budget'],
+                                "correct_index": 2,
+                                "explanation": 'Where you can shape requirements the odds improve. Blind bids against an incumbent rarely pay.',
                             },
                             {
-                                "prompt": "What must be true about the dates on a proposal price ladder?",
-                                "options": [
-                                    "They can be extended quietly",
-                                    "They must be real, shown to the client and not faked",
-                                    "They should hide the final date",
-                                    "They are based on demand"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A schedule is only legitimate when the steps really happen as shown."
-                            }
-                        ]
-                    }
-                }
-            ]
+                                "prompt": 'What must be true about the dates on a proposal price ladder?',
+                                "options": ['They can be extended quietly', 'They should hide the final date', 'They are based on demand', 'They must be real, shown to the client and not faked'],
+                                "correct_index": 3,
+                                "explanation": 'A schedule is only legitimate when the steps really happen as shown.',
+                            },
+                        ],
+                    },
+                },
+            ],
         },
         {
-            "title": "Module 3: Three-Option Pricing",
+            "title": 'Module 3: Three-Option Pricing',
             "lessons": [
                 {
-                    "title": "Build three options the buyer can choose between",
-                    "duration": "15 min",
+                    "title": 'Build three options the buyer can choose between',
+                    "duration": '15 min',
                     "body_md": """In Pricing Creativity, Blair Enns describes presenting a buyer with three options, so that the question changes from "will we hire them" to "which option fits us." The idea is simple, and it works best when the options are real. This lesson shows how to build them.
 
 ## The three options
@@ -489,8 +449,8 @@ Varritech's measurement habit helps here too. When it sizes a brief, it prices f
 - Using your own jargon for option names.""",
                 },
                 {
-                    "title": "Present the options without discounting",
-                    "duration": "15 min",
+                    "title": 'Present the options without discounting',
+                    "duration": '15 min',
                     "body_md": """The presentation matters as much as the structure. A well-built set of options can still collapse into a discount conversation if you present it badly. This lesson covers how to show prices, how to answer pushback and how to keep your price intact.
 
 ## Presenting the options
@@ -538,64 +498,44 @@ The sales guidance in Varritech's trainer rubric adds a written-comms rule: no h
 - Offering a custom option the same day.
 - Running a price ladder you do not honour.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Which option do you want the buyer to choose in a three-option set?",
-                                "options": [
-                                    "The cheapest",
-                                    "The recommended middle option",
-                                    "The most expensive",
-                                    "Whichever they say first"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "The middle option is built to fit the diagnosed goal. The other two help the buyer judge it."
+                                "prompt": 'Which option do you want the buyer to choose in a three-option set?',
+                                "options": ['The recommended middle option', 'The cheapest', 'The most expensive', 'Whichever they say first'],
+                                "correct_index": 0,
+                                "explanation": 'The middle option is built to fit the diagnosed goal. The other two help the buyer judge it.',
                             },
                             {
-                                "prompt": "A buyer asks for a lower price. What should you change first?",
-                                "options": [
-                                    "The price",
-                                    "The scope, for example by moving to the foundation option",
-                                    "Your team",
-                                    "The diagnosis"
-                                ],
+                                "prompt": 'A buyer asks for a lower price. What should you change first?',
+                                "options": ['The price', 'The scope, for example by moving to the foundation option', 'Your team', 'The diagnosis'],
                                 "correct_index": 1,
-                                "explanation": "Changing scope keeps price tied to value. Cutting price alone teaches the buyer the price was soft."
+                                "explanation": 'Changing scope keeps price tied to value. Cutting price alone teaches the buyer the price was soft.',
                             },
                             {
-                                "prompt": "Why should all options list inclusions in the same format?",
-                                "options": [
-                                    "It looks neater",
-                                    "So the buyer compares scope and price, not trust or presentation",
-                                    "It shortens the document",
-                                    "It is legally required"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A like-for-like format makes comparison fair and keeps the decision on fit."
+                                "prompt": 'Why should all options list inclusions in the same format?',
+                                "options": ['It looks neater', 'It shortens the document', 'So the buyer compares scope and price, not trust or presentation', 'It is legally required'],
+                                "correct_index": 2,
+                                "explanation": 'A like-for-like format makes comparison fair and keeps the decision on fit.',
                             },
                             {
-                                "prompt": "What should you do right after stating the price?",
-                                "options": [
-                                    "Offer a discount",
-                                    "Stop and let the buyer respond",
-                                    "Explain why it is high",
-                                    "Change the subject"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A pause lets the buyer think and keeps you from negotiating against yourself."
-                            }
-                        ]
-                    }
-                }
-            ]
+                                "prompt": 'What should you do right after stating the price?',
+                                "options": ['Offer a discount', 'Explain why it is high', 'Change the subject', 'Stop and let the buyer respond'],
+                                "correct_index": 3,
+                                "explanation": 'A pause lets the buyer think and keeps you from negotiating against yourself.',
+                            },
+                        ],
+                    },
+                },
+            ],
         },
         {
-            "title": "Module 4: Value Pricing and Fixed Fees",
+            "title": 'Module 4: Value Pricing and Fixed Fees',
             "lessons": [
                 {
-                    "title": "Price against value, not hours",
-                    "duration": "15 min",
+                    "title": 'Price against value, not hours',
+                    "duration": '15 min',
                     "body_md": """Selling hours rewards slowness and punishes skill. Enns argues that the price of expert work should reflect the value to the buyer, and that the conversation about value happens before the conversation about price. This lesson shows how to hold that conversation without making up numbers.
 
 ## Three ways to price
@@ -644,8 +584,8 @@ A related rule applies to quotes in chat. Every ask gets its parts and hours in 
 - Hiding the value conversation from the economic buyer.""",
                 },
                 {
-                    "title": "Fixed fees, caps, scope locks and change orders",
-                    "duration": "16 min",
+                    "title": 'Fixed fees, caps, scope locks and change orders',
+                    "duration": '16 min',
                     "body_md": """A fixed fee only works when scope is fixed. Enterprise clients like certainty, and agencies lose money when scope drifts. The answer is a cap on price, a lock on scope and a clear path for changes. This lesson gives you the mechanics.
 
 ## The four mechanics
@@ -690,64 +630,44 @@ The records add a second rule: read the operative agreement before planning a ph
 - Planning from the board instead of the agreement.
 - No place to park version two ideas.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "What should set the price in a value-based approach?",
-                                "options": [
-                                    "Your hourly rate multiplied by estimated hours",
-                                    "A fraction of what the result is worth to the buyer, in their stated words",
-                                    "Your competitor's price",
-                                    "The buyer's total budget"
-                                ],
+                                "prompt": 'What should set the price in a value-based approach?',
+                                "options": ['A fraction of what the result is worth to the buyer, in their stated words', 'Your hourly rate multiplied by estimated hours', "Your competitor's price", "The buyer's total budget"],
+                                "correct_index": 0,
+                                "explanation": "Value pricing starts from the buyer's own figures. Hours are only a cost check.",
+                            },
+                            {
+                                "prompt": 'What does a not-to-exceed quote promise?',
+                                "options": ['The work will be cheap', 'Delivery is capped at the quoted price even if the work takes longer', 'Unlimited changes', 'A discount for early payment'],
                                 "correct_index": 1,
-                                "explanation": "Value pricing starts from the buyer's own figures. Hours are only a cost check."
+                                "explanation": 'A cap protects the buyer from overrun and pairs with a scope lock that protects you.',
                             },
                             {
-                                "prompt": "What does a not-to-exceed quote promise?",
-                                "options": [
-                                    "The work will be cheap",
-                                    "Delivery is capped at the quoted price even if the work takes longer",
-                                    "Unlimited changes",
-                                    "A discount for early payment"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A cap protects the buyer from overrun and pairs with a scope lock that protects you."
-                            },
-                            {
-                                "prompt": "A client asks for a feature outside locked scope. What is the right route?",
-                                "options": [
-                                    "Add it quietly",
-                                    "Refuse without a reason",
-                                    "Quote it as a change order, or save it for version two",
-                                    "Reduce another feature without telling them"
-                                ],
+                                "prompt": 'A client asks for a feature outside locked scope. What is the right route?',
+                                "options": ['Add it quietly', 'Refuse without a reason', 'Quote it as a change order, or save it for version two', 'Reduce another feature without telling them'],
                                 "correct_index": 2,
-                                "explanation": "Both options keep the original commitment intact and make the effect on date and price visible."
+                                "explanation": 'Both options keep the original commitment intact and make the effect on date and price visible.',
                             },
                             {
-                                "prompt": "Which document defines scope when the board and the agreement disagree?",
-                                "options": [
-                                    "The board",
-                                    "The latest chat message",
-                                    "The signed agreement",
-                                    "Your memory"
-                                ],
-                                "correct_index": 2,
-                                "explanation": "The board is derived from the sale and can drift. The agreement is the source."
-                            }
-                        ]
-                    }
-                }
-            ]
+                                "prompt": 'Which document defines scope when the board and the agreement disagree?',
+                                "options": ['The board', 'The latest chat message', 'Your memory', 'The signed agreement'],
+                                "correct_index": 3,
+                                "explanation": 'The board is derived from the sale and can drift. The agreement is the source.',
+                            },
+                        ],
+                    },
+                },
+            ],
         },
         {
-            "title": "Module 5: Procurement, MSAs, SOWs and Security Questionnaires",
+            "title": 'Module 5: Procurement, MSAs, SOWs and Security Questionnaires',
             "lessons": [
                 {
-                    "title": "The procurement path and what it needs from you",
-                    "duration": "15 min",
+                    "title": 'The procurement path and what it needs from you',
+                    "duration": '15 min',
                     "body_md": """Winning the champion is not winning the account. After the buyer says yes, an enterprise purchase usually passes through procurement, security review and legal before work can start. Small vendors often lose here, not at the pitch. Few agency programs teach this stage, which is why it is a real advantage to know it.
 
 ## The usual path
@@ -796,8 +716,8 @@ The enterprise research notes that one small-vendor failure point is the securit
 - Treating procurement as an enemy. They want to approve a safe vendor.""",
                 },
                 {
-                    "title": "MSAs and SOWs: who owns what",
-                    "duration": "16 min",
+                    "title": 'MSAs and SOWs: who owns what',
+                    "duration": '16 min',
                     "body_md": """Enterprise contracts usually come in two layers. A master services agreement (MSA) holds the standing terms: confidentiality, liability, intellectual property, payment, termination. A statement of work (SOW) holds the specific project: scope, deliverables, schedule and price. Keeping them separate lets you sign once and add work under it.
 
 ## The two documents
@@ -843,8 +763,8 @@ The case-study permission clause was drafted as a clause that overrides the usua
 - Letting the contract versions drift apart.""",
                 },
                 {
-                    "title": "Security questionnaires and vendor reviews",
-                    "duration": "16 min",
+                    "title": 'Security questionnaires and vendor reviews',
+                    "duration": '16 min',
                     "body_md": """Many enterprise buyers send a security questionnaire before any contract is signed. It can run to dozens or hundreds of questions about data, access, staff and incident response. A small agency can pass these. The difference is preparation: you answer from a standing document, not from scratch each time.
 
 ## What reviewers want to know
@@ -891,57 +811,37 @@ A further rule from Varritech's records is to avoid describing a dashboard or sy
 - Leaving offboarding out of the access policy.
 - Waiting for the questionnaire before you prepare.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "What is the difference between an MSA and a SOW?",
-                                "options": [
-                                    "The MSA holds standing terms; the SOW holds the specific project scope, deliverables and price",
-                                    "They are the same document",
-                                    "The SOW holds standing terms; the MSA holds project scope",
-                                    "The MSA is only for government work"
-                                ],
+                                "prompt": 'What is the difference between an MSA and a SOW?',
+                                "options": ['The MSA holds standing terms; the SOW holds the specific project scope, deliverables and price', 'They are the same document', 'The SOW holds standing terms; the MSA holds project scope', 'The MSA is only for government work'],
                                 "correct_index": 0,
-                                "explanation": "Separating them lets you sign once and add projects under the same terms."
+                                "explanation": 'Separating them lets you sign once and add projects under the same terms.',
                             },
                             {
-                                "prompt": "When should you ask about the vendor onboarding process?",
-                                "options": [
-                                    "After the contract is signed",
-                                    "Early, on the first call: what happens after you say yes",
-                                    "Never; procurement will tell you",
-                                    "Only if the buyer asks"
-                                ],
+                                "prompt": 'When should you ask about the vendor onboarding process?',
+                                "options": ['After the contract is signed', 'Early, on the first call: what happens after you say yes', 'Never; procurement will tell you', 'Only if the buyer asks'],
                                 "correct_index": 1,
-                                "explanation": "Early knowledge lets you prepare the vendor pack and avoid delay."
+                                "explanation": 'Early knowledge lets you prepare the vendor pack and avoid delay.',
                             },
                             {
-                                "prompt": "What is the best way to handle a security questionnaire?",
-                                "options": [
-                                    "Answer each one from scratch",
-                                    "Answer from a maintained answer bank and be honest about gaps",
-                                    "Claim a certification to speed approval",
-                                    "Ignore questions you cannot answer"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A maintained bank saves time and honesty about gaps protects your credibility."
+                                "prompt": 'What is the best way to handle a security questionnaire?',
+                                "options": ['Answer each one from scratch', 'Claim a certification to speed approval', 'Answer from a maintained answer bank and be honest about gaps', 'Ignore questions you cannot answer'],
+                                "correct_index": 2,
+                                "explanation": 'A maintained bank saves time and honesty about gaps protects your credibility.',
                             },
                             {
                                 "prompt": "What should a SOW's scope section contain?",
-                                "options": [
-                                    "Every deliverable from the accepted proposal and nothing else",
-                                    "Only the three most important deliverables",
-                                    "A copy of another client's scope",
-                                    "General promises with no list"
-                                ],
-                                "correct_index": 0,
-                                "explanation": "A complete, specific list prevents scope disputes later."
-                            }
-                        ]
-                    }
-                }
-            ]
-        }
+                                "options": ['Only the three most important deliverables', "A copy of another client's scope", 'General promises with no list', 'Every deliverable from the accepted proposal and nothing else'],
+                                "correct_index": 3,
+                                "explanation": 'A complete, specific list prevents scope disputes later.',
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
     ],
 }

@@ -5,33 +5,31 @@
 #          service-agreement-builder, memory (contractor agreements, AP inbox, hours bank,
 #          every charge saves the payment method, retainer billing)
 
-
-def _L(title, duration, body_md, quiz=None):
-    d = {"title": title, "duration": duration, "body_md": body_md}
-    if quiz:
-        d["quiz"] = {"title": "Knowledge Check", "pass_pct": 70, "questions": quiz}
-    return d
-
-
-_QN = [0]
-
-
-def _Q(prompt, options, correct_index, explanation):
-    k = (_QN[0] * 3 + 2) % 4
-    _QN[0] += 1
-    options = options[k:] + options[:k]
-    correct_index = (correct_index - k) % 4
-    return {
-        "prompt": prompt,
-        "options": options,
-        "correct_index": correct_index,
-        "explanation": explanation,
-    }
-
-
-# ---------------------------------------------------------------- Module 1
-
-M1_L1 = """An enterprise agency rarely runs on employees alone. You need specialists for a quarter, a timezone, or a single build. Contractors give you that flexibility. They also give you legal and security risk if you set them up carelessly.
+COURSE = {
+    'slug': 'run-the-agency',
+    'title': 'Run the Agency',
+    'subtitle': 'Contractors and seats, hours banks, margins, cash basis finance, and billing and collections for an enterprise agency',
+    'category': 'Business',
+    'badge': 'Enterprise Track',
+    'badge_color': 'purple',
+    'level': 'Advanced',
+    'level_color': 'purple',
+    'instructor': 'Cristiano Varriale',
+    'initials': 'CV',
+    'duration': '3h',
+    'price': None,
+    'cta_label': 'Start Course',
+    'cta_color': 'green',
+    'sort_order': 30,
+    'published': True,
+    "modules": [
+        {
+            "title": 'Module 1: Contractors and Seats',
+            "lessons": [
+                {
+                    "title": 'The contractor agreement',
+                    "duration": '13 min',
+                    "body_md": """An enterprise agency rarely runs on employees alone. You need specialists for a quarter, a timezone, or a single build. Contractors give you that flexibility. They also give you legal and security risk if you set them up carelessly.
 
 This lesson covers the agreement. The next two cover access and payment.
 
@@ -92,9 +90,12 @@ Large clients ask about subcontractors. They want to know who touches their data
 - Setting no weekly cap.
 - Editing the PDF without updating the source.
 - Sending a draft to sign with empty effective dates.
-"""
-
-M1_L2 = """An enterprise client's data is on your machines. A contractor who works on it needs access, and you need to limit what that access reaches. This lesson shows the pattern Varritech uses to give an engineer a real working seat without exposing the founder's files.
+""",
+                },
+                {
+                    "title": 'A safe working seat for a contractor',
+                    "duration": '13 min',
+                    "body_md": """An enterprise client's data is on your machines. A contractor who works on it needs access, and you need to limit what that access reaches. This lesson shows the pattern Varritech uses to give an engineer a real working seat without exposing the founder's files.
 
 ## The principle
 
@@ -139,9 +140,12 @@ One snag appeared with source control. A fine grained access token lists an orga
 - Opening the whole private network to one person.
 - Never testing the lock from the contractor's side.
 - Checking access once and never again after a reboot.
-"""
-
-M1_L3 = """Contractors who are paid late or confusingly leave. Contractors who are paid through your personal inbox create a mess. This lesson sets a payment path that scales.
+""",
+                },
+                {
+                    "title": 'Paying contractors on a clear path',
+                    "duration": '12 min',
+                    "body_md": """Contractors who are paid late or confusingly leave. Contractors who are paid through your personal inbox create a mess. This lesson sets a payment path that scales.
 
 ## One inbox, one path
 
@@ -202,26 +206,47 @@ A client with a long engagement needs the same people month after month. Reliabl
 - Mixing owner draws with contractor cost.
 - Leaving the billed entity unspecified.
 - Paying late and apologizing instead of fixing the process.
-"""
-
-M1_L3_QUIZ = [
-    _Q("Why does a contractor agreement need a weekly hours cap?",
-       ["It is required by Delaware law", "It keeps cost from running away even with a trusted person", "It lowers the hourly rate", "It replaces the invoice"],
-       1, "Varritech's agreements set a weekly maximum so spend stays predictable."),
-    _Q("You lock the owner's home folder before adding a contractor user. Why?",
-       ["New users join a shared group that may read the owner's files and secrets", "It speeds up the machine", "It is required by the signing tool", "It makes backups smaller"],
-       0, "On macOS new users join a shared group, and a group readable home exposes configuration. Lock first, then verify Permission denied."),
-    _Q("Where do Varritech's contractor invoices go?",
-       ["The founder's inbox", "The shared support mailbox", "The accounts payable inbox that processes payment", "The client"],
-       2, "All team invoices go to the bank's AP inbox, never a personal mailbox."),
-    _Q("A contractor agreement still has a blank commission percentage. What is the problem?",
-       ["Nothing, it can be filled in later", "A clause with no number cannot be enforced, and the signing tool may have no field to capture it", "The contract becomes employment", "It voids the non solicit"],
-       1, "Blanks mean undecided terms. Check the tool can capture every term before sending."),
-]
-
-# ---------------------------------------------------------------- Module 2
-
-M2_L1 = """An enterprise client wants a predictable monthly cost and a team that is always available. You want your hours protected from endless requests. An hours bank serves both, if the rules are plain.
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": 'Why does a contractor agreement need a weekly hours cap?',
+                                "options": ['It keeps cost from running away even with a trusted person', 'It lowers the hourly rate', 'It replaces the invoice', 'It is required by Delaware law'],
+                                "correct_index": 0,
+                                "explanation": "Varritech's agreements set a weekly maximum so spend stays predictable.",
+                            },
+                            {
+                                "prompt": "You lock the owner's home folder before adding a contractor user. Why?",
+                                "options": ['It speeds up the machine', "New users join a shared group that may read the owner's files and secrets", 'It is required by the signing tool', 'It makes backups smaller'],
+                                "correct_index": 1,
+                                "explanation": 'On macOS new users join a shared group, and a group readable home exposes configuration. Lock first, then verify Permission denied.',
+                            },
+                            {
+                                "prompt": "Where do Varritech's contractor invoices go?",
+                                "options": ["The founder's inbox", 'The shared support mailbox', 'The accounts payable inbox that processes payment', 'The client'],
+                                "correct_index": 2,
+                                "explanation": "All team invoices go to the bank's AP inbox, never a personal mailbox.",
+                            },
+                            {
+                                "prompt": 'A contractor agreement still has a blank commission percentage. What is the problem?',
+                                "options": ['It voids the non solicit', 'Nothing, it can be filled in later', 'The contract becomes employment', 'A clause with no number cannot be enforced, and the signing tool may have no field to capture it'],
+                                "correct_index": 3,
+                                "explanation": 'Blanks mean undecided terms. Check the tool can capture every term before sending.',
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
+        {
+            "title": 'Module 2: Hours Banks',
+            "lessons": [
+                {
+                    "title": 'Design the bank and its rules',
+                    "duration": '13 min',
+                    "body_md": """An enterprise client wants a predictable monthly cost and a team that is always available. You want your hours protected from endless requests. An hours bank serves both, if the rules are plain.
 
 ## What an hours bank is
 
@@ -276,9 +301,12 @@ Start the bank on a chosen date, not on the first day of the contract. That keep
 - Billing tickets that are not delivered.
 - Starting the bank so far back that it shows old overage.
 - Giving the client no view and expecting trust.
-"""
-
-M2_L2 = """Hours banks fail quietly. The work runs past the hours, nobody bills the overage, and a year later the effective rate has collapsed. This lesson shows how to catch it, and what to do when you already missed it.
+""",
+                },
+                {
+                    "title": 'Catch drift and handle overage',
+                    "duration": '13 min',
+                    "body_md": """Hours banks fail quietly. The work runs past the hours, nobody bills the overage, and a year later the effective rate has collapsed. This lesson shows how to catch it, and what to do when you already missed it.
 
 ## What drift looks like
 
@@ -333,26 +361,47 @@ If a client's bank is used up by the 20th, the dashboard shows it. The client ta
 - Back billing months without the owner's decision.
 - Using estimates instead of delivered work.
 - Treating a repeat overage client as a problem and not a sale.
-"""
-
-M2_L2_QUIZ = [
-    _Q("What does 'no rollover' protect you from?",
-       ["Late payment", "A client banking months of hours and demanding a whole project in one week", "Currency swings", "Contractor churn"],
-       1, "Unused hours expire each month so the bank cannot become a large liability."),
-    _Q("A client pays $2,590 for a bank of 40 hours and you work 80 hours. About what is the effective hourly rate?",
-       ["$64.75", "$50.00", "$32.38", "$17.56"],
-       2, "$2,590 divided by 80 hours is about $32.38 an hour."),
-    _Q("The agreement prints one overage rate but the client actually pays another. What should you do?",
-       ["Nothing", "Write the rate the client truly pays or amend the document", "Charge the higher rate later", "Hide the rate"],
-       1, "A mismatch between the paper and practice is a quiet source of disputes."),
-    _Q("You discover months of unbilled overage. Who decides what happens next?",
-       ["The newest team member", "The client", "The owner, who decides whether to surface or bill the past", "The bank"],
-       2, "Flag missed months to the owner. Do not back bill on your own."),
-]
-
-# ---------------------------------------------------------------- Module 3
-
-M3_L1 = """Revenue is not the number that tells you whether the agency is healthy. Margin is. This lesson shows how to separate the costs of delivering work from the costs of running the company, so you can see a gross margin that means something.
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": "What does 'no rollover' protect you from?",
+                                "options": ['A client banking months of hours and demanding a whole project in one week', 'Currency swings', 'Contractor churn', 'Late payment'],
+                                "correct_index": 0,
+                                "explanation": 'Unused hours expire each month so the bank cannot become a large liability.',
+                            },
+                            {
+                                "prompt": 'A client pays $2,590 for a bank of 40 hours and you work 80 hours. About what is the effective hourly rate?',
+                                "options": ['$50.00', '$32.38', '$17.56', '$64.75'],
+                                "correct_index": 1,
+                                "explanation": '$2,590 divided by 80 hours is about $32.38 an hour.',
+                            },
+                            {
+                                "prompt": 'The agreement prints one overage rate but the client actually pays another. What should you do?',
+                                "options": ['Nothing', 'Charge the higher rate later', 'Write the rate the client truly pays or amend the document', 'Hide the rate'],
+                                "correct_index": 2,
+                                "explanation": 'A mismatch between the paper and practice is a quiet source of disputes.',
+                            },
+                            {
+                                "prompt": 'You discover months of unbilled overage. Who decides what happens next?',
+                                "options": ['The bank', 'The newest team member', 'The client', 'The owner, who decides whether to surface or bill the past'],
+                                "correct_index": 3,
+                                "explanation": 'Flag missed months to the owner. Do not back bill on your own.',
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
+        {
+            "title": 'Module 3: Margins',
+            "lessons": [
+                {
+                    "title": 'Cost of delivery and gross margin',
+                    "duration": '13 min',
+                    "body_md": """Revenue is not the number that tells you whether the agency is healthy. Margin is. This lesson shows how to separate the costs of delivering work from the costs of running the company, so you can see a gross margin that means something.
 
 ## Two kinds of cost
 
@@ -402,9 +451,12 @@ You have a client paying $5,000 a month. Two contractors spend 30 and 20 hours o
 - Ignoring a partner revenue share until it hits one big month.
 - Leaving owner draws in operating cost, then reporting a loss.
 - Looking at one month and ignoring the trend.
-"""
-
-M3_L2 = """You can only protect margin if you know what an hour costs and what the client pays per hour. This lesson turns the bank and the cost of delivery into pricing rules for enterprise work.
+""",
+                },
+                {
+                    "title": 'Price per hour and pricing rules',
+                    "duration": '12 min',
+                    "body_md": """You can only protect margin if you know what an hour costs and what the client pays per hour. This lesson turns the bank and the cost of delivery into pricing rules for enterprise work.
 
 ## The three numbers
 
@@ -461,9 +513,12 @@ Keep a current rate and a "honored" earlier rate for clients who joined under ol
 - Forgetting the founder's hours.
 - Letting honored rates multiply with no list.
 - Never comparing estimate to actual.
-"""
-
-M3_L3 = """A margin number is only useful if the books behind it are right. Most agencies have no bookkeeping software in the early years. They have a bank and a payment processor. That is enough, if you build the statements carefully. This lesson covers what to look for in the margin review.
+""",
+                },
+                {
+                    "title": 'The monthly margin review',
+                    "duration": '12 min',
+                    "body_md": """A margin number is only useful if the books behind it are right. Most agencies have no bookkeeping software in the early years. They have a bank and a payment processor. That is enough, if you build the statements carefully. This lesson covers what to look for in the margin review.
 
 ## A monthly margin review
 
@@ -520,26 +575,47 @@ Without the review you might have raised prices or cut a contractor. The review 
 - Fixing a one off with a permanent price change.
 - Skipping the review in a busy month.
 - Reviewing margin only at year end.
-"""
-
-M3_L3_QUIZ = [
-    _Q("Which costs belong in cost of delivery?",
-       ["Ads and cloud hosting", "Contractors and partner revenue share", "Owner draws", "Bank fees"],
-       1, "Cost of delivery moves with client work. Contractors, revenue share and freelance marketplaces belong there."),
-    _Q("An example agency has revenue of $100K and cost of delivery of $35K. What is its gross margin?",
-       ["35%", "50%", "65%", "90%"],
-       2, "($100K minus $35K) divided by $100K is 65%."),
-    _Q("Why remove internal transfers like a card bill paid from checking?",
-       ["They are tax deductible", "They appear on both accounts and double count the spend", "They are always refunds", "They are fees"],
-       1, "A payment between your own accounts is not an expense. Counting it twice doubles the total."),
-    _Q("Margin dropped eight points. Contractor cost and revenue are flat, and a one time partner share jumped. What is the right response?",
-       ["Raise prices at once", "Cut a contractor", "Note it as a one off after checking the agreement", "Ignore it forever"],
-       2, "A review shows the cause so you do not make a permanent change for a one time item."),
-]
-
-# ---------------------------------------------------------------- Module 4
-
-M4_L1 = """A lender, an investor or an enterprise procurement team may ask for financial statements. Most small agencies have no accounting software. They have a bank and a payment processor. Cash basis statements built from those two sources are accurate and defensible, as long as you state the basis.
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": 'Which costs belong in cost of delivery?',
+                                "options": ['Contractors and partner revenue share', 'Owner draws', 'Bank fees', 'Ads and cloud hosting'],
+                                "correct_index": 0,
+                                "explanation": 'Cost of delivery moves with client work. Contractors, revenue share and freelance marketplaces belong there.',
+                            },
+                            {
+                                "prompt": 'An example agency has revenue of $100K and cost of delivery of $35K. What is its gross margin?',
+                                "options": ['50%', '65%', '90%', '35%'],
+                                "correct_index": 1,
+                                "explanation": '($100K minus $35K) divided by $100K is 65%.',
+                            },
+                            {
+                                "prompt": 'Why remove internal transfers like a card bill paid from checking?',
+                                "options": ['They are tax deductible', 'They are always refunds', 'They appear on both accounts and double count the spend', 'They are fees'],
+                                "correct_index": 2,
+                                "explanation": 'A payment between your own accounts is not an expense. Counting it twice doubles the total.',
+                            },
+                            {
+                                "prompt": 'Margin dropped eight points. Contractor cost and revenue are flat, and a one time partner share jumped. What is the right response?',
+                                "options": ['Ignore it forever', 'Raise prices at once', 'Cut a contractor', 'Note it as a one off after checking the agreement'],
+                                "correct_index": 3,
+                                "explanation": 'A review shows the cause so you do not make a permanent change for a one time item.',
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
+        {
+            "title": 'Module 4: Cash Basis Finance',
+            "lessons": [
+                {
+                    "title": 'Statements from a bank and a processor',
+                    "duration": '13 min',
+                    "body_md": """A lender, an investor or an enterprise procurement team may ask for financial statements. Most small agencies have no accounting software. They have a bank and a payment processor. Cash basis statements built from those two sources are accurate and defensible, as long as you state the basis.
 
 ## Cash basis in one line
 
@@ -594,9 +670,12 @@ On the first run, the processor showed a payout that left the processor in one m
 - Writing formulas that a parser cannot read.
 - Claiming 24 months when you have 15.
 - Leaving out the notes sheet.
-"""
-
-M4_L2 = """The best cash basis work fails on small data problems. This lesson is a field guide to the ones that cost the most time, and how to handle each.
+""",
+                },
+                {
+                    "title": 'Data traps and how to handle them',
+                    "duration": '12 min',
+                    "body_md": """The best cash basis work fails on small data problems. This lesson is a field guide to the ones that cost the most time, and how to handle each.
 
 ## Problems and fixes
 
@@ -650,9 +729,12 @@ Owner contributions are equity. Owner draws are equity. A transfer to the founde
 - Booking an owner draw as a contractor.
 - Not printing unmatched vendors.
 - Re pulling the bank for every question.
-"""
-
-M4_L3 = """You now have the statements. This lesson turns them into a monthly rhythm the owner can run in an hour, and a short answer for the enterprise client who asks for proof of stability.
+""",
+                },
+                {
+                    "title": 'The monthly close and the procurement pack',
+                    "duration": '12 min',
+                    "body_md": """You now have the statements. This lesson turns them into a monthly rhythm the owner can run in an hour, and a short answer for the enterprise client who asks for proof of stability.
 
 ## The monthly close
 
@@ -709,26 +791,47 @@ On the 3rd of each month you run the pull, tie it, and read the margin. You see 
 - Hiding gaps in the period.
 - Skipping the three written actions.
 - Sending statements with no basis note.
-"""
-
-M4_L3_QUIZ = [
-    _Q("Which entry is needed so month ends tie when a payout is in flight?",
-       ["Owner draws", "Payouts in transit", "Refunds", "Failed transactions"],
-       1, "Cumulative processor payouts minus cumulative bank receipts from the processor is the missing balance sheet line."),
-    _Q("A lender asks for two years of statements and you have 15 months. What do you do?",
-       ["Estimate the other nine", "Provide 15 months and state that clearly in the notes", "Refuse to share", "Use last year's numbers"],
-       1, "Never pad. State the period that exists."),
-    _Q("Why drop failed transactions but keep and note pending ones?",
-       ["Failed transactions never moved money, pending ones may still land", "Pending ones are always refunds", "Failed ones are tax deductible", "It is a bank rule"],
-       0, "Failed rows are spend that never happened. Pending rows are real but small, so note them."),
-    _Q("A transfer goes to the founder's personal name. How is it booked?",
-       ["Contractor cost", "Operating cost", "Owner draw in equity", "Cost of delivery"],
-       2, "Owner draws are equity and sit on their own line."),
-]
-
-# ---------------------------------------------------------------- Module 5
-
-M5_L1 = """A retainer is only as good as its collection. Enterprise clients pay on their own schedule, and a loose process leaves money waiting for months. This lesson sets up retainer billing that runs with little effort.
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": 'Which entry is needed so month ends tie when a payout is in flight?',
+                                "options": ['Payouts in transit', 'Refunds', 'Failed transactions', 'Owner draws'],
+                                "correct_index": 0,
+                                "explanation": 'Cumulative processor payouts minus cumulative bank receipts from the processor is the missing balance sheet line.',
+                            },
+                            {
+                                "prompt": 'A lender asks for two years of statements and you have 15 months. What do you do?',
+                                "options": ['Refuse to share', 'Provide 15 months and state that clearly in the notes', "Use last year's numbers", 'Estimate the other nine'],
+                                "correct_index": 1,
+                                "explanation": 'Never pad. State the period that exists.',
+                            },
+                            {
+                                "prompt": 'Why drop failed transactions but keep and note pending ones?',
+                                "options": ['Pending ones are always refunds', 'Failed ones are tax deductible', 'Failed transactions never moved money, pending ones may still land', 'It is a bank rule'],
+                                "correct_index": 2,
+                                "explanation": 'Failed rows are spend that never happened. Pending rows are real but small, so note them.',
+                            },
+                            {
+                                "prompt": "A transfer goes to the founder's personal name. How is it booked?",
+                                "options": ['Cost of delivery', 'Contractor cost', 'Operating cost', 'Owner draw in equity'],
+                                "correct_index": 3,
+                                "explanation": 'Owner draws are equity and sit on their own line.',
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
+        {
+            "title": 'Module 5: Billing and Collections',
+            "lessons": [
+                {
+                    "title": 'Retainer billing that runs itself',
+                    "duration": '13 min',
+                    "body_md": """A retainer is only as good as its collection. Enterprise clients pay on their own schedule, and a loose process leaves money waiting for months. This lesson sets up retainer billing that runs with little effort.
 
 ## The structure
 
@@ -783,9 +886,12 @@ Check for months already owed but never invoiced. In one case support had run fo
 - Listing services only in the subscription description.
 - Sending reminders from a personal mailbox.
 - Billing a new plan without checking old gaps.
-"""
-
-M5_L2 = """Collections is where relationships and cash meet. A few firm, polite rules protect both. This lesson covers saving the payment method, chasing overdue invoices, and gating deliverables when a client does not pay.
+""",
+                },
+                {
+                    "title": 'Saved payment methods, chasing and gating',
+                    "duration": '14 min',
+                    "body_md": """Collections is where relationships and cash meet. A few firm, polite rules protect both. This lesson covers saving the payment method, chasing overdue invoices, and gating deliverables when a client does not pay.
 
 ## Save the payment method on every charge
 
@@ -844,78 +950,38 @@ A client on a monthly support plan pays late. The reminder ladder runs. At day 1
 - Chasing from the founder's personal address.
 - Gating a shared app that serves other clients.
 - Forgetting to restore after payment.
-"""
-
-M5_L2_QUIZ = [
-    _Q("A client pays by bank transfer and nothing is saved for later. What went wrong?",
-       ["The invoice was too large", "The charge did not set up the payment method for future use", "Bank transfers cannot be saved", "The customer record was duplicated on purpose"],
-       1, "Every charge should be set up to save a reusable method on the client's single customer record."),
-    _Q("Which saved payment method do you pick when charging on file with consent?",
-       ["The default method no matter what", "The method from the last succeeded charge", "The oldest card", "Any card on any record"],
-       1, "The same card can be saved twice and one copy may decline. Use the last succeeded method."),
-    _Q("An overdue chase should come from which sender?",
-       ["The founder's personal mailbox", "The contracts team identity", "No sender", "The client's own address"],
-       1, "Varritech sends overdue notices as its contracts team. Nothing automated comes from the founder's mailbox."),
-    _Q("Before gating a client's deliverables, what do you record?",
-       ["Their phone number", "The current deployment of each project so you can restore it", "The invoice colour", "Nothing, restoring is easy"],
-       1, "Record each pre gate deployment before you deploy the notice. Then restore in one command once paid."),
-]
-
-
-COURSE = {
-    "slug": "run-the-agency",
-    "title": "Run the Agency",
-    "subtitle": "Contractors and seats, hours banks, margins, cash basis finance, and billing and collections for an enterprise agency",
-    "category": "Business",
-    "badge": "Enterprise Track",
-    "badge_color": "purple",
-    "level": "Advanced",
-    "level_color": "purple",
-    "instructor": "Cristiano Varriale",
-    "initials": "CV",
-    "duration": "3h",
-    "price": None,
-    "cta_label": "Start Course",
-    "cta_color": "green",
-    "sort_order": 30,
-    "published": True,
-    "modules": [
-        {
-            "title": "Module 1: Contractors and Seats",
-            "lessons": [
-                _L("The contractor agreement", "13 min", M1_L1),
-                _L("A safe working seat for a contractor", "13 min", M1_L2),
-                _L("Paying contractors on a clear path", "12 min", M1_L3, M1_L3_QUIZ),
-            ],
-        },
-        {
-            "title": "Module 2: Hours Banks",
-            "lessons": [
-                _L("Design the bank and its rules", "13 min", M2_L1),
-                _L("Catch drift and handle overage", "13 min", M2_L2, M2_L2_QUIZ),
-            ],
-        },
-        {
-            "title": "Module 3: Margins",
-            "lessons": [
-                _L("Cost of delivery and gross margin", "13 min", M3_L1),
-                _L("Price per hour and pricing rules", "12 min", M3_L2),
-                _L("The monthly margin review", "12 min", M3_L3, M3_L3_QUIZ),
-            ],
-        },
-        {
-            "title": "Module 4: Cash Basis Finance",
-            "lessons": [
-                _L("Statements from a bank and a processor", "13 min", M4_L1),
-                _L("Data traps and how to handle them", "12 min", M4_L2),
-                _L("The monthly close and the procurement pack", "12 min", M4_L3, M4_L3_QUIZ),
-            ],
-        },
-        {
-            "title": "Module 5: Billing and Collections",
-            "lessons": [
-                _L("Retainer billing that runs itself", "13 min", M5_L1),
-                _L("Saved payment methods, chasing and gating", "14 min", M5_L2, M5_L2_QUIZ),
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": 'A client pays by bank transfer and nothing is saved for later. What went wrong?',
+                                "options": ['The charge did not set up the payment method for future use', 'Bank transfers cannot be saved', 'The customer record was duplicated on purpose', 'The invoice was too large'],
+                                "correct_index": 0,
+                                "explanation": "Every charge should be set up to save a reusable method on the client's single customer record.",
+                            },
+                            {
+                                "prompt": 'Which saved payment method do you pick when charging on file with consent?',
+                                "options": ['The oldest card', 'The method from the last succeeded charge', 'Any card on any record', 'The default method no matter what'],
+                                "correct_index": 1,
+                                "explanation": 'The same card can be saved twice and one copy may decline. Use the last succeeded method.',
+                            },
+                            {
+                                "prompt": 'An overdue chase should come from which sender?',
+                                "options": ["The founder's personal mailbox", 'No sender', 'The contracts team identity', "The client's own address"],
+                                "correct_index": 2,
+                                "explanation": "Varritech sends overdue notices as its contracts team. Nothing automated comes from the founder's mailbox.",
+                            },
+                            {
+                                "prompt": "Before gating a client's deliverables, what do you record?",
+                                "options": ['Nothing, restoring is easy', 'Their phone number', 'The invoice colour', 'The current deployment of each project so you can restore it'],
+                                "correct_index": 3,
+                                "explanation": 'Record each pre gate deployment before you deploy the notice. Then restore in one command once paid.',
+                            },
+                        ],
+                    },
+                },
             ],
         },
     ],

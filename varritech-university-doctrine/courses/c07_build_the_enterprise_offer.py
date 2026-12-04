@@ -4,29 +4,29 @@
 # stripe-retainer-subscription-reminders) and memory files named in the task.
 
 COURSE = {
-    "slug": "build-the-enterprise-offer",
-    "title": "Build the Enterprise Offer",
-    "subtitle": "Turn your position into a priced, guaranteed, well-named offer with a paid diagnostic, a pilot, and a retainer, using Hormozi's Grand Slam Offer and Money Model",
-    "category": "Business",
-    "badge": "Enterprise Track",
-    "badge_color": "purple",
-    "level": "Advanced",
-    "level_color": "purple",
-    "instructor": "Cristiano Varriale",
-    "initials": "CV",
-    "duration": "4h",
-    "price": None,
-    "cta_label": "Start Course",
-    "cta_color": "green",
-    "sort_order": 24,
-    "published": True,
+    'slug': 'build-the-enterprise-offer',
+    'title': 'Build the Enterprise Offer',
+    'subtitle': "Turn your position into a priced, guaranteed, well-named offer with a paid diagnostic, a pilot, and a retainer, using Hormozi's Grand Slam Offer and Money Model",
+    'category': 'Business',
+    'badge': 'Enterprise Track',
+    'badge_color': 'purple',
+    'level': 'Advanced',
+    'level_color': 'purple',
+    'instructor': 'Cristiano Varriale',
+    'initials': 'CV',
+    'duration': '4h',
+    'price': None,
+    'cta_label': 'Start Course',
+    'cta_color': 'green',
+    'sort_order': 24,
+    'published': True,
     "modules": [
         {
-            "title": "Module 1: The Value Equation for Enterprise Buyers",
+            "title": 'Module 1: The Value Equation for Enterprise Buyers',
             "lessons": [
                 {
-                    "title": "Dream outcome and likelihood across a buying committee",
-                    "duration": "18 min",
+                    "title": 'Dream outcome and likelihood across a buying committee',
+                    "duration": '18 min',
                     "body_md": """Alex Hormozi's value equation says value rises with the dream outcome and the perceived likelihood of getting it, and falls with time delay and effort. For a small buyer, one person feels all four. In enterprise, four or five people feel them differently. This lesson shows you how to run the top half of the equation for a committee.
 
 ## The equation
@@ -84,8 +84,8 @@ Notice what the offer does not say. It does not promise a revenue number. A resu
 - Treating security and procurement as obstacles instead of buyers with their own outcomes.""",
                 },
                 {
-                    "title": "Shrink time delay and effort",
-                    "duration": "18 min",
+                    "title": 'Shrink time delay and effort',
+                    "duration": '18 min',
                     "body_md": """Most agencies work on the top of the value equation, with more proof and bigger promises. The bottom is where enterprise offers win. Large buyers are tired and short of time. An offer that shows value in weeks and asks little of them beats a bigger promise that needs a lot of their effort.
 
 ## Time delay: the clock the buyer feels
@@ -138,8 +138,8 @@ For a different Varritech build, the AI workforce, the sale sells a stated numbe
 - Cutting quality to cut time.""",
                 },
                 {
-                    "title": "Problem, solution and the stack",
-                    "duration": "20 min",
+                    "title": 'Problem, solution and the stack',
+                    "duration": '20 min',
                     "body_md": """A strong offer is a list of problems, each paired with a solution, then stacked into one offer with a name. Hormozi calls the method problems to solutions to the value stack. For an enterprise buyer, this is how a vague capability turns into a purchasable package.
 
 ## The method in plain steps
@@ -190,52 +190,32 @@ Buyers compare the whole to the cost of the alternative, not to each piece. Show
 - Using inflated reference prices to look generous.
 - Leaving out what is excluded, which causes scope disputes later.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "In the value equation, which two factors sit in the denominator?",
-                                "options": [
-                                    "Time delay and effort and sacrifice",
-                                    "Dream outcome and likelihood",
-                                    "Price and discount",
-                                    "Proof and brand",
-                                ],
+                                "prompt": 'In the value equation, which two factors sit in the denominator?',
+                                "options": ['Time delay and effort and sacrifice', 'Dream outcome and likelihood', 'Price and discount', 'Proof and brand'],
                                 "correct_index": 0,
-                                "explanation": "Value rises with outcome and likelihood and falls with time delay and effort, so those two are the bottom of the fraction.",
+                                "explanation": 'Value rises with outcome and likelihood and falls with time delay and effort, so those two are the bottom of the fraction.',
                             },
                             {
-                                "prompt": "Why does an enterprise offer need more than one outcome?",
-                                "options": [
-                                    "It makes the proposal longer",
-                                    "Competitors do it",
-                                    "Several people on the committee each want something different",
-                                    "Procurement requires it",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "The sponsor, operator, security reviewer, procurement and finance each judge the offer by a different outcome.",
+                                "prompt": 'Why does an enterprise offer need more than one outcome?',
+                                "options": ['It makes the proposal longer', 'Several people on the committee each want something different', 'Competitors do it', 'Procurement requires it'],
+                                "correct_index": 1,
+                                "explanation": 'The sponsor, operator, security reviewer, procurement and finance each judge the offer by a different outcome.',
                             },
                             {
                                 "prompt": "What is the best way to lower the buyer's effort?",
-                                "options": [
-                                    "Ask them to write a clear brief",
-                                    "Add more weekly meetings",
-                                    "Send a longer contract",
-                                    "Take on the work: run discovery, write the brief and deliver done for them",
-                                ],
-                                "correct_index": 3,
-                                "explanation": "Done-for-you delivery and structured sessions remove the effort the buyer fears.",
+                                "options": ['Ask them to write a clear brief', 'Add more weekly meetings', 'Take on the work: run discovery, write the brief and deliver done for them', 'Send a longer contract'],
+                                "correct_index": 2,
+                                "explanation": 'Done-for-you delivery and structured sessions remove the effort the buyer fears.',
                             },
                             {
-                                "prompt": "How should the value stack be priced?",
-                                "options": [
-                                    "Each item priced separately",
-                                    "As one price for the whole, compared with the buyer's alternative",
-                                    "Below the standard package to win",
-                                    "By the hour",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Buyers compare the whole to what it replaces. Separate prices invite line-by-line negotiation.",
+                                "prompt": 'How should the value stack be priced?',
+                                "options": ['Each item priced separately', 'Below the standard package to win', 'By the hour', "As one price for the whole, compared with the buyer's alternative"],
+                                "correct_index": 3,
+                                "explanation": 'Buyers compare the whole to what it replaces. Separate prices invite line-by-line negotiation.',
                             },
                         ],
                     },
@@ -243,11 +223,11 @@ Buyers compare the whole to the cost of the alternative, not to each piece. Show
             ],
         },
         {
-            "title": "Module 2: The Paid Diagnostic",
+            "title": 'Module 2: The Paid Diagnostic',
             "lessons": [
                 {
-                    "title": "Why the first step should be paid",
-                    "duration": "18 min",
+                    "title": 'Why the first step should be paid',
+                    "duration": '18 min',
                     "body_md": """Many agencies start enterprise relationships with an unpaid proposal, an unpaid audit or an unpaid pilot. It feels like generosity and it fails in three ways. It attracts buyers who are not serious, it teaches the client that your thinking has no price, and it leaves you doing work with no commitment. A paid diagnostic fixes all three.
 
 ## What a paid diagnostic is
@@ -297,8 +277,8 @@ In the November 2026 research for the recruiting and agencies positioning, one p
 - Offering a diagnostic with no end date.""",
                 },
                 {
-                    "title": "Scope the diagnostic so it finishes",
-                    "duration": "20 min",
+                    "title": 'Scope the diagnostic so it finishes',
+                    "duration": '20 min',
                     "body_md": """The risk with a paid diagnostic is scope creep. It expands into unpaid consulting, drags on for months and dies. A good diagnostic has a fixed window, a short list of inputs and an exact deliverable. This lesson gives you the procedure.
 
 ## The five parts of the scope
@@ -355,8 +335,8 @@ If the client misses an input date, the end date moves by the same number of day
 - Letting new requests join the scope without a written change.""",
                 },
                 {
-                    "title": "Credit the fee and convert to the build",
-                    "duration": "18 min",
+                    "title": 'Credit the fee and convert to the build',
+                    "duration": '18 min',
                     "body_md": """A paid diagnostic is only half a product. The other half is the bridge to the build. If the client reads your plan and then has to start a new sales process, you lose the momentum you paid to create. The bridge is a credit, a decision date and a ready proposal.
 
 ## The credit rule
@@ -401,52 +381,32 @@ Track four numbers across your diagnostics: how many were sold, how many were de
 - Skipping the readout and emailing the plan.
 - Not tracking conversion, so you never learn if the diagnostic works.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Which is a reason to charge for a diagnostic?",
-                                "options": [
-                                    "It guarantees a sale",
-                                    "A paying buyer shows commitment and gives you real access",
-                                    "It replaces the contract",
-                                    "It removes the need for proof",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Payment signals commitment, opens access to data and stakeholders, and helps qualify the account.",
-                            },
-                            {
-                                "prompt": "Which element belongs in every diagnostic scope?",
-                                "options": [
-                                    "An open end date",
-                                    "A list of all possible future work",
-                                    "A fixed window with start, end and readout dates",
-                                    "A guarantee of a revenue result",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "A fixed window keeps the diagnostic from turning into open-ended consulting.",
-                            },
-                            {
-                                "prompt": "What happens if the client misses an input due date?",
-                                "options": [
-                                    "The fee is refunded",
-                                    "The scope doubles",
-                                    "You work through the weekend",
-                                    "The end date moves by the same number of days and the fee stays the same",
-                                ],
-                                "correct_index": 3,
-                                "explanation": "A written rule for missed inputs protects your delivery and your fee.",
-                            },
-                            {
-                                "prompt": "If the full build is too large for the client, what should you offer?",
-                                "options": [
-                                    "A smaller first phase or a different payment structure",
-                                    "The same build at a lower price",
-                                    "A longer proposal",
-                                    "Nothing, and end the talks",
-                                ],
+                                "prompt": 'Which is a reason to charge for a diagnostic?',
+                                "options": ['A paying buyer shows commitment and gives you real access', 'It guarantees a sale', 'It replaces the contract', 'It removes the need for proof'],
                                 "correct_index": 0,
-                                "explanation": "A downsell is something different for less. Cutting price on the same scope trades trust for a dollar.",
+                                "explanation": 'Payment signals commitment, opens access to data and stakeholders, and helps qualify the account.',
+                            },
+                            {
+                                "prompt": 'Which element belongs in every diagnostic scope?',
+                                "options": ['An open end date', 'A fixed window with start, end and readout dates', 'A list of all possible future work', 'A guarantee of a revenue result'],
+                                "correct_index": 1,
+                                "explanation": 'A fixed window keeps the diagnostic from turning into open-ended consulting.',
+                            },
+                            {
+                                "prompt": 'What happens if the client misses an input due date?',
+                                "options": ['The fee is refunded', 'The scope doubles', 'The end date moves by the same number of days and the fee stays the same', 'You work through the weekend'],
+                                "correct_index": 2,
+                                "explanation": 'A written rule for missed inputs protects your delivery and your fee.',
+                            },
+                            {
+                                "prompt": 'If the full build is too large for the client, what should you offer?',
+                                "options": ['The same build at a lower price', 'A longer proposal', 'Nothing, and end the talks', 'A smaller first phase or a different payment structure'],
+                                "correct_index": 3,
+                                "explanation": 'A downsell is something different for less. Cutting price on the same scope trades trust for a dollar.',
                             },
                         ],
                     },
@@ -454,11 +414,11 @@ Track four numbers across your diagnostics: how many were sold, how many were de
             ],
         },
         {
-            "title": "Module 3: Pilot to Retainer",
+            "title": 'Module 3: Pilot to Retainer',
             "lessons": [
                 {
-                    "title": "Design a pilot the buyer can approve",
-                    "duration": "20 min",
+                    "title": 'Design a pilot the buyer can approve',
+                    "duration": '20 min',
                     "body_md": """In enterprise, few buyers approve a large build on a first meeting. A pilot gives them a small, bounded purchase that fits inside a single manager's authority. Done well, it proves your work and creates the path to a larger contract. Done badly, it becomes a long unpaid experiment.
 
 ## What a pilot must be
@@ -510,8 +470,8 @@ Do not promise a business result you do not control. Guarantee the build: delive
 - Ending the pilot without a decision meeting.""",
                 },
                 {
-                    "title": "The money model: upsell, downsell and continuity",
-                    "duration": "22 min",
+                    "title": 'The money model: upsell, downsell and continuity',
+                    "duration": '22 min',
                     "body_md": """Every Varritech offer is designed with its upsells, downsells, continuity and the cadence for all of them. A single price with no next step is an unfinished offer. This is Hormozi's money model, and it fits enterprise work well when you apply it with care.
 
 ## The three stages
@@ -565,8 +525,8 @@ The money model's gate: gross profit in the first 30 days should be greater than
 - Skipping the cadence, so offers appear at random.""",
                 },
                 {
-                    "title": "Retainers and support plans that get paid",
-                    "duration": "20 min",
+                    "title": 'Retainers and support plans that get paid',
+                    "duration": '20 min',
                     "body_md": """A retainer or support plan is the continuity step. It is also where many agencies lose money, because the plan is sold but not billed with care. This lesson covers how to define one and how to collect on it.
 
 ## Define the plan in one page
@@ -614,52 +574,32 @@ Every charge must leave a reusable payment method saved on the client's one cust
 - Mixing plan work and new project work under one price.
 - Starting the retainer pitch before the system runs.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Which feature must every pilot have?",
-                                "options": [
-                                    "Several use cases for broad proof",
-                                    "A success test written in advance",
-                                    "No price, to remove friction",
-                                    "An open end date",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A written, observable success test prevents moving goalposts and makes the close-out decision clear.",
-                            },
-                            {
-                                "prompt": "In the money model, which stage does a paid diagnostic belong to?",
-                                "options": [
-                                    "Stage III, continuity",
-                                    "Downsell",
-                                    "Stage I, attraction",
-                                    "Upsell",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "A paid diagnostic turns a stranger into a buyer with cash up front, which is Stage I.",
-                            },
-                            {
-                                "prompt": "What does continuity mean inside a Varritech one-time build?",
-                                "options": [
-                                    "A monthly subscription added to every build",
-                                    "A year of support at no charge",
-                                    "A lower price each month",
-                                    "Tier upgrades, rollover credit toward a Phase 2 build, and the next build",
-                                ],
-                                "correct_index": 3,
-                                "explanation": "Build prices are one time. Continuity inside them is tier upgrades, rollover credit and the next build, with a separate monthly plan after delivery if wanted.",
-                            },
-                            {
-                                "prompt": "Why must every charge save a reusable payment method?",
-                                "options": [
-                                    "So the monthly plan can be charged on file later",
-                                    "It makes the receipt shorter",
-                                    "It lowers fees",
-                                    "It removes the need for invoices",
-                                ],
+                                "prompt": 'Which feature must every pilot have?',
+                                "options": ['A success test written in advance', 'Several use cases for broad proof', 'No price, to remove friction', 'An open end date'],
                                 "correct_index": 0,
-                                "explanation": "In one case a bank payment saved nothing, so the support plan could not be charged on file. Saving the method on every charge avoids that.",
+                                "explanation": 'A written, observable success test prevents moving goalposts and makes the close-out decision clear.',
+                            },
+                            {
+                                "prompt": 'In the money model, which stage does a paid diagnostic belong to?',
+                                "options": ['Stage III, continuity', 'Stage I, attraction', 'Downsell', 'Upsell'],
+                                "correct_index": 1,
+                                "explanation": 'A paid diagnostic turns a stranger into a buyer with cash up front, which is Stage I.',
+                            },
+                            {
+                                "prompt": 'What does continuity mean inside a Varritech one-time build?',
+                                "options": ['A monthly subscription added to every build', 'A year of support at no charge', 'Tier upgrades, rollover credit toward a Phase 2 build, and the next build', 'A lower price each month'],
+                                "correct_index": 2,
+                                "explanation": 'Build prices are one time. Continuity inside them is tier upgrades, rollover credit and the next build, with a separate monthly plan after delivery if wanted.',
+                            },
+                            {
+                                "prompt": 'Why must every charge save a reusable payment method?',
+                                "options": ['It makes the receipt shorter', 'It lowers fees', 'It removes the need for invoices', 'So the monthly plan can be charged on file later'],
+                                "correct_index": 3,
+                                "explanation": 'In one case a bank payment saved nothing, so the support plan could not be charged on file. Saving the method on every charge avoids that.',
                             },
                         ],
                     },
@@ -667,11 +607,11 @@ Every charge must leave a reusable payment method saved on the client's one cust
             ],
         },
         {
-            "title": "Module 4: Risk Reversal Procurement Accepts",
+            "title": 'Module 4: Risk Reversal Procurement Accepts',
             "lessons": [
                 {
-                    "title": "Guarantees you control",
-                    "duration": "18 min",
+                    "title": 'Guarantees you control',
+                    "duration": '18 min',
                     "body_md": """A guarantee moves the buyer's risk onto you. In enterprise it also has to survive legal and procurement review. A guarantee that sounds bold in a pitch but cannot be written into a contract will do harm. The rule that works is simple: guarantee only what you control.
 
 ## Why this matters
@@ -719,8 +659,8 @@ The Social Growth Engine agreement used a keep-the-work structure. Half was paid
 - Writing it in marketing language that a contract cannot repeat.""",
                 },
                 {
-                    "title": "Put it in the agreement procurement will sign",
-                    "duration": "20 min",
+                    "title": 'Put it in the agreement procurement will sign',
+                    "duration": '20 min',
                     "body_md": """A guarantee on a slide is a promise. A guarantee in the agreement is a term. Procurement and legal read the agreement, not the pitch, so your risk reversal has to live there in plain words.
 
 ## What procurement looks for
@@ -771,52 +711,32 @@ Enterprise buyers often send a security questionnaire. Prepare a short standard 
 - Improvising answers to a security questionnaire.
 - Starting work before the agreement is signed.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Which guarantee follows the rule of guaranteeing only what you control?",
-                                "options": [
-                                    "Leads will double in 60 days",
-                                    "Sales will increase by a set percentage",
-                                    "Your competitors will fall behind",
-                                    "Milestones are delivered on the dated plan, or the milestone fee is waived",
-                                ],
-                                "correct_index": 3,
-                                "explanation": "On-time delivery is within your control and can be bounded with a remedy. Business results are not.",
-                            },
-                            {
-                                "prompt": "Why does a guarantee need a bound?",
-                                "options": [
-                                    "A number, a date and a remedy make it enforceable and procurement can accept it",
-                                    "It makes the pitch shorter",
-                                    "It removes the need for a contract",
-                                    "It hides the cost",
-                                ],
+                                "prompt": 'Which guarantee follows the rule of guaranteeing only what you control?',
+                                "options": ['Milestones are delivered on the dated plan, or the milestone fee is waived', 'Leads will double in 60 days', 'Sales will increase by a set percentage', 'Your competitors will fall behind'],
                                 "correct_index": 0,
-                                "explanation": "An unbounded guarantee cannot be written into a contract and exposes you to open-ended risk.",
+                                "explanation": 'On-time delivery is within your control and can be bounded with a remedy. Business results are not.',
                             },
                             {
-                                "prompt": "Where must a risk reversal promise live to be effective in enterprise?",
-                                "options": [
-                                    "In the pitch deck only",
-                                    "In a chat message",
-                                    "In the agreement, as a clause",
-                                    "On the website footer",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "Procurement and legal read the agreement, so the guarantee must appear there in plain words.",
-                            },
-                            {
-                                "prompt": "If a client delays providing their inputs, what should the agreement say?",
-                                "options": [
-                                    "The project is cancelled",
-                                    "Your dates move accordingly",
-                                    "You must refund the fee",
-                                    "Nothing, since it is understood",
-                                ],
+                                "prompt": 'Why does a guarantee need a bound?',
+                                "options": ['It makes the pitch shorter', 'A number, a date and a remedy make it enforceable and procurement can accept it', 'It removes the need for a contract', 'It hides the cost'],
                                 "correct_index": 1,
-                                "explanation": "A clause on what the client provides, and when, protects your delivery dates and your guarantee.",
+                                "explanation": 'An unbounded guarantee cannot be written into a contract and exposes you to open-ended risk.',
+                            },
+                            {
+                                "prompt": 'Where must a risk reversal promise live to be effective in enterprise?',
+                                "options": ['In the pitch deck only', 'In a chat message', 'In the agreement, as a clause', 'On the website footer'],
+                                "correct_index": 2,
+                                "explanation": 'Procurement and legal read the agreement, so the guarantee must appear there in plain words.',
+                            },
+                            {
+                                "prompt": 'If a client delays providing their inputs, what should the agreement say?',
+                                "options": ['The project is cancelled', 'You must refund the fee', 'Nothing, since it is understood', 'Your dates move accordingly'],
+                                "correct_index": 3,
+                                "explanation": 'A clause on what the client provides, and when, protects your delivery dates and your guarantee.',
                             },
                         ],
                     },
@@ -824,11 +744,11 @@ Enterprise buyers often send a security questionnaire. Prepare a short standard 
             ],
         },
         {
-            "title": "Module 5: Naming and Packaging",
+            "title": 'Module 5: Naming and Packaging',
             "lessons": [
                 {
-                    "title": "Name the offer with MAGIC",
-                    "duration": "18 min",
+                    "title": 'Name the offer with MAGIC',
+                    "duration": '18 min',
                     "body_md": """A strong offer deserves a name that tells the buyer who it is for and what they get. A weak name, such as Premium Package, makes a good offer sound like everyone else's. Hormozi's naming method is MAGIC: Magnetic reason, Avatar, Goal, Interval and Container. You use three to five of the five elements.
 
 ## The five elements
@@ -880,8 +800,8 @@ The line from the CTO offer design that carries the idea is that the buyer does 
 - Changing the name every month, which resets recognition.""",
                 },
                 {
-                    "title": "Package the menu and run the final check",
-                    "duration": "22 min",
+                    "title": 'Package the menu and run the final check',
+                    "duration": '22 min',
                     "body_md": """You now have the pieces: a position, a value stack, a diagnostic, a pilot, a retainer, guarantees and a name. The last step is to assemble them into a menu a buyer can read in two minutes, and to run the final check before you sell.
 
 ## The menu structure
@@ -934,52 +854,32 @@ Every Varritech proposal carries the same time schedule: a discount for the firs
 - Letting the offer page and the agreement differ.
 - Skipping the quarterly review.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "What do the letters in MAGIC stand for?",
-                                "options": [
-                                    "Market, Audience, Growth, Income, Cost",
-                                    "Magnetic reason, Avatar, Goal, Interval, Container",
-                                    "Message, Angle, Guarantee, Impact, Close",
-                                    "Margin, Access, Gate, Intent, Cash",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "MAGIC names the five elements of an offer name: magnetic reason, avatar, goal, interval and container.",
-                            },
-                            {
-                                "prompt": "Why is Varritech for Recruiting a good offer name by this method?",
-                                "options": [
-                                    "It names a celebrity",
-                                    "It includes an income claim",
-                                    "It puts the avatar in the name so a stranger knows who it is for",
-                                    "It contains a scarcity word",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "The name states the buyer type directly, which is the avatar element.",
-                            },
-                            {
-                                "prompt": "Which check confirms a price is acceptable in a Varritech money model?",
-                                "options": [
-                                    "It is lower than competitors",
-                                    "It is round",
-                                    "It is higher than last year",
-                                    "It is above the standard package price, including the lowest downsell",
-                                ],
-                                "correct_index": 3,
-                                "explanation": "No price in the model, including the lowest downsell and the first-24-hour price, may go below the standard package.",
-                            },
-                            {
-                                "prompt": "What is the 30-day gate in the money model?",
-                                "options": [
-                                    "First-month gross profit should exceed twice the cost to acquire and serve the customer",
-                                    "The customer must pay within 30 days",
-                                    "The offer must expire in 30 days",
-                                    "Ads must run for 30 days",
-                                ],
+                                "prompt": 'What do the letters in MAGIC stand for?',
+                                "options": ['Magnetic reason, Avatar, Goal, Interval, Container', 'Market, Audience, Growth, Income, Cost', 'Message, Angle, Guarantee, Impact, Close', 'Margin, Access, Gate, Intent, Cash'],
                                 "correct_index": 0,
-                                "explanation": "The gate is 30-day gross profit greater than twice the cost to acquire and serve a customer, which lets one customer fund more.",
+                                "explanation": 'MAGIC names the five elements of an offer name: magnetic reason, avatar, goal, interval and container.',
+                            },
+                            {
+                                "prompt": 'Why is Varritech for Recruiting a good offer name by this method?',
+                                "options": ['It names a celebrity', 'It puts the avatar in the name so a stranger knows who it is for', 'It includes an income claim', 'It contains a scarcity word'],
+                                "correct_index": 1,
+                                "explanation": 'The name states the buyer type directly, which is the avatar element.',
+                            },
+                            {
+                                "prompt": 'Which check confirms a price is acceptable in a Varritech money model?',
+                                "options": ['It is lower than competitors', 'It is round', 'It is above the standard package price, including the lowest downsell', 'It is higher than last year'],
+                                "correct_index": 2,
+                                "explanation": 'No price in the model, including the lowest downsell and the first-24-hour price, may go below the standard package.',
+                            },
+                            {
+                                "prompt": 'What is the 30-day gate in the money model?',
+                                "options": ['The customer must pay within 30 days', 'The offer must expire in 30 days', 'Ads must run for 30 days', 'First-month gross profit should exceed twice the cost to acquire and serve the customer'],
+                                "correct_index": 3,
+                                "explanation": 'The gate is 30-day gross profit greater than twice the cost to acquire and serve a customer, which lets one customer fund more.',
                             },
                         ],
                     },

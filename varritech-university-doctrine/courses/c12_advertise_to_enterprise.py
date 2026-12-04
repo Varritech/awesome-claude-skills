@@ -5,33 +5,31 @@
 #          memory (cold Meta audit, cost per trial, feed-only placements, webinar show rate),
 #          ~/.varritech/enterprise-proof/manifest.json
 
-
-def _L(title, duration, body_md, quiz=None):
-    d = {"title": title, "duration": duration, "body_md": body_md}
-    if quiz:
-        d["quiz"] = {"title": "Knowledge Check", "pass_pct": 70, "questions": quiz}
-    return d
-
-
-_QN = [0]
-
-
-def _Q(prompt, options, correct_index, explanation):
-    k = (_QN[0] * 3 + 1) % 4
-    _QN[0] += 1
-    options = options[k:] + options[:k]
-    correct_index = (correct_index - k) % 4
-    return {
-        "prompt": prompt,
-        "options": options,
-        "correct_index": correct_index,
-        "explanation": explanation,
-    }
-
-
-# ---------------------------------------------------------------- Module 1
-
-M1_L1 = """Most agency ads fail for one reason. They talk to a buyer who is not in the state of mind the ad assumes. Eugene Schwartz built a whole book, Breakthrough Advertising, around that point. An enterprise buyer is the hardest case, because the person who sees your ad is rarely the person who signs.
+COURSE = {
+    'slug': 'advertise-to-enterprise-buyers',
+    'title': 'Advertise to Enterprise Buyers',
+    'subtitle': "Schwartz's awareness levels, account based ads, case study proof, webinars as attraction offers, and measuring pipeline instead of clicks",
+    'category': 'Business',
+    'badge': 'Enterprise Track',
+    'badge_color': 'purple',
+    'level': 'Advanced',
+    'level_color': 'purple',
+    'instructor': 'Cristiano Varriale',
+    'initials': 'CV',
+    'duration': '3h',
+    'price': None,
+    'cta_label': 'Start Course',
+    'cta_color': 'green',
+    'sort_order': 29,
+    'published': True,
+    "modules": [
+        {
+            "title": 'Module 1: Awareness Levels for Enterprise Buyers',
+            "lessons": [
+                {
+                    "title": 'Mass desire and the five awareness levels',
+                    "duration": '14 min',
+                    "body_md": """Most agency ads fail for one reason. They talk to a buyer who is not in the state of mind the ad assumes. Eugene Schwartz built a whole book, Breakthrough Advertising, around that point. An enterprise buyer is the hardest case, because the person who sees your ad is rarely the person who signs.
 
 This lesson gives you Schwartz's two diagnoses and shows how to apply them to a committee.
 
@@ -93,9 +91,12 @@ Same proof, three different openings. The level decides the lead.
 - Claiming "senior team, proven process" in a stage 3 market.
 - Trusting your favorite headline without a test cell.
 - Treating the product as the hero instead of the buyer's outcome.
-"""
-
-M1_L2 = """Enterprise deals have a buying group, not a single buyer. Each member sits at a different awareness level, so one ad is never enough. This lesson turns the awareness ladder into a map you can build ads from.
+""",
+                },
+                {
+                    "title": 'Mapping the buying committee by awareness',
+                    "duration": '13 min',
+                    "body_md": """Enterprise deals have a buying group, not a single buyer. Each member sits at a different awareness level, so one ad is never enough. This lesson turns the awareness ladder into a map you can build ads from.
 
 ## Why a map beats a persona
 
@@ -156,9 +157,12 @@ The honest lesson for an enterprise agency is the same. Do not ask a stranger to
 - Aiming every ad at the budget owner, who almost never clicks.
 - Skipping the procurement role until the last week.
 - Building the ad before the page it lands on.
-"""
-
-M1_L3 = """Schwartz's second diagnosis is about the market. When every agency says the same thing, the buyer stops listening. This lesson shows you how to find your market's stage and pick the claim that still works.
+""",
+                },
+                {
+                    "title": 'Market sophistication: find your stage',
+                    "duration": '13 min',
+                    "body_md": """Schwartz's second diagnosis is about the market. When every agency says the same thing, the buyer stops listening. This lesson shows you how to find your market's stage and pick the claim that still works.
 
 ## The five stages in plain words
 
@@ -221,26 +225,47 @@ Never invent the proof. If you lack a number, describe the method and let the ca
 - Backing a claim with a number you cannot source.
 - Jumping to identity before the mechanism is proven.
 - Declaring the stage by gut feel and never testing it.
-"""
-
-M1_L3_QUIZ = [
-    _Q("A cold marketing director has never heard of your agency but feels their site is slow. Which awareness level is that, and what should the ad lead with?",
-       ["Problem aware: name the pain in their words", "Most aware: the offer and a deadline", "Product aware: a side by side proof of superiority", "Unaware: a long product demo"],
-       0, "They feel the pain but know no fix. Schwartz says to name and dramatize the pain, then point to the kind of fix."),
-    _Q("Every competitor homepage says 'senior team, proven process.' What does that tell you about the market?",
-       ["It is stage 1 and a direct claim works", "The claim is dead and you need a mechanism or an identity", "Buyers love it, so repeat it louder", "You should drop all claims and show only prices"],
-       1, "A claim buyers have heard everywhere no longer registers. Stage 3 and beyond calls for a new mechanism, or identity at stage 5."),
-    _Q("Why write a separate ad for the champion, the budget owner and the blocker?",
-       ["Platforms require three ads", "Each role sits at a different awareness level and needs a different next step", "It always triples reach", "Procurement only reads long copy"],
-       1, "The buying group is not one mind. Each role needs the one idea that moves them up a single level."),
-    _Q("What did the cold Meta audit show about Varritech's own Skillsmith traffic?",
-       ["The ads were fine and the landing page was the bottleneck", "Cheap clicks converted best", "Reels placement drove all sales", "Checkout was the only problem"],
-       0, "Spend of $47,109 returned 0.11x, with 0.53% of landing page views reaching checkout. The page did not match the audience's awareness."),
-]
-
-# ---------------------------------------------------------------- Module 2
-
-M2_L1 = """An enterprise buyer does not scroll for services. They scroll feeds at lunch and notice what looks like news about their own world. Account based marketing, ABM, means you pick the named companies first, then build the ad for the people inside them.
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": 'A cold marketing director has never heard of your agency but feels their site is slow. Which awareness level is that, and what should the ad lead with?',
+                                "options": ['Problem aware: name the pain in their words', 'Most aware: the offer and a deadline', 'Product aware: a side by side proof of superiority', 'Unaware: a long product demo'],
+                                "correct_index": 0,
+                                "explanation": 'They feel the pain but know no fix. Schwartz says to name and dramatize the pain, then point to the kind of fix.',
+                            },
+                            {
+                                "prompt": "Every competitor homepage says 'senior team, proven process.' What does that tell you about the market?",
+                                "options": ['It is stage 1 and a direct claim works', 'The claim is dead and you need a mechanism or an identity', 'Buyers love it, so repeat it louder', 'You should drop all claims and show only prices'],
+                                "correct_index": 1,
+                                "explanation": 'A claim buyers have heard everywhere no longer registers. Stage 3 and beyond calls for a new mechanism, or identity at stage 5.',
+                            },
+                            {
+                                "prompt": 'Why write a separate ad for the champion, the budget owner and the blocker?',
+                                "options": ['Procurement only reads long copy', 'Platforms require three ads', 'Each role sits at a different awareness level and needs a different next step', 'It always triples reach'],
+                                "correct_index": 2,
+                                "explanation": 'The buying group is not one mind. Each role needs the one idea that moves them up a single level.',
+                            },
+                            {
+                                "prompt": "What did the cold Meta audit show about Varritech's own Skillsmith traffic?",
+                                "options": ['Reels placement drove all sales', 'Checkout was the only problem', 'Cheap clicks converted best', 'The ads were fine and the landing page was the bottleneck'],
+                                "correct_index": 3,
+                                "explanation": "Spend of $47,109 returned 0.11x, with 0.53% of landing page views reaching checkout. The page did not match the audience's awareness.",
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
+        {
+            "title": 'Module 2: LinkedIn and Meta Account Based Ads',
+            "lessons": [
+                {
+                    "title": 'Build an account list and the ad structure',
+                    "duration": '13 min',
+                    "body_md": """An enterprise buyer does not scroll for services. They scroll feeds at lunch and notice what looks like news about their own world. Account based marketing, ABM, means you pick the named companies first, then build the ad for the people inside them.
 
 This lesson covers the setup logic. It is a method lesson. Varritech's own paid spend has run on Meta, so the numbers in this course come from Meta. LinkedIn follows the same logic with different targeting tools.
 
@@ -298,9 +323,12 @@ Do not judge ABM by cost per click. Judge it by the number of target accounts th
 - Running every placement on a tiny audience.
 - Buying a list of emails you did not collect lawfully.
 - Judging the test by clicks.
-"""
-
-M2_L2 = """A picture of a cold feed ad that looks like an ad is invisible. The framework Varritech uses for statics comes from Sabri Suby's hyper dopamine approach: make the ad read as news, with a pattern interrupt image, burning intrigue and one big, specific benefit.
+""",
+                },
+                {
+                    "title": 'Write ads that read as news',
+                    "duration": '12 min',
+                    "body_md": """A picture of a cold feed ad that looks like an ad is invisible. The framework Varritech uses for statics comes from Sabri Suby's hyper dopamine approach: make the ad read as news, with a pattern interrupt image, burning intrigue and one big, specific benefit.
 
 Enterprise buyers are people first. They read news and gossip like everyone else. Your ad competes with that, not with the agency down the street.
 
@@ -360,9 +388,12 @@ There is no logo of a news outlet, no celebrity, no claim beyond the manifest wo
 - Using a screenshot with spend or client names in it.
 - Writing a headline with three ideas.
 - Inventing a statistic to sharpen the hook.
-"""
-
-M2_L3 = """You can spend the whole budget on the right ad and still lose if the click lands in a mess. This lesson covers what happens after the click, and how to trust your numbers.
+""",
+                },
+                {
+                    "title": 'After the click: pages and trustworthy data',
+                    "duration": '13 min',
+                    "body_md": """You can spend the whole budget on the right ad and still lose if the click lands in a mess. This lesson covers what happens after the click, and how to trust your numbers.
 
 ## Match the page to the ad
 
@@ -420,26 +451,47 @@ For you, the equivalent is a meeting booked with a target account. Rank by cost 
 - Optimizing for link clicks.
 - Sending a cold click to a page with a price and a form.
 - Choosing the cheapest click and calling it the winner.
-"""
-
-M2_L3_QUIZ = [
-    _Q("What is the core idea of account based marketing?",
-       ["Pick named target companies first, then build ads for the roles inside them", "Target a job title across the whole country", "Run every placement for maximum reach", "Use the cheapest audience that clicks"],
-       0, "ABM starts with a list of fit accounts. The audience is small on purpose and the creative speaks to each role."),
-    _Q("In Varritech's account notes, what is the right limit for active ads in one ad set?",
-       ["One", "Four to six", "Twelve to fifteen", "As many as you can make"],
-       1, "An audit found 28 ads in one ad set diluted the budget. One ad took 49% of spend, and 18 spent under $20 for the month."),
-    _Q("Raw analytics showed 541 visitors, but only 40 landing page views were reported. What explains most of the gap?",
-       ["Ad blockers", "Meta crawlers and link previews", "A slow server", "Duplicate ad sets"],
-       1, "485 of the 541 were Meta's review and preview crawlers. Compare human visitors to landing page views, not total clicks."),
-    _Q("Which metric should pick the winning ad for an enterprise ABM test?",
-       ["Cost per click", "Click through rate", "Cost per qualified meeting", "Cost per thousand impressions"],
-       2, "Cheap clicks converted worst in the audited week. Rank by cost per qualified result."),
-]
-
-# ---------------------------------------------------------------- Module 3
-
-M3_L1 = """A case study is the strongest proof an enterprise agency owns. It is also the easiest to ruin. This lesson shows how to turn real work into an ad that a skeptical buyer believes.
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": 'What is the core idea of account based marketing?',
+                                "options": ['Pick named target companies first, then build ads for the roles inside them', 'Target a job title across the whole country', 'Run every placement for maximum reach', 'Use the cheapest audience that clicks'],
+                                "correct_index": 0,
+                                "explanation": 'ABM starts with a list of fit accounts. The audience is small on purpose and the creative speaks to each role.',
+                            },
+                            {
+                                "prompt": "In Varritech's account notes, what is the right limit for active ads in one ad set?",
+                                "options": ['One', 'Four to six', 'Twelve to fifteen', 'As many as you can make'],
+                                "correct_index": 1,
+                                "explanation": 'An audit found 28 ads in one ad set diluted the budget. One ad took 49% of spend, and 18 spent under $20 for the month.',
+                            },
+                            {
+                                "prompt": 'Raw analytics showed 541 visitors, but only 40 landing page views were reported. What explains most of the gap?',
+                                "options": ['Duplicate ad sets', 'Ad blockers', 'Meta crawlers and link previews', 'A slow server'],
+                                "correct_index": 2,
+                                "explanation": "485 of the 541 were Meta's review and preview crawlers. Compare human visitors to landing page views, not total clicks.",
+                            },
+                            {
+                                "prompt": 'Which metric should pick the winning ad for an enterprise ABM test?',
+                                "options": ['Cost per thousand impressions', 'Cost per click', 'Click through rate', 'Cost per qualified meeting'],
+                                "correct_index": 3,
+                                "explanation": 'Cheap clicks converted worst in the audited week. Rank by cost per qualified result.',
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
+        {
+            "title": 'Module 3: Case Study Ads',
+            "lessons": [
+                {
+                    "title": 'Choose proof that fits the buyer',
+                    "duration": '13 min',
+                    "body_md": """A case study is the strongest proof an enterprise agency owns. It is also the easiest to ruin. This lesson shows how to turn real work into an ad that a skeptical buyer believes.
 
 ## Why proof must match the buyer
 
@@ -498,9 +550,12 @@ Varritech's internal rule for landing pages and guides is results only. No spend
 - Rounding a number up.
 - Naming a person at a client without permission.
 - Showing a dashboard screenshot with spend visible.
-"""
-
-M3_L2 = """An enterprise buyer reads a case study the way an auditor reads accounts. They look for the one line that does not hold up. This lesson is about making each line hold up.
+""",
+                },
+                {
+                    "title": 'Build a case page a skeptic believes',
+                    "duration": '12 min',
+                    "body_md": """An enterprise buyer reads a case study the way an auditor reads accounts. They look for the one line that does not hold up. This lesson is about making each line hold up.
 
 ## The structure of a believable case page
 
@@ -567,9 +622,12 @@ Some of your best work will have no clean number. Do not invent one. Use one of 
 - Using a client contact's name without permission.
 - Promising a result the manifest does not contain.
 - Ending with a generic "contact us."
-"""
-
-M3_L3 = """You have a case study and an ad. Now you have to get both in front of the right buyer and keep the proof true as it ages. This lesson covers variants, testing and keeping a library honest.
+""",
+                },
+                {
+                    "title": 'Run proof ads and keep the library honest',
+                    "duration": '12 min',
+                    "body_md": """You have a case study and an ad. Now you have to get both in front of the right buyer and keep the proof true as it ages. This lesson covers variants, testing and keeping a library honest.
 
 ## One proof, many ads
 
@@ -625,26 +683,47 @@ After a settling period you compare by cost per qualified meeting. Suppose the m
 - Letting an old claim run after its source changed.
 - Using a logo you have only organic rights to.
 - Restoring an ad that its owner paused.
-"""
-
-M3_L3_QUIZ = [
-    _Q("Which wording matches the approved Rockefeller Center claim?",
-       ["Millions of visitors love it", "1.2M active users in 90 days (Google Analytics)", "Visits up 400% year over year", "The biggest venue site in the city"],
-       1, "Approved claims carry their number, window and source. Invented or rounded claims are not used."),
-    _Q("You have no clean number for a strong piece of work. What do you do?",
-       ["Estimate a plausible figure", "Describe the method and use a sourced scale fact", "Skip the client entirely", "Borrow a number from a similar client"],
-       1, "Never invent proof. Describe the how and use true facts such as scale or what was built."),
-    _Q("A new hook for the same audience and the same landing page. Where does it go?",
-       ["A new campaign", "A new ad set", "An existing ad set", "A new ad account"],
-       2, "The variable decides the level. A hook is an ad level change and belongs in an existing ad set."),
-    _Q("Why does the results only rule leave out spend and dates on case study ads?",
-       ["Platforms forbid it", "Showing spend math made the results seem less credible", "Clients ask for it in contracts", "It makes the image smaller"],
-       1, "Varritech's internal rule is to state the result as one number. The extra math reduced credibility."),
-]
-
-# ---------------------------------------------------------------- Module 4
-
-M4_L1 = """Ads sell a click. A webinar sells an hour of attention and a reason to trust you. For enterprise buyers a webinar works as an attraction offer when it solves one problem the buyer already has, and when the registration page is honest. This lesson covers the design.
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": 'Which wording matches the approved Rockefeller Center claim?',
+                                "options": ['1.2M active users in 90 days (Google Analytics)', 'Visits up 400% year over year', 'The biggest venue site in the city', 'Millions of visitors love it'],
+                                "correct_index": 0,
+                                "explanation": 'Approved claims carry their number, window and source. Invented or rounded claims are not used.',
+                            },
+                            {
+                                "prompt": 'You have no clean number for a strong piece of work. What do you do?',
+                                "options": ['Estimate a plausible figure', 'Describe the method and use a sourced scale fact', 'Skip the client entirely', 'Borrow a number from a similar client'],
+                                "correct_index": 1,
+                                "explanation": 'Never invent proof. Describe the how and use true facts such as scale or what was built.',
+                            },
+                            {
+                                "prompt": 'A new hook for the same audience and the same landing page. Where does it go?',
+                                "options": ['A new ad account', 'A new campaign', 'An existing ad set', 'A new ad set'],
+                                "correct_index": 2,
+                                "explanation": 'The variable decides the level. A hook is an ad level change and belongs in an existing ad set.',
+                            },
+                            {
+                                "prompt": 'Why does the results only rule leave out spend and dates on case study ads?',
+                                "options": ['Clients ask for it in contracts', 'It makes the image smaller', 'Platforms forbid it', 'Showing spend math made the results seem less credible'],
+                                "correct_index": 3,
+                                "explanation": "Varritech's internal rule is to state the result as one number. The extra math reduced credibility.",
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
+        {
+            "title": 'Module 4: Webinars as Attraction Offers',
+            "lessons": [
+                {
+                    "title": 'Design the offer and the registration honestly',
+                    "duration": '13 min',
+                    "body_md": """Ads sell a click. A webinar sells an hour of attention and a reason to trust you. For enterprise buyers a webinar works as an attraction offer when it solves one problem the buyer already has, and when the registration page is honest. This lesson covers the design.
 
 ## What an attraction offer is
 
@@ -698,9 +777,12 @@ When the paid seat test failed, the decision was to give lower value registrants
 - Sending ten reminders on the day instead of one confirmation earlier.
 - Letting every sign up teach the ad algorithm.
 - Charging a small fee to filter and getting no buyers.
-"""
-
-M4_L2 = """The webinar is the offer. The structure of the session decides whether anyone follows you after it. This lesson is a plain build plan for a thirty minute enterprise session.
+""",
+                },
+                {
+                    "title": 'Build a thirty minute enterprise session',
+                    "duration": '13 min',
+                    "body_md": """The webinar is the offer. The structure of the session decides whether anyone follows you after it. This lesson is a plain build plan for a thirty minute enterprise session.
 
 ## What enterprise attendees want
 
@@ -758,26 +840,47 @@ No slide offers a giveaway, no countdown is fake, and no outcome is promised bey
 - Overlapping pop ups that bury the speaker.
 - Selling a big engagement from the stage.
 - Using a third party join link that breaks the brand.
-"""
-
-M4_L2_QUIZ = [
-    _Q("Out of 34 registrants for a Varritech webinar, 4 attended live. What does that show?",
-       ["More reminders always fix show rate", "Cold show rates sit in a low band and reminders alone do not fix it", "The speaker was weak", "Webinars never work"],
-       1, "That is 12%. All registrants already got six texts and three emails on the day, so more reminders were not the answer."),
-    _Q("What happened when the webinar offered a paid seat to filter registrants?",
-       ["Most paid", "0 of 5 qualified registrants paid", "Show rate doubled", "Pixel quality improved"],
-       1, "The test was ended. Lower value registrants moved to a no charge seat and were kept out of the ad pixel."),
-    _Q("A recorded webinar page says 'seats capped, live only.' What is the problem?",
-       ["It is false liveness that damages trust", "It is too short", "It breaks the pixel", "It is too honest"],
-       0, "Varritech rewrote the copy to say the session is a recording with a real start boundary. Fake scarcity and chat are removed."),
-    _Q("What does an attraction offer do?",
-       ["Replaces the main service", "Brings qualified buyers in cheaply and leads to the next offer", "Collects as many emails as possible", "Proves the price is fair"],
-       1, "An attraction offer exists to raise the right hand, not to be the product."),
-]
-
-# ---------------------------------------------------------------- Module 5
-
-M5_L1 = """Clicks, views and even leads can look healthy while no pipeline forms. Enterprise sales cycles are long, and a click is a very weak sign of a buying group moving. This lesson sets what to measure.
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": 'Out of 34 registrants for a Varritech webinar, 4 attended live. What does that show?',
+                                "options": ['Cold show rates sit in a low band and reminders alone do not fix it', 'The speaker was weak', 'Webinars never work', 'More reminders always fix show rate'],
+                                "correct_index": 0,
+                                "explanation": 'That is 12%. All registrants already got six texts and three emails on the day, so more reminders were not the answer.',
+                            },
+                            {
+                                "prompt": 'What happened when the webinar offered a paid seat to filter registrants?',
+                                "options": ['Most paid', '0 of 5 qualified registrants paid', 'Show rate doubled', 'Pixel quality improved'],
+                                "correct_index": 1,
+                                "explanation": 'The test was ended. Lower value registrants moved to a no charge seat and were kept out of the ad pixel.',
+                            },
+                            {
+                                "prompt": "A recorded webinar page says 'seats capped, live only.' What is the problem?",
+                                "options": ['It is too honest', 'It is too short', 'It is false liveness that damages trust', 'It breaks the pixel'],
+                                "correct_index": 2,
+                                "explanation": 'Varritech rewrote the copy to say the session is a recording with a real start boundary. Fake scarcity and chat are removed.',
+                            },
+                            {
+                                "prompt": 'What does an attraction offer do?',
+                                "options": ['Collects as many emails as possible', 'Proves the price is fair', 'Replaces the main service', 'Brings qualified buyers in cheaply and leads to the next offer'],
+                                "correct_index": 3,
+                                "explanation": 'An attraction offer exists to raise the right hand, not to be the product.',
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
+        {
+            "title": 'Module 5: Measure Pipeline, Not Clicks',
+            "lessons": [
+                {
+                    "title": 'The metrics ladder and the honest audit',
+                    "duration": '13 min',
+                    "body_md": """Clicks, views and even leads can look healthy while no pipeline forms. Enterprise sales cycles are long, and a click is a very weak sign of a buying group moving. This lesson sets what to measure.
 
 ## The honest starting point
 
@@ -829,9 +932,12 @@ If you had ranked those by click cost you would have scaled the wrong one. Rank 
 - Counting any form fill as a lead.
 - Having no source tag, so nothing can be traced.
 - Expecting a cold first sale on a large scope.
-"""
-
-M5_L2 = """The last lesson of this course joins everything into one reporting system and one set of decisions. You will build a pipeline view an enterprise agency can run weekly.
+""",
+                },
+                {
+                    "title": 'A weekly pipeline report and decision rules',
+                    "duration": '13 min',
+                    "body_md": """The last lesson of this course joins everything into one reporting system and one set of decisions. You will build a pipeline view an enterprise agency can run weekly.
 
 ## What a pipeline report holds
 
@@ -891,78 +997,38 @@ At the end of each quarter, trace signed scope back to its first touch. Ask whic
 - Scaling a source on one meeting.
 - Updating stages from memory.
 - Forgetting accounts that never engaged.
-"""
-
-M5_L2_QUIZ = [
-    _Q("In Varritech's cold Meta audit, what return did $47,109 of spend produce?",
-       ["6.41x", "0.11x", "2.5x", "10x"],
-       1, "57 Meta reported purchases worth $5,176 gave 0.11x. The note also says Meta overcounts buyers."),
-    _Q("Which metric should headline your weekly report to an enterprise client?",
-       ["Clicks", "Impressions", "Qualified meetings with target accounts", "Likes"],
-       2, "Clicks belong in diagnostics. Qualified meetings and pipeline show a buying group is moving."),
-    _Q("Why set stop and keep rules before you see the numbers?",
-       ["It looks professional", "To avoid bending the rule to fit the result", "Platforms require it", "It lowers CPM"],
-       1, "Varritech's CPM guard grew from a first version that paused 8 of 10 new ads at tiny spend. Rules need a minimum spend and a clear keep condition."),
-    _Q("Two campaigns: one at $1.35 per click costing $264 per trial, one at $4.71 per click costing $150 per trial. Which do you scale?",
-       ["The cheaper click", "The lower cost per trial", "Both equally", "Neither"],
-       1, "Rank by the result that matters. The cheap clicks dropped off at the email entry step."),
-]
-
-
-COURSE = {
-    "slug": "advertise-to-enterprise-buyers",
-    "title": "Advertise to Enterprise Buyers",
-    "subtitle": "Schwartz's awareness levels, account based ads, case study proof, webinars as attraction offers, and measuring pipeline instead of clicks",
-    "category": "Business",
-    "badge": "Enterprise Track",
-    "badge_color": "purple",
-    "level": "Advanced",
-    "level_color": "purple",
-    "instructor": "Cristiano Varriale",
-    "initials": "CV",
-    "duration": "3h",
-    "price": None,
-    "cta_label": "Start Course",
-    "cta_color": "green",
-    "sort_order": 29,
-    "published": True,
-    "modules": [
-        {
-            "title": "Module 1: Awareness Levels for Enterprise Buyers",
-            "lessons": [
-                _L("Mass desire and the five awareness levels", "14 min", M1_L1),
-                _L("Mapping the buying committee by awareness", "13 min", M1_L2),
-                _L("Market sophistication: find your stage", "13 min", M1_L3, M1_L3_QUIZ),
-            ],
-        },
-        {
-            "title": "Module 2: LinkedIn and Meta Account Based Ads",
-            "lessons": [
-                _L("Build an account list and the ad structure", "13 min", M2_L1),
-                _L("Write ads that read as news", "12 min", M2_L2),
-                _L("After the click: pages and trustworthy data", "13 min", M2_L3, M2_L3_QUIZ),
-            ],
-        },
-        {
-            "title": "Module 3: Case Study Ads",
-            "lessons": [
-                _L("Choose proof that fits the buyer", "13 min", M3_L1),
-                _L("Build a case page a skeptic believes", "12 min", M3_L2),
-                _L("Run proof ads and keep the library honest", "12 min", M3_L3, M3_L3_QUIZ),
-            ],
-        },
-        {
-            "title": "Module 4: Webinars as Attraction Offers",
-            "lessons": [
-                _L("Design the offer and the registration honestly", "13 min", M4_L1),
-                _L("Build a thirty minute enterprise session", "13 min", M4_L2, M4_L2_QUIZ),
-            ],
-        },
-        {
-            "title": "Module 5: Measure Pipeline, Not Clicks",
-            "lessons": [
-                _L("The metrics ladder and the honest audit", "13 min", M5_L1),
-                _L("A weekly pipeline report and decision rules", "13 min", M5_L2, M5_L2_QUIZ),
+""",
+                    "quiz": {
+                        "title": 'Knowledge Check',
+                        "pass_pct": 70,
+                        "questions": [
+                            {
+                                "prompt": "In Varritech's cold Meta audit, what return did $47,109 of spend produce?",
+                                "options": ['0.11x', '2.5x', '10x', '6.41x'],
+                                "correct_index": 0,
+                                "explanation": '57 Meta reported purchases worth $5,176 gave 0.11x. The note also says Meta overcounts buyers.',
+                            },
+                            {
+                                "prompt": 'Which metric should headline your weekly report to an enterprise client?',
+                                "options": ['Clicks', 'Qualified meetings with target accounts', 'Impressions', 'Likes'],
+                                "correct_index": 1,
+                                "explanation": 'Clicks belong in diagnostics. Qualified meetings and pipeline show a buying group is moving.',
+                            },
+                            {
+                                "prompt": 'Why set stop and keep rules before you see the numbers?',
+                                "options": ['It lowers CPM', 'It looks professional', 'To avoid bending the rule to fit the result', 'Platforms require it'],
+                                "correct_index": 2,
+                                "explanation": "Varritech's CPM guard grew from a first version that paused 8 of 10 new ads at tiny spend. Rules need a minimum spend and a clear keep condition.",
+                            },
+                            {
+                                "prompt": 'Two campaigns: one at $1.35 per click costing $264 per trial, one at $4.71 per click costing $150 per trial. Which do you scale?',
+                                "options": ['Both equally', 'Neither', 'The cheaper click', 'The lower cost per trial'],
+                                "correct_index": 3,
+                                "explanation": 'Rank by the result that matters. The cheap clicks dropped off at the email entry step.',
+                            },
+                        ],
+                    },
+                },
             ],
         },
     ],

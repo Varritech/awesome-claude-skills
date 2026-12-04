@@ -5,29 +5,29 @@
 #          memory notes on mission control, retainers, support plans and disputes
 
 COURSE = {
-    "slug": "retain-and-expand-enterprise",
-    "title": "Retain and Expand Enterprise Accounts",
-    "subtitle": "Mission control reporting, QBRs, retainers and support plans, land-and-expand, and scope disputes you can settle on paper",
-    "category": "Business",
-    "badge": "Enterprise Track",
-    "badge_color": "purple",
-    "level": "Advanced",
-    "level_color": "purple",
-    "instructor": "Cristiano Varriale",
-    "initials": "CV",
-    "duration": "4h",
-    "price": None,
-    "cta_label": "Start Course",
-    "cta_color": "green",
-    "sort_order": 28,
-    "published": True,
+    'slug': 'retain-and-expand-enterprise',
+    'title': 'Retain and Expand Enterprise Accounts',
+    'subtitle': 'Mission control reporting, QBRs, retainers and support plans, land-and-expand, and scope disputes you can settle on paper',
+    'category': 'Business',
+    'badge': 'Enterprise Track',
+    'badge_color': 'purple',
+    'level': 'Advanced',
+    'level_color': 'purple',
+    'instructor': 'Cristiano Varriale',
+    'initials': 'CV',
+    'duration': '4h',
+    'price': None,
+    'cta_label': 'Start Course',
+    'cta_color': 'green',
+    'sort_order': 28,
+    'published': True,
     "modules": [
         {
-            "title": "Module 1: Mission Control Reporting",
+            "title": 'Module 1: Mission Control Reporting',
             "lessons": [
                 {
-                    "title": "Curated beats raw: why the client gets a dashboard, not a board login",
-                    "duration": "18 min",
+                    "title": 'Curated beats raw: why the client gets a dashboard, not a board login',
+                    "duration": '18 min',
                     "body_md": """Most agencies think transparency means giving the client a login to the project board. At enterprise scale this backfires. The client opens the board only when they are already worried, reads an uncurated snapshot of work in progress, and over-reads it. A card parked in "needs your input" while your team is mid-revision looks like a stall. You manufacture the anxiety you were trying to prevent.
 
 ## What the research actually supports
@@ -74,8 +74,8 @@ For Mitchell Martin, a $200M staffing firm established in 1984 that we built a l
 - Treating the dashboard as a replacement for the written update.""",
                 },
                 {
-                    "title": "Rules for what a client dashboard may and may not show",
-                    "duration": "20 min",
+                    "title": 'Rules for what a client dashboard may and may not show',
+                    "duration": '20 min',
                     "body_md": """A client dashboard is a promise about tone as much as data. Every field you show is read by someone who is deciding whether to renew. These are the rules we learned the hard way across several enterprise and growth-stage clients. Each one exists because a real page once got it wrong.
 
 ## Rule one: never show hours on a fixed-price engagement
@@ -127,8 +127,8 @@ A page that shows work as backlog when it is built reads as no progress. If the 
 - Leaving finished work off the page, so progress looks empty.""",
                 },
                 {
-                    "title": "Keeping it true: the update claw and its guardrails",
-                    "duration": "22 min",
+                    "title": 'Keeping it true: the update claw and its guardrails',
+                    "duration": '22 min',
                     "body_md": """A dashboard goes stale the moment people get busy. A stale page reads as no progress, and clients read what is in front of them. We had a board that showed eleven built features as backlog. The fix was a scheduled job that checks what actually happened and updates the board, and with it the dashboard. This lesson covers the design, because the guardrails matter more than the automation.
 
 ## What the job does
@@ -176,52 +176,32 @@ The hourly job now runs in the cloud, not on a laptop, with the old local schedu
 - Running the same job on two machines.
 - Treating automation as a substitute for the written update.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Why does a raw board login often increase client anxiety?",
-                                "options": [
-                                    "It is slow to load",
-                                    "It is read cold when the client is already worried, uncurated and without context",
-                                    "It costs the client money",
-                                    "It hides all progress",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Pulled, uncurated, in-progress snapshots get over-read. Pushed, curated updates of completed work build trust.",
+                                "prompt": 'Why does a raw board login often increase client anxiety?',
+                                "options": ['It is read cold when the client is already worried, uncurated and without context', 'It is slow to load', 'It costs the client money', 'It hides all progress'],
+                                "correct_index": 0,
+                                "explanation": 'Pulled, uncurated, in-progress snapshots get over-read. Pushed, curated updates of completed work build trust.',
                             },
                             {
-                                "prompt": "What should a client dashboard show for a fixed-price engagement instead of hours?",
-                                "options": [
-                                    "Hours in smaller type",
-                                    "Outcomes and dates",
-                                    "Nothing at all",
-                                    "Contractor names",
-                                ],
+                                "prompt": 'What should a client dashboard show for a fixed-price engagement instead of hours?',
+                                "options": ['Hours in smaller type', 'Outcomes and dates', 'Nothing at all', 'Contractor names'],
                                 "correct_index": 1,
-                                "explanation": "On fixed-price work an hours figure acts as a bill. Show outcomes and dates.",
+                                "explanation": 'On fixed-price work an hours figure acts as a bill. Show outcomes and dates.',
                             },
                             {
-                                "prompt": "Which action is outside what the update claw may do?",
-                                "options": [
-                                    "Comment on a task",
-                                    "Move a status forward on high confidence",
-                                    "Mark a task complete",
-                                    "Tag its change as automatic",
-                                ],
+                                "prompt": 'Which action is outside what the update claw may do?',
+                                "options": ['Comment on a task', 'Move a status forward on high confidence', 'Mark a task complete', 'Tag its change as automatic'],
                                 "correct_index": 2,
-                                "explanation": "Status moves forward only and never to complete, because humans own completion.",
+                                "explanation": 'Status moves forward only and never to complete, because humans own completion.',
                             },
                             {
-                                "prompt": "Why run the job in dry mode first?",
-                                "options": [
-                                    "It is faster",
-                                    "It writes nothing, so you can review proposals before trusting live writes",
-                                    "It uses less money",
-                                    "It resets the board",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Dry mode lets you check proposals and drops against reality without changing a board.",
+                                "prompt": 'Why run the job in dry mode first?',
+                                "options": ['It is faster', 'It uses less money', 'It resets the board', 'It writes nothing, so you can review proposals before trusting live writes'],
+                                "correct_index": 3,
+                                "explanation": 'Dry mode lets you check proposals and drops against reality without changing a board.',
                             },
                         ],
                     },
@@ -229,11 +209,11 @@ The hourly job now runs in the cloud, not on a laptop, with the old local schedu
             ],
         },
         {
-            "title": "Module 2: Quarterly Business Reviews",
+            "title": 'Module 2: Quarterly Business Reviews',
             "lessons": [
                 {
-                    "title": "Build a QBR around decisions, not activity",
-                    "duration": "22 min",
+                    "title": 'Build a QBR around decisions, not activity',
+                    "duration": '22 min',
                     "body_md": """A quarterly business review is the meeting where an enterprise sponsor decides whether to keep spending with you, spend more, or look elsewhere. Treat it as a sales call that happens to contain a report. The mistake most agencies make is to present everything they did. Your sponsor needs to take three things into their own meeting upstairs: what changed, what it is worth, and what to decide.
 
 ## The cover is the whole report
@@ -281,8 +261,8 @@ Our sprint review deck follows a fixed order that clients recognise: cover, sect
 - Leaving the meeting without a recorded decision.""",
                 },
                 {
-                    "title": "Run the weekly loop so the QBR has no surprises",
-                    "duration": "22 min",
+                    "title": 'Run the weekly loop so the QBR has no surprises',
+                    "duration": '22 min',
                     "body_md": """A QBR goes well when it contains nothing the sponsor has not already seen. That is only possible if the weekly loop runs without gaps. The loop is: agenda from the live board, the call, the recording, the board update, and the pushed written update. Skip any link and the quarter fills with surprises.
 
 ## The call is a decision-forcing function
@@ -334,52 +314,32 @@ A commitment from last week that silently disappears. Reconciling every prior "n
 - Summarising from memory instead of the transcript.
 - Letting a slipped item go unmentioned.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "What belongs on the cover of a QBR document?",
-                                "options": [
-                                    "Every ticket closed",
-                                    "The finding, risks with decisions attached, and decisions needed",
-                                    "The team's hours",
-                                    "A year-long roadmap",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "The cover is the whole report: finding, decisions and next steps, with detail beneath.",
+                                "prompt": 'What belongs on the cover of a QBR document?',
+                                "options": ['The finding, risks with decisions attached, and decisions needed', 'Every ticket closed', "The team's hours", 'A year-long roadmap'],
+                                "correct_index": 0,
+                                "explanation": 'The cover is the whole report: finding, decisions and next steps, with detail beneath.',
                             },
                             {
-                                "prompt": "No decision is pending before the weekly call. What do you do?",
-                                "options": [
-                                    "Hold it and read the report aloud",
-                                    "Cancel the call",
-                                    "Invite more people",
-                                    "Postpone indefinitely",
-                                ],
+                                "prompt": 'No decision is pending before the weekly call. What do you do?',
+                                "options": ['Hold it and read the report aloud', 'Cancel the call', 'Invite more people', 'Postpone indefinitely'],
                                 "correct_index": 1,
-                                "explanation": "A meeting with nothing to decide teaches the client that meetings are optional.",
+                                "explanation": 'A meeting with nothing to decide teaches the client that meetings are optional.',
                             },
                             {
-                                "prompt": "Why read the call transcript and not only the summary?",
-                                "options": [
-                                    "Summaries are always wrong",
-                                    "Commitments live in the exact words",
-                                    "It is required by law",
-                                    "It makes the board shorter",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Commitments and decisions are in the verbatim, which summaries compress away.",
+                                "prompt": 'Why read the call transcript and not only the summary?',
+                                "options": ['Summaries are always wrong', 'It is required by law', 'Commitments live in the exact words', 'It makes the board shorter'],
+                                "correct_index": 2,
+                                "explanation": 'Commitments and decisions are in the verbatim, which summaries compress away.',
                             },
                             {
-                                "prompt": "What is the failure signature of a weak status report?",
-                                "options": [
-                                    "It is too short",
-                                    "A commitment from last week silently disappears",
-                                    "It uses a traffic light",
-                                    "It is sent on Friday",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Reconciling every prior next item, including slipped ones, separates a real report from a performance.",
+                                "prompt": 'What is the failure signature of a weak status report?',
+                                "options": ['It is too short', 'It uses a traffic light', 'It is sent on Friday', 'A commitment from last week silently disappears'],
+                                "correct_index": 3,
+                                "explanation": 'Reconciling every prior next item, including slipped ones, separates a real report from a performance.',
                             },
                         ],
                     },
@@ -387,11 +347,11 @@ A commitment from last week that silently disappears. Reconciling every prior "n
             ],
         },
         {
-            "title": "Module 3: Retainers and Support Plans",
+            "title": 'Module 3: Retainers and Support Plans',
             "lessons": [
                 {
-                    "title": "Structure a retainer or support plan an enterprise will sign",
-                    "duration": "22 min",
+                    "title": 'Structure a retainer or support plan an enterprise will sign',
+                    "duration": '22 min',
                     "body_md": """After a build, an enterprise client asks the same question: who looks after this? A well-structured support plan answers it and turns a project into recurring revenue. The structure matters more than the price, because a vague plan breeds disputes in month three.
 
 ## Two documents, not one
@@ -442,8 +402,8 @@ A monthly growth retainer at $1,000 covers three named services: ads creation an
 - Naming the retainer so loosely the client cannot say what it covers.""",
                 },
                 {
-                    "title": "The hours bank: bill only what was delivered",
-                    "duration": "20 min",
+                    "title": 'The hours bank: bill only what was delivered',
+                    "duration": '20 min',
                     "body_md": """A support plan with a fixed number of hours needs a bank the client can see. Without it, hours become a rumour. With it, every conversation about overage or renewal starts from a shared number. The central rule, learned through a mistake, is to bill only work that has actually been delivered.
 
 ## The rule
@@ -495,8 +455,8 @@ A client who can see the bank, and can pay any amount toward overage or toward o
 - Hiding the bank, so hours stay a rumour.""",
                 },
                 {
-                    "title": "Invoice it so it gets paid: recurring billing and reminders",
-                    "duration": "22 min",
+                    "title": 'Invoice it so it gets paid: recurring billing and reminders',
+                    "duration": '22 min',
                     "body_md": """A retainer you cannot collect is a hobby. Enterprise finance teams pay on their own schedule, through their own process, and chase reminders only when reminders arrive. Our setup makes the invoice predictable, the reminders automatic and the payment method reusable.
 
 ## The pattern
@@ -541,52 +501,32 @@ The invoice document shows only the product name, not the subscription descripti
 - Sending reminders from a personal mailbox.
 - Putting the services only in a field that does not print.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "A client signed the support framework but no order form exists. How many hours do they have?",
-                                "options": [
-                                    "40",
-                                    "8",
-                                    "Zero defined hours until an order form sets a tier",
-                                    "Unlimited",
-                                ],
+                                "prompt": 'A client signed the support framework but no order form exists. How many hours do they have?',
+                                "options": ['Zero defined hours until an order form sets a tier', '40', '8', 'Unlimited'],
+                                "correct_index": 0,
+                                "explanation": 'The framework does not obligate any tier. The tier lives in the order form.',
+                            },
+                            {
+                                "prompt": 'Which tickets count toward the hours bank?',
+                                "options": ['Every ticket on the board', 'Only tickets in delivered statuses', 'Only tickets created this month', 'Tickets the client viewed'],
+                                "correct_index": 1,
+                                "explanation": 'An allow-list of delivered statuses prevents queued work from being billed.',
+                            },
+                            {
+                                "prompt": 'What should you check after a client pays a large invoice?',
+                                "options": ['That the PDF is blue', 'That the invoice is deleted', 'That a reusable payment method was saved to their customer record', 'That reminders continue'],
                                 "correct_index": 2,
-                                "explanation": "The framework does not obligate any tier. The tier lives in the order form.",
+                                "explanation": 'Every charge must save a payment method so recurring plans can be charged on file.',
                             },
                             {
-                                "prompt": "Which tickets count toward the hours bank?",
-                                "options": [
-                                    "Every ticket on the board",
-                                    "Only tickets in delivered statuses",
-                                    "Only tickets created this month",
-                                    "Tickets the client viewed",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "An allow-list of delivered statuses prevents queued work from being billed.",
-                            },
-                            {
-                                "prompt": "What should you check after a client pays a large invoice?",
-                                "options": [
-                                    "That the PDF is blue",
-                                    "That a reusable payment method was saved to their customer record",
-                                    "That the invoice is deleted",
-                                    "That reminders continue",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Every charge must save a payment method so recurring plans can be charged on file.",
-                            },
-                            {
-                                "prompt": "Why use an invoice-sending subscription for an enterprise retainer?",
-                                "options": [
-                                    "It avoids all fees",
-                                    "It gives accounts payable a document to approve and pay on their own schedule",
-                                    "It prevents reminders",
-                                    "It skips contracts",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Enterprise finance teams expect an invoice to approve, not a surprise card charge.",
+                                "prompt": 'Why use an invoice-sending subscription for an enterprise retainer?',
+                                "options": ['It avoids all fees', 'It prevents reminders', 'It skips contracts', 'It gives accounts payable a document to approve and pay on their own schedule'],
+                                "correct_index": 3,
+                                "explanation": 'Enterprise finance teams expect an invoice to approve, not a surprise card charge.',
                             },
                         ],
                     },
@@ -594,11 +534,11 @@ The invoice document shows only the product name, not the subscription descripti
             ],
         },
         {
-            "title": "Module 4: Land and Expand",
+            "title": 'Module 4: Land and Expand',
             "lessons": [
                 {
-                    "title": "Turn change requests into a pipeline",
-                    "duration": "20 min",
+                    "title": 'Turn change requests into a pipeline',
+                    "duration": '20 min',
                     "body_md": """Expansion rarely arrives as a big proposal. It arrives as a small request on a Tuesday. Most agencies treat those requests as interruptions. A better view is that each request is a purchase signal, and your job is to make it easy to ask and easy to say yes. This lesson turns the change request into a pipeline.
 
 ## Quote everything, including the no-charge items
@@ -644,8 +584,8 @@ For a client with no seat on our project tool, the dashboard shows what we are b
 - Never reading the request list for patterns.""",
                 },
                 {
-                    "title": "The expansion ladder: continuity, phase two and the clean exit",
-                    "duration": "22 min",
+                    "title": 'The expansion ladder: continuity, phase two and the clean exit',
+                    "duration": '22 min',
                     "body_md": """Enterprise accounts expand along a path you can plan. The path has three parts: continuity while the first system runs, a second phase that builds on it, and an exit that is so clean it makes the client want to come back. This lesson sets out each part and the proof that earns the next conversation.
 
 ## Continuity without forcing a subscription
@@ -692,51 +632,31 @@ The Transition and Handoff program is a fixed fee over two months. Month one is 
 - Pushing a plan on a client who wants to own the system.
 - Treating the exit as billable ad hoc work.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Why quote a request at zero instead of just doing it?",
-                                "options": [
-                                    "To avoid paperwork",
-                                    "To keep every change acknowledged and approved without setting a no-charge precedent",
-                                    "To hide the work",
-                                    "To delay the project",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A zero quote preserves the ritual of pricing and approval and avoids teaching the client that changes cost nothing.",
+                                "prompt": 'Why quote a request at zero instead of just doing it?',
+                                "options": ['To keep every change acknowledged and approved without setting a no-charge precedent', 'To avoid paperwork', 'To hide the work', 'To delay the project'],
+                                "correct_index": 0,
+                                "explanation": 'A zero quote preserves the ritual of pricing and approval and avoids teaching the client that changes cost nothing.',
                             },
                             {
-                                "prompt": "What should happen to an idea you will not do now?",
-                                "options": [
-                                    "Delete it",
-                                    "Park it visibly, so it reads as deferred",
-                                    "Ignore it",
-                                    "Promise it at no charge later",
-                                ],
+                                "prompt": 'What should happen to an idea you will not do now?',
+                                "options": ['Delete it', 'Park it visibly, so it reads as deferred', 'Ignore it', 'Promise it at no charge later'],
                                 "correct_index": 1,
-                                "explanation": "A parked idea that stays visible reads as deferred. A deleted one reads as ignored.",
+                                "explanation": 'A parked idea that stays visible reads as deferred. A deleted one reads as ignored.',
                             },
                             {
-                                "prompt": "What is the safest way to use proof in an expansion proposal?",
-                                "options": [
-                                    "Round numbers up",
-                                    "Use only approved, attributed claims and describe method where there is no number",
-                                    "Quote competitors' results",
-                                    "Leave proof out",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Never invent a number. Use sourced claims, or describe how you would measure.",
+                                "prompt": 'What is the safest way to use proof in an expansion proposal?',
+                                "options": ['Round numbers up', "Quote competitors' results", 'Use only approved, attributed claims and describe method where there is no number', 'Leave proof out'],
+                                "correct_index": 2,
+                                "explanation": 'Never invent a number. Use sourced claims, or describe how you would measure.',
                             },
                             {
-                                "prompt": "What defines done on a transition program?",
-                                "options": [
-                                    "The checklist is complete",
-                                    "The incoming team can actually run the system",
-                                    "A fixed date passes",
-                                    "The invoice is paid",
-                                ],
-                                "correct_index": 1,
+                                "prompt": 'What defines done on a transition program?',
+                                "options": ['The checklist is complete', 'A fixed date passes', 'The invoice is paid', 'The incoming team can actually run the system'],
+                                "correct_index": 3,
                                 "explanation": "Nothing is handed over until the client's team can run it. Done is the client's capability.",
                             },
                         ],
@@ -745,11 +665,11 @@ The Transition and Handoff program is a fixed fee over two months. Month one is 
             ],
         },
         {
-            "title": "Module 5: Scope Disputes",
+            "title": 'Module 5: Scope Disputes',
             "lessons": [
                 {
-                    "title": "Reconcile before you argue",
-                    "duration": "24 min",
+                    "title": 'Reconcile before you argue',
+                    "duration": '24 min',
                     "body_md": """Sooner or later an enterprise client will refuse to approve a quote because they say the work was already in the original scope. Money is gated on your answer. The temptation is to defend your estimate. Do not. The answer lives in three places the client can also check, so any spin gets caught.
 
 ## Rule zero: use the document that binds you hardest
@@ -799,8 +719,8 @@ If the original scope was paid to term, anything that was committed and is still
 - Searching only the main branch for work done elsewhere.""",
                 },
                 {
-                    "title": "Prevent the dispute: a symmetric clock and a written record",
-                    "duration": "20 min",
+                    "title": 'Prevent the dispute: a symmetric clock and a written record',
+                    "duration": '20 min',
                     "body_md": """The cheapest dispute is the one that never starts. Most enterprise disputes come from the same cause: one party quietly banking grievances and producing them at the end, when nothing can be fixed and the only available response is a fight. Three habits from our client board doctrine stop that.
 
 ## Make the response clock symmetric
@@ -850,8 +770,8 @@ Every task that depends on the client, such as a decision, an asset, calendar ti
 - Asking for client time only when you need it.""",
                 },
                 {
-                    "title": "Payment disputes and the invoice gate",
-                    "duration": "22 min",
+                    "title": 'Payment disputes and the invoice gate',
+                    "duration": '22 min',
                     "body_md": """Some disputes are not about scope. They are about money: an invoice that sits unpaid, or a card payment the client's bank is reversing. Both have a disciplined response. Neither involves anger. This lesson covers the two tools we use: the invoice gate for unpaid work, and dated evidence for card disputes.
 
 ## The invoice gate
@@ -901,52 +821,32 @@ If a client says the wrong file was published or uploaded, do not assume either 
 - Overstating a weak card dispute.
 - Arguing about a file instead of comparing checksums.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "A client cites a thin spec, but a signed exhibit is more detailed. Which do you reconcile against?",
-                                "options": [
-                                    "The client's thin spec",
-                                    "Your own estimate",
-                                    "The signed exhibit that binds you hardest, and say so",
-                                    "Whichever is cheaper",
-                                ],
+                                "prompt": 'A client cites a thin spec, but a signed exhibit is more detailed. Which do you reconcile against?',
+                                "options": ['The signed exhibit that binds you hardest, and say so', "The client's thin spec", 'Your own estimate', 'Whichever is cheaper'],
+                                "correct_index": 0,
+                                "explanation": 'Conceding on the stronger document turns a price cut into a demonstration of rigour.',
+                            },
+                            {
+                                "prompt": 'If the original scope was paid to term, what follows for a committed but missing item?',
+                                "options": ['It can be re-billed', 'It cannot be re-billed', 'It is dropped from the contract', 'It becomes a new project'],
+                                "correct_index": 1,
+                                "explanation": 'A paid-to-term scope means committed work that is still missing is owed, not re-billable.',
+                            },
+                            {
+                                "prompt": 'What makes a response clock a trust instrument rather than a punishment?',
+                                "options": ['It is secret', 'It only applies to the client', 'It binds both parties, and you credit the invoice when the delay is yours', 'It carries large fines'],
                                 "correct_index": 2,
-                                "explanation": "Conceding on the stronger document turns a price cut into a demonstration of rigour.",
+                                "explanation": 'Symmetry is what makes it a trust instrument.',
                             },
                             {
-                                "prompt": "If the original scope was paid to term, what follows for a committed but missing item?",
-                                "options": [
-                                    "It can be re-billed",
-                                    "It cannot be re-billed",
-                                    "It is dropped from the contract",
-                                    "It becomes a new project",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A paid-to-term scope means committed work that is still missing is owed, not re-billable.",
-                            },
-                            {
-                                "prompt": "What makes a response clock a trust instrument rather than a punishment?",
-                                "options": [
-                                    "It is secret",
-                                    "It binds both parties, and you credit the invoice when the delay is yours",
-                                    "It only applies to the client",
-                                    "It carries large fines",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Symmetry is what makes it a trust instrument.",
-                            },
-                            {
-                                "prompt": "Before deploying an invoice gate, what must you record?",
-                                "options": [
-                                    "The client's passwords",
-                                    "The pre-gate production deployment of each project, with a restore line",
-                                    "Nothing",
-                                    "A press release",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A restore line per project, written before the gate deploys, makes restoring a single step.",
+                                "prompt": 'Before deploying an invoice gate, what must you record?',
+                                "options": ["The client's passwords", 'Nothing', 'A press release', 'The pre-gate production deployment of each project, with a restore line'],
+                                "correct_index": 3,
+                                "explanation": 'A restore line per project, written before the gate deploys, makes restoring a single step.',
                             },
                         ],
                     },

@@ -5,29 +5,29 @@
 #          ~/.varritech/enterprise-proof/manifest.json
 
 COURSE = {
-    "slug": "land-enterprise-accounts",
-    "title": "Land Enterprise Accounts",
-    "subtitle": "Pick the accounts, map the committee, and use referrals, outbound, content and partners to book the meeting",
-    "category": "Business",
-    "badge": "Enterprise Track",
-    "badge_color": "purple",
-    "level": "Advanced",
-    "level_color": "purple",
-    "instructor": "Cristiano Varriale",
-    "initials": "CV",
-    "duration": "4h",
-    "price": None,
-    "cta_label": "Start Course",
-    "cta_color": "green",
-    "sort_order": 25,
-    "published": True,
+    'slug': 'land-enterprise-accounts',
+    'title': 'Land Enterprise Accounts',
+    'subtitle': 'Pick the accounts, map the committee, and use referrals, outbound, content and partners to book the meeting',
+    'category': 'Business',
+    'badge': 'Enterprise Track',
+    'badge_color': 'purple',
+    'level': 'Advanced',
+    'level_color': 'purple',
+    'instructor': 'Cristiano Varriale',
+    'initials': 'CV',
+    'duration': '4h',
+    'price': None,
+    'cta_label': 'Start Course',
+    'cta_color': 'green',
+    'sort_order': 25,
+    'published': True,
     "modules": [
         {
-            "title": "Module 1: Account Selection and the Buying Committee",
+            "title": 'Module 1: Account Selection and the Buying Committee',
             "lessons": [
                 {
-                    "title": "Choose accounts before you choose tactics",
-                    "duration": "15 min",
+                    "title": 'Choose accounts before you choose tactics',
+                    "duration": '15 min',
                     "body_md": """Alex Hormozi's $100M Leads starts with one idea: know exactly who you are talking to before you pick a channel. Account-based marketing (ABM) takes the same idea further. Instead of a broad audience, you pick a short list of named companies and work only those. For an agency chasing enterprise logos, this is the cheapest decision you will make and the one that matters most.
 
 ## Why a short list wins
@@ -78,8 +78,8 @@ The same logic applies to enterprise. Varritech's approved proof includes Rockef
 - Loosening the filter when volume looks low. Fix supply, not standards.""",
                 },
                 {
-                    "title": "Map the buying committee",
-                    "duration": "16 min",
+                    "title": 'Map the buying committee',
+                    "duration": '16 min',
                     "body_md": """An enterprise purchase is rarely one person saying yes. Directional industry figures put the number of people involved at roughly six to eleven, and the more of them you reach, the faster a deal tends to move. Your job in account-based work is to know who those people are before you write a single message.
 
 ## The six roles
@@ -129,8 +129,8 @@ The same pattern shows up in client delivery. Varritech's client board and missi
 - Writing one message for every role. Each role needs its own reason to care.""",
                 },
                 {
-                    "title": "The one-page account plan",
-                    "duration": "14 min",
+                    "title": 'The one-page account plan',
+                    "duration": '14 min',
                     "body_md": """A list tells you who. A map tells you the people. An account plan tells you what you will do this month, in order. It fits on one page, and writing it forces you to admit what you do not yet know.
 
 ## What goes on the page
@@ -178,64 +178,44 @@ The entry offer matters just as much. Varritech's published terms for build quot
 - No kill rule, so dead accounts eat your calendar.
 - Never revisiting the plan after the first week.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Varritech held any lead with an unknown fit or size instead of sending to it. What principle does this show?",
-                                "options": [
-                                    "Volume goals should be met by loosening the fit gate",
-                                    "Fit outranks volume, so you find more fitting accounts instead",
-                                    "Unknown leads are best sent a longer email",
-                                    "A held lead should be deleted"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Account selection is the strategy. When volume is short, the fix is more supply of good fits, not weaker standards."
+                                "prompt": 'Varritech held any lead with an unknown fit or size instead of sending to it. What principle does this show?',
+                                "options": ['Fit outranks volume, so you find more fitting accounts instead', 'Volume goals should be met by loosening the fit gate', 'Unknown leads are best sent a longer email', 'A held lead should be deleted'],
+                                "correct_index": 0,
+                                "explanation": 'Account selection is the strategy. When volume is short, the fix is more supply of good fits, not weaker standards.',
                             },
                             {
-                                "prompt": "Who should you contact first at a target account?",
-                                "options": [
-                                    "Procurement",
-                                    "Legal",
-                                    "The likely champion, or someone who can introduce you",
-                                    "The most senior person you can find, regardless of role"
-                                ],
+                                "prompt": 'Who should you contact first at a target account?',
+                                "options": ['Procurement', 'The likely champion, or someone who can introduce you', 'Legal', 'The most senior person you can find, regardless of role'],
+                                "correct_index": 1,
+                                "explanation": 'Procurement manages terms, not demand. Start with the person who owns the problem or a warm path to them.',
+                            },
+                            {
+                                "prompt": 'What should the entry offer on an account plan look like?',
+                                "options": ['A full bespoke proposal for the whole project', 'An unpaid sample build', 'A paid, small first step such as a scoped diagnostic', 'A discount on a retainer'],
                                 "correct_index": 2,
-                                "explanation": "Procurement manages terms, not demand. Start with the person who owns the problem or a warm path to them."
+                                "explanation": 'Enterprise buyers rarely start with a full project. A paid first step proves fit without unpaid scoping work.',
                             },
                             {
-                                "prompt": "What should the entry offer on an account plan look like?",
-                                "options": [
-                                    "A full bespoke proposal for the whole project",
-                                    "A paid, small first step such as a scoped diagnostic",
-                                    "An unpaid sample build",
-                                    "A discount on a retainer"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Enterprise buyers rarely start with a full project. A paid first step proves fit without unpaid scoping work."
+                                "prompt": 'Why does the account plan include a kill rule?',
+                                "options": ['To punish the account for not replying', 'Because enterprise buyers require one', 'To justify raising your price', 'So that dead accounts stop consuming time and the list stays fresh'],
+                                "correct_index": 3,
+                                "explanation": 'A pre-agreed stopping point protects your calendar and keeps effort on live accounts.',
                             },
-                            {
-                                "prompt": "Why does the account plan include a kill rule?",
-                                "options": [
-                                    "To punish the account for not replying",
-                                    "So that dead accounts stop consuming time and the list stays fresh",
-                                    "Because enterprise buyers require one",
-                                    "To justify raising your price"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A pre-agreed stopping point protects your calendar and keeps effort on live accounts."
-                            }
-                        ]
-                    }
-                }
-            ]
+                        ],
+                    },
+                },
+            ],
         },
         {
-            "title": "Module 2: Referrals and Logo Leverage",
+            "title": 'Module 2: Referrals and Logo Leverage',
             "lessons": [
                 {
-                    "title": "Ask for the introduction, not the lead",
-                    "duration": "15 min",
+                    "title": 'Ask for the introduction, not the lead',
+                    "duration": '15 min',
                     "body_md": """In $100M Leads, Alex Hormozi splits lead generation into the core four: warm outreach, cold outreach, content and paid ads. He names warm outreach as the place to start, because the people who already know you will answer. For an enterprise agency the strongest version of warm outreach is a referral from a current or past client, a peer or a partner.
 
 ## Why referrals fit enterprise
@@ -284,8 +264,8 @@ Varritech's own enterprise plan also treats the case study as a contract matter.
 - Using a client name without permission.""",
                 },
                 {
-                    "title": "Use your logos as leverage",
-                    "duration": "15 min",
+                    "title": 'Use your logos as leverage',
+                    "duration": '15 min',
                     "body_md": """A logo is proof only when it matches the reader. Eugene Schwartz's idea that you must meet the prospect where their awareness sits applies to proof as well. A buyer who has never heard of you needs a name they recognise. A buyer who already knows the category needs a result they can measure.
 
 ## What counts as approved proof
@@ -333,8 +313,8 @@ When writing to a firm with a large public audience, Varritech leads with the au
 - Naming a client contact by personal name without permission.""",
                 },
                 {
-                    "title": "Lead getters: affiliates, partners and your own team",
-                    "duration": "14 min",
+                    "title": 'Lead getters: affiliates, partners and your own team',
+                    "duration": '14 min',
                     "body_md": """Hormozi's $100M Leads adds a second layer beyond the core four. He calls them lead getters: people who bring you leads so that you do not have to. The three that matter most are customers who refer, affiliates (people who promote you for a reward), and employees. Each works in an enterprise agency, but with changes.
 
 ## The three lead getters, adapted
@@ -381,64 +361,44 @@ A caution from Varritech's own records: the cleanest partnerships are written do
 - Giving partners a vague pitch that no one can repeat.
 - Forgetting your own team as a source.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Which referral ask is strongest?",
-                                "options": [
-                                    "Send anyone my way",
-                                    "Do you know anyone who needs an agency?",
-                                    "I saw [Account] just launched something. Do you know [Name] well enough to introduce us?",
-                                    "Can you post about us on social media?"
-                                ],
-                                "correct_index": 2,
-                                "explanation": "A named person at a named account is one small task the referrer can do. Vague asks hand them homework."
+                                "prompt": 'Which referral ask is strongest?',
+                                "options": ['I saw [Account] just launched something. Do you know [Name] well enough to introduce us?', 'Send anyone my way', 'Do you know anyone who needs an agency?', 'Can you post about us on social media?'],
+                                "correct_index": 0,
+                                "explanation": 'A named person at a named account is one small task the referrer can do. Vague asks hand them homework.',
                             },
                             {
-                                "prompt": "What is the rule for numbers used as proof?",
-                                "options": [
-                                    "Round up so the claim looks stronger",
-                                    "Use a range if you are not sure",
-                                    "Use only approved claims you can source, worded as in the library",
-                                    "Use whichever number the client suggests verbally"
-                                ],
-                                "correct_index": 2,
-                                "explanation": "Proof is only useful if it holds up. Never invent or inflate a number."
-                            },
-                            {
-                                "prompt": "Why did the lesson suggest matching proof to the buyer instead of sending every logo?",
-                                "options": [
-                                    "Logos cost money to display",
-                                    "Proof persuades when it matches the buyer's world",
-                                    "Buyers only read the first line",
-                                    "Large logos are always better"
-                                ],
+                                "prompt": 'What is the rule for numbers used as proof?',
+                                "options": ['Round up so the claim looks stronger', 'Use only approved claims you can source, worded as in the library', 'Use a range if you are not sure', 'Use whichever number the client suggests verbally'],
                                 "correct_index": 1,
-                                "explanation": "A result from a similar world reads as relevant. A pile of unrelated logos reads as noise."
+                                "explanation": 'Proof is only useful if it holds up. Never invent or inflate a number.',
                             },
                             {
-                                "prompt": "How should an affiliate arrangement be structured?",
-                                "options": [
-                                    "Verbal, flexible and paid per click",
-                                    "In writing, paid on closed work, with the client relationship owner stated",
-                                    "Paid up front to guarantee effort",
-                                    "Exclusive to one partner for all accounts"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Written terms and payment on closed work protect both sides and keep the incentive clean."
-                            }
-                        ]
-                    }
-                }
-            ]
+                                "prompt": 'Why did the lesson suggest matching proof to the buyer instead of sending every logo?',
+                                "options": ['Logos cost money to display', 'Buyers only read the first line', "Proof persuades when it matches the buyer's world", 'Large logos are always better'],
+                                "correct_index": 2,
+                                "explanation": 'A result from a similar world reads as relevant. A pile of unrelated logos reads as noise.',
+                            },
+                            {
+                                "prompt": 'How should an affiliate arrangement be structured?',
+                                "options": ['Verbal, flexible and paid per click', 'Paid up front to guarantee effort', 'Exclusive to one partner for all accounts', 'In writing, paid on closed work, with the client relationship owner stated'],
+                                "correct_index": 3,
+                                "explanation": 'Written terms and payment on closed work protect both sides and keep the incentive clean.',
+                            },
+                        ],
+                    },
+                },
+            ],
         },
         {
-            "title": "Module 3: Cold Outbound That Books Meetings",
+            "title": 'Module 3: Cold Outbound That Books Meetings',
             "lessons": [
                 {
-                    "title": "Prospect first, fit gate second, send last",
-                    "duration": "16 min",
+                    "title": 'Prospect first, fit gate second, send last',
+                    "duration": '16 min',
                     "body_md": """Cold outreach is the second of Hormozi's core four, and the one that agencies most often wreck. The usual failure is not bad copy. It is sending to the wrong people. The fix is a fixed order of operations: prospect, then fit gate, then send. Never run the sender on a stale pool.
 
 ## The three stages
@@ -484,8 +444,8 @@ Varritech also keeps a no-bounce-pause rule for these lanes: a bad mailbox is ro
 - Stopping the whole lane when one mailbox misbehaves.""",
                 },
                 {
-                    "title": "The email format: one true fact, one idea, one proof, a P.S. that hands over work",
-                    "duration": "17 min",
+                    "title": 'The email format: one true fact, one idea, one proof, a P.S. that hands over work',
+                    "duration": '17 min',
                     "body_md": """Hormozi's published approach to cold email is short, specific and gives before it asks. Varritech's own copy follows a format reviewed against his cold email videos. It ends with a P.S. that hands over a piece of real work already done for the reader.
 
 ## The format
@@ -536,8 +496,8 @@ Keep messages short. Short writing is also an enterprise courtesy: executives re
 - A fact scraped wrongly and never checked.""",
                 },
                 {
-                    "title": "Deliverability, cadence and measuring replies",
-                    "duration": "15 min",
+                    "title": 'Deliverability, cadence and measuring replies',
+                    "duration": '15 min',
                     "body_md": """A perfect email that lands in spam books no meetings. Cold outbound at enterprise grade needs clean sending infrastructure, a sane cadence and honest measurement. Treat these as part of the craft.
 
 ## What to check
@@ -586,64 +546,44 @@ Directional vendor data suggests that generic cold email to very large companies
 - Changing copy when the real problem is authentication.
 - Ignoring regional law.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "What is the correct order for an outbound run?",
-                                "options": [
-                                    "Send, then prospect, then gate",
-                                    "Gate, then send, then prospect",
-                                    "Prospect, then fit gate, then send",
-                                    "Prospect and send together, gate afterwards"
-                                ],
-                                "correct_index": 2,
-                                "explanation": "Sending last on a gated, fresh pool prevents stale or poor-fit sends."
+                                "prompt": 'What is the correct order for an outbound run?',
+                                "options": ['Prospect, then fit gate, then send', 'Send, then prospect, then gate', 'Gate, then send, then prospect', 'Prospect and send together, gate afterwards'],
+                                "correct_index": 0,
+                                "explanation": 'Sending last on a gated, fresh pool prevents stale or poor-fit sends.',
                             },
                             {
-                                "prompt": "What does the P.S. do in the Hormozi-style cold email?",
-                                "options": [
-                                    "Repeats the signature",
-                                    "Adds a discount code",
-                                    "Hands over a real piece of work already done for the reader",
-                                    "Lists your services"
-                                ],
-                                "correct_index": 2,
-                                "explanation": "The P.S. gives before it asks. It must be true for the lead and taken from their own situation."
-                            },
-                            {
-                                "prompt": "A mailbox starts bouncing. What is the Varritech rule?",
-                                "options": [
-                                    "Pause the whole lane until it is fixed",
-                                    "Rotate the bad mailbox and keep the lane running",
-                                    "Send faster to compensate",
-                                    "Delete the list"
-                                ],
+                                "prompt": 'What does the P.S. do in the Hormozi-style cold email?',
+                                "options": ['Repeats the signature', 'Hands over a real piece of work already done for the reader', 'Adds a discount code', 'Lists your services'],
                                 "correct_index": 1,
-                                "explanation": "A bounce points to one mailbox or list. The lane keeps running while the cause is fixed."
+                                "explanation": 'The P.S. gives before it asks. It must be true for the lead and taken from their own situation.',
                             },
                             {
-                                "prompt": "Which metric should you track to judge an outbound lane?",
-                                "options": [
-                                    "Open rate",
-                                    "Emails sent per day",
-                                    "Meetings booked per hundred accounts contacted",
-                                    "Number of followers gained"
-                                ],
+                                "prompt": 'A mailbox starts bouncing. What is the Varritech rule?',
+                                "options": ['Pause the whole lane until it is fixed', 'Send faster to compensate', 'Rotate the bad mailbox and keep the lane running', 'Delete the list'],
                                 "correct_index": 2,
-                                "explanation": "Meetings are the outcome. Opens and volume are activity."
-                            }
-                        ]
-                    }
-                }
-            ]
+                                "explanation": 'A bounce points to one mailbox or list. The lane keeps running while the cause is fixed.',
+                            },
+                            {
+                                "prompt": 'Which metric should you track to judge an outbound lane?',
+                                "options": ['Open rate', 'Emails sent per day', 'Number of followers gained', 'Meetings booked per hundred accounts contacted'],
+                                "correct_index": 3,
+                                "explanation": 'Meetings are the outcome. Opens and volume are activity.',
+                            },
+                        ],
+                    },
+                },
+            ],
         },
         {
-            "title": "Module 4: Content Procurement Will Forward",
+            "title": 'Module 4: Content Procurement Will Forward',
             "lessons": [
                 {
-                    "title": "Content that survives a forward",
-                    "duration": "15 min",
+                    "title": 'Content that survives a forward',
+                    "duration": '15 min',
                     "body_md": """Content is the third of Hormozi's core four. For consumer brands the goal is attention. For enterprise, the goal is different: you want a document that a champion will forward to a boss, a technical reviewer or procurement, and that still makes sense when you are not in the room.
 
 ## What gets forwarded
@@ -691,8 +631,8 @@ Varritech also states which numbers are real and which are not. Used in marketin
 - Posting and waiting. Send it to named people.""",
                 },
                 {
-                    "title": "The case study procurement trusts",
-                    "duration": "16 min",
+                    "title": 'The case study procurement trusts',
+                    "duration": '16 min',
                     "body_md": """A case study is the most-forwarded asset in enterprise sales, and the one most agencies write badly. Procurement and technical reviewers are looking for risk. A good case study shows how risk was handled, not only how good the result looks.
 
 ## The structure
@@ -741,64 +681,44 @@ The delivery section can draw on how Varritech runs work: quotes are not to exce
 - A case study that reads like an ad.
 - Leaving permission to chance.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "What makes an enterprise content asset worth forwarding?",
-                                "options": [
-                                    "A clever hook and a bold claim",
-                                    "A clear, specific, sourced document that answers a colleague's question",
-                                    "A very long report",
-                                    "A video with music"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Champions forward material that makes them look informed and that stands on its own."
+                                "prompt": 'What makes an enterprise content asset worth forwarding?',
+                                "options": ["A clear, specific, sourced document that answers a colleague's question", 'A clever hook and a bold claim', 'A very long report', 'A video with music'],
+                                "correct_index": 0,
+                                "explanation": 'Champions forward material that makes them look informed and that stands on its own.',
                             },
                             {
-                                "prompt": "Which case-study section do procurement and technical reviewers value most and competitors often skip?",
-                                "options": [
-                                    "The headline",
-                                    "How it was delivered",
-                                    "The logo grid",
-                                    "The testimonial quote"
-                                ],
+                                "prompt": 'Which case-study section do procurement and technical reviewers value most and competitors often skip?',
+                                "options": ['The headline', 'How it was delivered', 'The logo grid', 'The testimonial quote'],
                                 "correct_index": 1,
-                                "explanation": "Reviewers look for risk. Showing the delivery process answers that directly."
+                                "explanation": 'Reviewers look for risk. Showing the delivery process answers that directly.',
                             },
                             {
-                                "prompt": "How should an unnamed case study describe its client?",
-                                "options": [
-                                    "By a made-up name",
-                                    "By industry and size only, with no invented outcome numbers",
-                                    "By the founder's name",
-                                    "By a public competitor's example"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Describe the client by industry and size, and keep results to what is real."
-                            },
-                            {
-                                "prompt": "How should a directional benchmark appear in your content?",
-                                "options": [
-                                    "As a guaranteed result",
-                                    "Without a source",
-                                    "Labelled as directional or expected, with its source",
-                                    "Rounded up to the best case"
-                                ],
+                                "prompt": 'How should an unnamed case study describe its client?',
+                                "options": ['By a made-up name', "By the founder's name", 'By industry and size only, with no invented outcome numbers', "By a public competitor's example"],
                                 "correct_index": 2,
-                                "explanation": "Labelling and sourcing protect your credibility with buyers who test claims."
-                            }
-                        ]
-                    }
-                }
-            ]
+                                "explanation": 'Describe the client by industry and size, and keep results to what is real.',
+                            },
+                            {
+                                "prompt": 'How should a directional benchmark appear in your content?',
+                                "options": ['As a guaranteed result', 'Without a source', 'Rounded up to the best case', 'Labelled as directional or expected, with its source'],
+                                "correct_index": 3,
+                                "explanation": 'Labelling and sourcing protect your credibility with buyers who test claims.',
+                            },
+                        ],
+                    },
+                },
+            ],
         },
         {
-            "title": "Module 5: Events and Partners",
+            "title": 'Module 5: Events and Partners',
             "lessons": [
                 {
-                    "title": "Small events and dinners that make introductions",
-                    "duration": "14 min",
+                    "title": 'Small events and dinners that make introductions',
+                    "duration": '14 min',
                     "body_md": """Paid ads are the fourth of the core four, and for most agencies they are a poor first move at enterprise level. A better use of early budget is a small event that puts your account list in a room, or on a call, with each other and with you. A dinner, a roundtable or a short workshop is account-based marketing in person.
 
 ## Why small works
@@ -846,8 +766,8 @@ Varritech's own sales guidance for calls also applies in the room: discovery fir
 - Forgetting to record what each guest said.""",
                 },
                 {
-                    "title": "Partners, subcontracting and the prime route",
-                    "duration": "16 min",
+                    "title": 'Partners, subcontracting and the prime route',
+                    "duration": '16 min',
                     "body_md": """Many enterprise buyers do not hire small agencies directly. They hire a larger firm, a systems integrator or a platform partner, and that firm brings in specialists. Subcontracting is a legitimate, faster route to an enterprise logo, and it fits a boutique.
 
 ## The partner routes
@@ -895,8 +815,8 @@ Varritech's agreements also teach a practical point for partner work: parties ar
 - Bidding blind against an incumbent.""",
                 },
                 {
-                    "title": "Your 90-day enterprise landing plan",
-                    "duration": "15 min",
+                    "title": 'Your 90-day enterprise landing plan',
+                    "duration": '15 min',
                     "body_md": """You now have the pieces: a scored list, a committee map, referrals, outbound, content, events and partners. This lesson puts them into one ninety-day plan so that every week has a defined job. The goal is a small number of real meetings with the right people, not a busy calendar.
 
 ## The plan at a glance
@@ -943,57 +863,37 @@ The next course, Sell Without Pitching, picks up from a booked meeting and cover
 - Skipping the review and repeating weak moves.
 - Dropping the plan when delivery gets busy.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Why are small events (8 to 12 seats) useful for enterprise accounts?",
-                                "options": [
-                                    "They are cheaper than every other channel",
-                                    "Each guest gets real attention and you have a named reason to write to them",
-                                    "They replace outbound entirely",
-                                    "They guarantee a sale"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Small rooms create personal context and follow-up material for named accounts."
+                                "prompt": 'Why are small events (8 to 12 seats) useful for enterprise accounts?',
+                                "options": ['Each guest gets real attention and you have a named reason to write to them', 'They are cheaper than every other channel', 'They replace outbound entirely', 'They guarantee a sale'],
+                                "correct_index": 0,
+                                "explanation": 'Small rooms create personal context and follow-up material for named accounts.',
                             },
                             {
-                                "prompt": "Who should you contact at a larger firm when pursuing a subcontract route?",
-                                "options": [
-                                    "The sales team about their quota",
-                                    "The partner or alliance manager",
-                                    "The receptionist",
-                                    "Their procurement department"
-                                ],
+                                "prompt": 'Who should you contact at a larger firm when pursuing a subcontract route?',
+                                "options": ['The sales team about their quota', 'The partner or alliance manager', 'The receptionist', 'Their procurement department'],
                                 "correct_index": 1,
-                                "explanation": "Partner managers decide which specialists the firm brings into deals."
+                                "explanation": 'Partner managers decide which specialists the firm brings into deals.',
                             },
                             {
-                                "prompt": "Which is the most realistic goal for a 90-day plan?",
-                                "options": [
-                                    "Close several enterprise contracts",
-                                    "Start conversations with the right people that can mature",
-                                    "Reach 10,000 contacts",
-                                    "Replace all delivery work"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Enterprise deals take months. The plan builds the pipeline, and the close comes later."
+                                "prompt": 'Which is the most realistic goal for a 90-day plan?',
+                                "options": ['Close several enterprise contracts', 'Reach 10,000 contacts', 'Start conversations with the right people that can mature', 'Replace all delivery work'],
+                                "correct_index": 2,
+                                "explanation": 'Enterprise deals take months. The plan builds the pipeline, and the close comes later.',
                             },
                             {
-                                "prompt": "What should happen to an account that does not move after the agreed touches?",
-                                "options": [
-                                    "Keep contacting weekly forever",
-                                    "Apply the kill rule and park it for a quarter",
-                                    "Lower your price",
-                                    "Delete the company from the sheet permanently"
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A kill rule frees effort for live accounts and keeps the list honest."
-                            }
-                        ]
-                    }
-                }
-            ]
-        }
+                                "prompt": 'What should happen to an account that does not move after the agreed touches?',
+                                "options": ['Keep contacting weekly forever', 'Lower your price', 'Delete the company from the sheet permanently', 'Apply the kill rule and park it for a quarter'],
+                                "correct_index": 3,
+                                "explanation": 'A kill rule frees effort for live accounts and keeps the list honest.',
+                            },
+                        ],
+                    },
+                },
+            ],
+        },
     ],
 }

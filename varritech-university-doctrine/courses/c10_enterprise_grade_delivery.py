@@ -5,29 +5,29 @@
 #          ~/.varritech/enterprise-proof/manifest.json
 
 COURSE = {
-    "slug": "deliver-at-enterprise-grade",
-    "title": "Deliver AI and Design at Enterprise Grade",
-    "subtitle": "Discovery to PRD, auditable AI agents, brand-safe design systems, QA you can prove, and a security posture a procurement team will sign off",
-    "category": "Business",
-    "badge": "Enterprise Track",
-    "badge_color": "purple",
-    "level": "Advanced",
-    "level_color": "purple",
-    "instructor": "Cristiano Varriale",
-    "initials": "CV",
-    "duration": "4h",
-    "price": None,
-    "cta_label": "Start Course",
-    "cta_color": "green",
-    "sort_order": 27,
-    "published": True,
+    'slug': 'deliver-at-enterprise-grade',
+    'title': 'Deliver AI and Design at Enterprise Grade',
+    'subtitle': 'Discovery to PRD, auditable AI agents, brand-safe design systems, QA you can prove, and a security posture a procurement team will sign off',
+    'category': 'Business',
+    'badge': 'Enterprise Track',
+    'badge_color': 'purple',
+    'level': 'Advanced',
+    'level_color': 'purple',
+    'instructor': 'Cristiano Varriale',
+    'initials': 'CV',
+    'duration': '4h',
+    'price': None,
+    'cta_label': 'Start Course',
+    'cta_color': 'green',
+    'sort_order': 27,
+    'published': True,
     "modules": [
         {
-            "title": "Module 1: Discovery to PRD",
+            "title": 'Module 1: Discovery to PRD',
             "lessons": [
                 {
-                    "title": "Understand before you quote",
-                    "duration": "18 min",
+                    "title": 'Understand before you quote',
+                    "duration": '18 min',
                     "body_md": """Enterprise buyers do not punish a slow quote. They punish a wrong one. At Varritech the rule is simple: no one writes code, and no one quotes a number, until the work is understood. This lesson is the first gate in the Development SOP, and it is the cheapest quality control you will ever add.
 
 ## The four outputs of the understand phase
@@ -78,8 +78,8 @@ On client systems with a large public audience, such as the Rockefeller Center w
 - Skipping the public interface. That is where enterprise integrations break.""",
                 },
                 {
-                    "title": "From conversation to PRD",
-                    "duration": "20 min",
+                    "title": 'From conversation to PRD',
+                    "duration": '20 min',
                     "body_md": """A discovery call produces opinions. A PRD produces a build. The gap between them is where enterprise projects drift, because every stakeholder remembers a different meeting. Varritech closes the gap by turning the conversation and the codebase understanding into one product requirements document, written in the same template every time.
 
 ## The template
@@ -129,8 +129,8 @@ The live AI copilot we built for Mitchell Martin, a $200M staffing firm establis
 - Hiding the PRD in a tool the client has no seat in. Send it as a document.""",
                 },
                 {
-                    "title": "Acceptance criteria and estimates that survive procurement",
-                    "duration": "22 min",
+                    "title": 'Acceptance criteria and estimates that survive procurement',
+                    "duration": '22 min',
                     "body_md": """Procurement teams do not read your PRD for taste. They read it for things they can test. Acceptance criteria and the estimate are the two parts that decide whether a change order is a quick signature or a three-week argument. This lesson covers both, using the house format from the Development SOP.
 
 ## Acceptance criteria
@@ -186,52 +186,32 @@ On a fixed-price client board we leave hours off the visible tickets, because an
 - Writing criteria as feelings, such as "feels fast".
 - Putting hours on a fixed-price client board.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "When may you give the client a number for a new piece of work?",
-                                "options": [
-                                    "On the discovery call, to keep momentum",
-                                    "After the understand phase is complete",
-                                    "Only after the build starts",
-                                    "After the first invoice is paid",
-                                ],
+                                "prompt": 'When may you give the client a number for a new piece of work?',
+                                "options": ['After the understand phase is complete', 'On the discovery call, to keep momentum', 'Only after the build starts', 'After the first invoice is paid'],
+                                "correct_index": 0,
+                                "explanation": 'The SOP says never quote before the understand phase is complete. A number before that is a guess.',
+                            },
+                            {
+                                "prompt": 'Which section of the PRD must not contain file paths or code snippets?',
+                                "options": ['User Stories', 'Implementation Decisions', 'Problem Statement', 'Out of Scope'],
                                 "correct_index": 1,
-                                "explanation": "The SOP says never quote before the understand phase is complete. A number before that is a guess.",
+                                "explanation": 'Implementation Decisions lists modules and interfaces but avoids file paths and snippets because they go stale quickly.',
                             },
                             {
-                                "prompt": "Which section of the PRD must not contain file paths or code snippets?",
-                                "options": [
-                                    "User Stories",
-                                    "Problem Statement",
-                                    "Implementation Decisions",
-                                    "Out of Scope",
-                                ],
+                                "prompt": 'A ticket has two unknowns. What does the estimation rule require?',
+                                "options": ['Drop the estimate until the unknowns are solved', 'Add ten percent', 'Double the upper bound and flag it estimate-conditional', 'Quote the lower bound'],
                                 "correct_index": 2,
-                                "explanation": "Implementation Decisions lists modules and interfaces but avoids file paths and snippets because they go stale quickly.",
+                                "explanation": 'Two or more unknowns, or an unfamiliar module, doubles the upper bound.',
                             },
                             {
-                                "prompt": "A ticket has two unknowns. What does the estimation rule require?",
-                                "options": [
-                                    "Drop the estimate until the unknowns are solved",
-                                    "Add ten percent",
-                                    "Double the upper bound and flag it estimate-conditional",
-                                    "Quote the lower bound",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "Two or more unknowns, or an unfamiliar module, doubles the upper bound.",
-                            },
-                            {
-                                "prompt": "Why are hours kept off tickets on a fixed-price client board?",
-                                "options": [
-                                    "Hours are always secret",
-                                    "A time estimate there reads as a bill and invites arithmetic",
-                                    "ClickUp cannot store hours",
-                                    "Clients dislike numbers",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "On fixed-price work a time estimate on a client-visible ticket is a bill, not a status.",
+                                "prompt": 'Why are hours kept off tickets on a fixed-price client board?',
+                                "options": ['Hours are always secret', 'ClickUp cannot store hours', 'Clients dislike numbers', 'A time estimate there reads as a bill and invites arithmetic'],
+                                "correct_index": 3,
+                                "explanation": 'On fixed-price work a time estimate on a client-visible ticket is a bill, not a status.',
                             },
                         ],
                     },
@@ -239,11 +219,11 @@ On a fixed-price client board we leave hours off the visible tickets, because an
             ],
         },
         {
-            "title": "Module 2: Auditable AI Agent Architecture",
+            "title": 'Module 2: Auditable AI Agent Architecture',
             "lessons": [
                 {
-                    "title": "Design agents that can be audited",
-                    "duration": "20 min",
+                    "title": 'Design agents that can be audited',
+                    "duration": '20 min',
                     "body_md": """An enterprise will let you put an AI agent near its people only if it can answer one question afterwards: what did it do, and why. Auditability is not a feature you add at the end. It is a set of design choices made on the first day. This lesson covers the choices that held up on our live sales-call copilot.
 
 ## Principle one: rewrite the whole result, do not append fragments
@@ -293,8 +273,8 @@ On the copilot we built for Mitchell Martin, a live profile regenerates on every
 - Logging only the final answer. Auditors want the input too.""",
                 },
                 {
-                    "title": "Grounding guards: an agent that invents nothing",
-                    "duration": "20 min",
+                    "title": 'Grounding guards: an agent that invents nothing',
+                    "duration": '20 min',
                     "body_md": """Nothing ends an enterprise pilot faster than an AI that states something false with confidence. On a live call, a draft profile that shows invented years of experience or an employer nobody mentioned is a trust failure the client sees in front of their own customer. The fix is not a better prompt alone. It is a guard in code that checks every claim against the source.
 
 ## What a grounding guard does
@@ -346,8 +326,8 @@ A real call on our copilot included the phrase "hundred and twenty five years", 
 - Showing sample data when the source is empty. That reads as invented data.""",
                 },
                 {
-                    "title": "Proving it works: the evaluation ladder",
-                    "duration": "22 min",
+                    "title": 'Proving it works: the evaluation ladder',
+                    "duration": '22 min',
                     "body_md": """An enterprise reviewer does not accept "it worked in the demo". They want evidence that it works on messy input and keeps working after changes. The evaluation ladder is the sequence we use to move an AI feature from flaky to solid, and it produces the evidence a security or procurement team can read.
 
 ## The ladder, in order
@@ -399,52 +379,32 @@ The step that caught the most important bug on our copilot was the last one. Rep
 - Skipping the real-storage replay because staging looked fine.
 - Reporting a pass rate with no failing cases listed.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Why rewrite the whole list from the whole transcript on each line instead of appending fragments?",
-                                "options": [
-                                    "It is cheaper per call",
-                                    "The output stays a reproducible function of the source and does not drift",
-                                    "It avoids using a model at all",
-                                    "It makes the transcript shorter",
-                                ],
+                                "prompt": 'Why rewrite the whole list from the whole transcript on each line instead of appending fragments?',
+                                "options": ['The output stays a reproducible function of the source and does not drift', 'It is cheaper per call', 'It avoids using a model at all', 'It makes the transcript shorter'],
+                                "correct_index": 0,
+                                "explanation": 'Rewriting from the full source keeps output reproducible and prevents the drift that fragment appending causes.',
+                            },
+                            {
+                                "prompt": 'A model call returns an empty reply. What should the system do with the list the user can see?',
+                                "options": ['Clear it', 'Keep it unchanged', 'Replace it with sample data', 'Show an error banner and delete the rows'],
                                 "correct_index": 1,
-                                "explanation": "Rewriting from the full source keeps output reproducible and prevents the drift that fragment appending causes.",
+                                "explanation": 'Never wipe visible state on an empty or failed reply.',
                             },
                             {
-                                "prompt": "A model call returns an empty reply. What should the system do with the list the user can see?",
-                                "options": [
-                                    "Clear it",
-                                    "Replace it with sample data",
-                                    "Keep it unchanged",
-                                    "Show an error banner and delete the rows",
-                                ],
+                                "prompt": 'What does a grounding guard do?',
+                                "options": ['Speeds up the model', 'Translates the transcript', 'Drops statements whose values the source never contained', 'Encrypts the transcript'],
                                 "correct_index": 2,
-                                "explanation": "Never wipe visible state on an empty or failed reply.",
+                                "explanation": 'The guard enforces the no-invention rule in code by checking statements against the normalised source.',
                             },
                             {
-                                "prompt": "What does a grounding guard do?",
-                                "options": [
-                                    "Speeds up the model",
-                                    "Translates the transcript",
-                                    "Drops statements whose values the source never contained",
-                                    "Encrypts the transcript",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "The guard enforces the no-invention rule in code by checking statements against the normalised source.",
-                            },
-                            {
-                                "prompt": "Which rung of the evaluation ladder found the production-only identifier bug?",
-                                "options": [
-                                    "The prototype in a script",
-                                    "The unit tests",
-                                    "The real-route replay against the real database",
-                                    "The flip count",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "Only a replay against real storage exposed the failure that never appeared in mocks.",
+                                "prompt": 'Which rung of the evaluation ladder found the production-only identifier bug?',
+                                "options": ['The prototype in a script', 'The unit tests', 'The flip count', 'The real-route replay against the real database'],
+                                "correct_index": 3,
+                                "explanation": 'Only a replay against real storage exposed the failure that never appeared in mocks.',
                             },
                         ],
                     },
@@ -452,11 +412,11 @@ The step that caught the most important bug on our copilot was the last one. Rep
             ],
         },
         {
-            "title": "Module 3: Design Systems for Big Brands",
+            "title": 'Module 3: Design Systems for Big Brands',
             "lessons": [
                 {
-                    "title": "Derive tokens from the live source",
-                    "duration": "20 min",
+                    "title": 'Derive tokens from the live source',
+                    "duration": '20 min',
                     "body_md": """A large brand has a design system, a brand book and a legal team that cares about both. If you rebuild their look from memory or from a screenshot, you will be wrong in small ways that a brand manager sees in one second. The fix is a rule we hold hard: derive every design token from the live source, never from a note.
 
 ## Why memory fails
@@ -508,8 +468,8 @@ A brand book is one long scrolling page per brand plus one shared stylesheet. Th
 - Presenting a guessed logo as the client's own.""",
                 },
                 {
-                    "title": "Accessibility and interaction rules enterprise reviewers check",
-                    "duration": "22 min",
+                    "title": 'Accessibility and interaction rules enterprise reviewers check',
+                    "duration": '22 min',
                     "body_md": """Enterprise design review is not about taste. It is a checklist. Accessibility sits at the top of that checklist because it carries legal risk and because a large audience guarantees that someone relying on assistive technology will use your work. On the Rockefeller Center work, with 1.2M active users in 90 days, even a small interaction defect affects thousands of real people.
 
 ## The priority order
@@ -565,47 +525,32 @@ When a brand's signature accent colour fails contrast on white, you do not silen
 - Changing a brand colour without telling the client.
 - Hover-only interactions that do nothing on touch devices.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
                                 "prompt": "Which source is the most trustworthy for a client's current brand colours?",
-                                "options": [
-                                    "A memory note from last quarter",
-                                    "A live screenshot pixel sample",
-                                    "The client's old pitch deck",
-                                    "A competitor's website",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Only sampling what renders proves the tokens that users actually see.",
+                                "options": ['A live screenshot pixel sample', 'A memory note from last quarter', "The client's old pitch deck", "A competitor's website"],
+                                "correct_index": 0,
+                                "explanation": 'Only sampling what renders proves the tokens that users actually see.',
                             },
                             {
-                                "prompt": "Why does the shared brand book stylesheet contain no brand colours?",
-                                "options": [
-                                    "Colours are not allowed in CSS",
-                                    "So two brands cost one stylesheet and a token change does not force many rewrites",
-                                    "To make pages load slower",
-                                    "Because clients forbid it",
-                                ],
+                                "prompt": 'Why does the shared brand book stylesheet contain no brand colours?',
+                                "options": ['Colours are not allowed in CSS', 'So two brands cost one stylesheet and a token change does not force many rewrites', 'To make pages load slower', 'Because clients forbid it'],
                                 "correct_index": 1,
-                                "explanation": "Each page sets its own tokens, so the shared file stays brand-agnostic.",
+                                "explanation": 'Each page sets its own tokens, so the shared file stays brand-agnostic.',
                             },
                             {
-                                "prompt": "What is the minimum contrast ratio for normal text?",
-                                "options": ["2 to 1", "3 to 1", "4.5 to 1", "10 to 1"],
+                                "prompt": 'What is the minimum contrast ratio for normal text?',
+                                "options": ['2 to 1', '3 to 1', '4.5 to 1', '10 to 1'],
                                 "correct_index": 2,
-                                "explanation": "Normal text needs at least a 4.5 to 1 ratio.",
+                                "explanation": 'Normal text needs at least a 4.5 to 1 ratio.',
                             },
                             {
                                 "prompt": "A client's accent colour fails contrast on white. What do you do?",
-                                "options": [
-                                    "Change it silently",
-                                    "Ignore the rule",
-                                    "Propose an accessible text variant, keep the original for decoration, and document both",
-                                    "Remove the colour from the site",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "Make the decision visible to the client and record the rule in the brand book.",
+                                "options": ['Change it silently', 'Ignore the rule', 'Remove the colour from the site', 'Propose an accessible text variant, keep the original for decoration, and document both'],
+                                "correct_index": 3,
+                                "explanation": 'Make the decision visible to the client and record the rule in the brand book.',
                             },
                         ],
                     },
@@ -613,11 +558,11 @@ When a brand's signature accent colour fails contrast on white, you do not silen
             ],
         },
         {
-            "title": "Module 4: QA, Staging and Acceptance Recordings",
+            "title": 'Module 4: QA, Staging and Acceptance Recordings',
             "lessons": [
                 {
-                    "title": "Test layers and the merge gate",
-                    "duration": "20 min",
+                    "title": 'Test layers and the merge gate',
+                    "duration": '20 min',
                     "body_md": """A feature is not done when it renders. At enterprise level, done means a named person can see evidence that it works and that nothing else broke. The Development SOP turns that into a gate that every change passes before merge. This lesson covers the layers and the gate.
 
 ## Vertical slices, not horizontal batches
@@ -680,8 +625,8 @@ On a client system with a large audience, a defect that appears only in a browse
 - Calling a feature done because it renders.""",
                 },
                 {
-                    "title": "Merging safely: tech lead review and the deployment checklist",
-                    "duration": "22 min",
+                    "title": 'Merging safely: tech lead review and the deployment checklist',
+                    "duration": '22 min',
                     "body_md": """When several people and several automated agents work the same repository, a merge is a coordination act, not a mechanical one. Two failures keep repeating: a stale mental model of what is in production, and a silent clobber of someone else's change. Varritech guards against both with a tech lead review before any merge and a deployment checklist for any release.
 
 ## The tech lead review
@@ -736,8 +681,8 @@ On one client, a promotion pull request deleted the staging branch itself when i
 - Trusting ticket status over the code.""",
                 },
                 {
-                    "title": "Manual QA pages and honest acceptance recordings",
-                    "duration": "24 min",
+                    "title": 'Manual QA pages and honest acceptance recordings',
+                    "duration": '24 min',
                     "body_md": """Enterprise sponsors rarely run your code. They run your evidence. Two deliverables turn engineering work into evidence a non-engineer can check: a manual QA page and a set of acceptance recordings. Both rest on one rule: label what you did not do just as clearly as what you did.
 
 ## The manual QA page
@@ -792,52 +737,32 @@ A PARTIAL label in an index is a sign of a healthy process. It tells the sponsor
 - Recording against a mock and not saying so.
 - Publishing the credentials file next to the page.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "What makes a test a fake mirror?",
-                                "options": [
-                                    "It runs too slowly",
-                                    "It re-implements the logic it claims to test, so it would pass even if the feature were deleted",
-                                    "It uses a mock database",
-                                    "It has no assertions about the UI",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "A mirror test proves nothing because it does not fail when the real code breaks.",
+                                "prompt": 'What makes a test a fake mirror?',
+                                "options": ['It re-implements the logic it claims to test, so it would pass even if the feature were deleted', 'It runs too slowly', 'It uses a mock database', 'It has no assertions about the UI'],
+                                "correct_index": 0,
+                                "explanation": 'A mirror test proves nothing because it does not fail when the real code breaks.',
                             },
                             {
-                                "prompt": "What is the first step of the tech lead review before merging?",
-                                "options": [
-                                    "Merge and fix conflicts after",
-                                    "Fetch the remote and confirm the real deploy branch",
-                                    "Delete the old branch",
-                                    "Rewrite the tests",
-                                ],
+                                "prompt": 'What is the first step of the tech lead review before merging?',
+                                "options": ['Merge and fix conflicts after', 'Fetch the remote and confirm the real deploy branch', 'Delete the old branch', 'Rewrite the tests'],
                                 "correct_index": 1,
-                                "explanation": "You must read what is actually shipped on the real deploy branch before integrating.",
+                                "explanation": 'You must read what is actually shipped on the real deploy branch before integrating.',
                             },
                             {
-                                "prompt": "A flow could not be driven in a browser. What verdict goes on the QA page?",
-                                "options": [
-                                    "PASS",
-                                    "PENDING, with the reason stated",
-                                    "Omit the row",
-                                    "UNIT-VERIFIED regardless",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Never dress a pending item as a pass. State why it was not run.",
-                            },
-                            {
-                                "prompt": "In acceptance recordings, what does PARTIAL mean?",
-                                "options": [
-                                    "The video is incomplete",
-                                    "The feature failed",
-                                    "The build differs from the spec and the recording says how",
-                                    "The client has not approved it",
-                                ],
+                                "prompt": 'A flow could not be driven in a browser. What verdict goes on the QA page?',
+                                "options": ['PASS', 'Omit the row', 'PENDING, with the reason stated', 'UNIT-VERIFIED regardless'],
                                 "correct_index": 2,
-                                "explanation": "PARTIAL is an honest label for a difference between build and specification.",
+                                "explanation": 'Never dress a pending item as a pass. State why it was not run.',
+                            },
+                            {
+                                "prompt": 'In acceptance recordings, what does PARTIAL mean?',
+                                "options": ['The video is incomplete', 'The feature failed', 'The client has not approved it', 'The build differs from the spec and the recording says how'],
+                                "correct_index": 3,
+                                "explanation": 'PARTIAL is an honest label for a difference between build and specification.',
                             },
                         ],
                     },
@@ -845,11 +770,11 @@ A PARTIAL label in an index is a sign of a healthy process. It tells the sponsor
             ],
         },
         {
-            "title": "Module 5: Data and Security Posture",
+            "title": 'Module 5: Data and Security Posture',
             "lessons": [
                 {
-                    "title": "Secrets, approvals and client-safe actions",
-                    "duration": "20 min",
+                    "title": 'Secrets, approvals and client-safe actions',
+                    "duration": '20 min',
                     "body_md": """Your engineers will touch client systems, inboxes, ad accounts and production data. Enterprise security reviews ask one thing about that: who can do what, and who approved it. Our answer is a short set of rules from the Development SOP that make every outward action reviewable before it happens.
 
 ## Secrets and credentials
@@ -902,8 +827,8 @@ On the Mitchell Martin engagement, the standing rule is that the client provisio
 - Keeping credentials in a personal notes file.""",
                 },
                 {
-                    "title": "Incident response and takeover audits",
-                    "duration": "24 min",
+                    "title": 'Incident response and takeover audits',
+                    "duration": '24 min',
                     "body_md": """Two situations test an agency's security posture harder than any questionnaire: a live incident reported by a client, and an inherited codebase nobody understands. Both are won by the same habit, which is to look before you touch. This lesson covers our incident order and our audit method.
 
 ## Incident response: diagnose, repair, verify, report
@@ -956,52 +881,32 @@ A takeover audit once showed that a stale compiled file sat beside its source an
 - Reassuring without evidence.
 - Passing an audit lane's claim into the report unchecked.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "A client asks you to review a draft email. What does that authorise?",
-                                "options": [
-                                    "Sending the email",
-                                    "Showing the artifact for review only",
-                                    "Scheduling the email",
-                                    "Posting it publicly",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Review means show the artifact. It is not send approval.",
-                            },
-                            {
-                                "prompt": "A key is pasted into a chat. What is the right response?",
-                                "options": [
-                                    "Leave it, the chat is private",
-                                    "Move it to an ignored environment file now and flag it for rotation",
-                                    "Delete the chat only",
-                                    "Email it to the team for safekeeping",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "Chat transcripts leak, so secure the value and rotate it.",
-                            },
-                            {
-                                "prompt": "Why compare an affected record against several healthy users?",
-                                "options": [
-                                    "To find fields that differ from all controls, which are the true regression",
-                                    "To copy their data",
-                                    "To speed up the query",
-                                    "To avoid writing a report",
-                                ],
+                                "prompt": 'A client asks you to review a draft email. What does that authorise?',
+                                "options": ['Showing the artifact for review only', 'Sending the email', 'Scheduling the email', 'Posting it publicly'],
                                 "correct_index": 0,
-                                "explanation": "Cohort comparison separates regression from normal variation and doubles as proof of data safety.",
+                                "explanation": 'Review means show the artifact. It is not send approval.',
                             },
                             {
-                                "prompt": "What comes first in an incident report to a non-technical client?",
-                                "options": [
-                                    "The code diff",
-                                    "The root cause mechanism",
-                                    "The answer to whether their data is safe, with evidence",
-                                    "The vendor responsible",
-                                ],
+                                "prompt": 'A key is pasted into a chat. What is the right response?',
+                                "options": ['Leave it, the chat is private', 'Move it to an ignored environment file now and flag it for rotation', 'Delete the chat only', 'Email it to the team for safekeeping'],
+                                "correct_index": 1,
+                                "explanation": 'Chat transcripts leak, so secure the value and rotate it.',
+                            },
+                            {
+                                "prompt": 'Why compare an affected record against several healthy users?',
+                                "options": ['To copy their data', 'To speed up the query', 'To find fields that differ from all controls, which are the true regression', 'To avoid writing a report'],
                                 "correct_index": 2,
-                                "explanation": "Answer the data-safety fear first, under its own heading, before any mechanism.",
+                                "explanation": 'Cohort comparison separates regression from normal variation and doubles as proof of data safety.',
+                            },
+                            {
+                                "prompt": 'What comes first in an incident report to a non-technical client?',
+                                "options": ['The code diff', 'The root cause mechanism', 'The vendor responsible', 'The answer to whether their data is safe, with evidence'],
+                                "correct_index": 3,
+                                "explanation": 'Answer the data-safety fear first, under its own heading, before any mechanism.',
                             },
                         ],
                     },

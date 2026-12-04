@@ -2,29 +2,29 @@
 # Framework: David C. Baker, The Business of Expertise. Facts: enterprise-proof manifest + Varritech memory.
 
 COURSE = {
-    "slug": "position-for-enterprise",
-    "title": "Position for Enterprise",
-    "subtitle": "Become the provable specialist an enterprise buyer shortlists, using David C. Baker's expertise framework and Varritech as the worked example",
-    "category": "Business",
-    "badge": "Enterprise Track",
-    "badge_color": "purple",
-    "level": "Advanced",
-    "level_color": "purple",
-    "instructor": "Cristiano Varriale",
-    "initials": "CV",
-    "duration": "4h",
-    "price": None,
-    "cta_label": "Start Course",
-    "cta_color": "green",
-    "sort_order": 23,
-    "published": True,
+    'slug': 'position-for-enterprise',
+    'title': 'Position for Enterprise',
+    'subtitle': "Become the provable specialist an enterprise buyer shortlists, using David C. Baker's expertise framework and Varritech as the worked example",
+    'category': 'Business',
+    'badge': 'Enterprise Track',
+    'badge_color': 'purple',
+    'level': 'Advanced',
+    'level_color': 'purple',
+    'instructor': 'Cristiano Varriale',
+    'initials': 'CV',
+    'duration': '4h',
+    'price': None,
+    'cta_label': 'Start Course',
+    'cta_color': 'green',
+    'sort_order': 23,
+    'published': True,
     "modules": [
         {
-            "title": "Module 1: Specialist or Invisible",
+            "title": 'Module 1: Specialist or Invisible',
             "lessons": [
                 {
-                    "title": "The generalist tax in enterprise buying",
-                    "duration": "18 min",
+                    "title": 'The generalist tax in enterprise buying',
+                    "duration": '18 min',
                     "body_md": """Enterprise buyers do not hire the best agency. They hire the agency that is easiest to defend. If the person who picks you gets asked why, they need one clean sentence. A generalist cannot give them that sentence.
 
 David C. Baker, in The Business of Expertise, makes a simple argument: clients pay a premium for specific expertise, and they struggle to pay one for a broad menu. The more you list, the less each item is believed. This lesson shows what that costs you in an enterprise deal.
@@ -76,8 +76,8 @@ On 2026-11-30 the decision was made to narrow: custom AI built for recruiting fi
 - Assuming enterprise buyers want a one-stop shop. They want a firm they can defend, and one-stop is rarely defensible.""",
                 },
                 {
-                    "title": "Provable vertical or provable expertise: pick one",
-                    "duration": "20 min",
+                    "title": 'Provable vertical or provable expertise: pick one',
+                    "duration": '20 min',
                     "body_md": """Being narrow does not mean being small. Baker's point is that expertise has to be both specific and believable. You can be narrow in two directions: a vertical (who you serve) or a discipline (what you are unusually good at). The word that matters is provable.
 
 ## The two ways to be narrow
@@ -128,8 +128,8 @@ One named client in a niche is enough to start, as long as you describe it hones
 - Hiding the vertical on your site because you fear losing other work. You will lose some. That is the cost of the premium.""",
                 },
                 {
-                    "title": "Saying no: the discipline behind the position",
-                    "duration": "18 min",
+                    "title": 'Saying no: the discipline behind the position',
+                    "duration": '18 min',
                     "body_md": """A position is not a sentence on your website. It is a pattern in what you accept and what you decline. If you write a narrow line but take every request, buyers see through it within one conversation.
 
 Baker is direct about this. Specialization is a decision to leave money on the table in the short term. You have to build a simple filter so that decision is made by a rule, not by your mood on a slow month.
@@ -178,52 +178,32 @@ Thanks for thinking of us. We build custom AI for recruiting firms and marketing
 - Never reviewing what you decline. The log is market research.
 - Treating a niche change as a failure. Positions get sharper over time, and that is progress.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Why does a generalist agency struggle in enterprise buying?",
-                                "options": [
-                                    "The buyer cannot easily defend choosing a firm with no clear specialty",
-                                    "Generalists are always more expensive",
-                                    "Enterprise companies refuse to hire agencies",
-                                    "Generalists cannot get through procurement",
-                                ],
+                                "prompt": 'Why does a generalist agency struggle in enterprise buying?',
+                                "options": ['The buyer cannot easily defend choosing a firm with no clear specialty', 'Generalists are always more expensive', 'Enterprise companies refuse to hire agencies', 'Generalists cannot get through procurement'],
                                 "correct_index": 0,
-                                "explanation": "The buyer is managing risk and needs one clean sentence to defend the choice. A broad menu does not give them one.",
+                                "explanation": 'The buyer is managing risk and needs one clean sentence to defend the choice. A broad menu does not give them one.',
                             },
                             {
-                                "prompt": "Which statement describes a provable niche?",
-                                "options": [
-                                    "The niche is growing fast according to analysts",
-                                    "You can point to named clients and results in it that a stranger could check",
-                                    "You enjoy the topic",
-                                    "Your competitors ignore it",
-                                ],
+                                "prompt": 'Which statement describes a provable niche?',
+                                "options": ['The niche is growing fast according to analysts', 'You can point to named clients and results in it that a stranger could check', 'You enjoy the topic', 'Your competitors ignore it'],
                                 "correct_index": 1,
-                                "explanation": "Provable means there is evidence outside your own claims, such as named clients and a result that is yours.",
+                                "explanation": 'Provable means there is evidence outside your own claims, such as named clients and a result that is yours.',
                             },
                             {
-                                "prompt": "What combination do enterprise buyers respond to best?",
-                                "options": [
-                                    "A broad vertical and a broad discipline",
-                                    "A discipline with no vertical",
-                                    "A vertical with no discipline",
-                                    "A vertical together with a specific discipline",
-                                ],
-                                "correct_index": 3,
-                                "explanation": "A vertical lowers the risk of misunderstanding their business and a discipline lowers the risk of weak execution.",
-                            },
-                            {
-                                "prompt": "In the three-bucket filter, what do you do with an off-position request?",
-                                "options": [
-                                    "Accept it at a higher price",
-                                    "Accept it for the cash",
-                                    "Refer it out politely every time",
-                                    "Ignore it without replying",
-                                ],
+                                "prompt": 'What combination do enterprise buyers respond to best?',
+                                "options": ['A broad vertical and a broad discipline', 'A discipline with no vertical', 'A vertical together with a specific discipline', 'A vertical with no discipline'],
                                 "correct_index": 2,
-                                "explanation": "A position only holds if you decline work that fits neither the vertical nor the discipline, and a kind referral protects the relationship.",
+                                "explanation": 'A vertical lowers the risk of misunderstanding their business and a discipline lowers the risk of weak execution.',
+                            },
+                            {
+                                "prompt": 'In the three-bucket filter, what do you do with an off-position request?',
+                                "options": ['Accept it at a higher price', 'Accept it for the cash', 'Ignore it without replying', 'Refer it out politely every time'],
+                                "correct_index": 3,
+                                "explanation": 'A position only holds if you decline work that fits neither the vertical nor the discipline, and a kind referral protects the relationship.',
                             },
                         ],
                     },
@@ -231,11 +211,11 @@ Thanks for thinking of us. We build custom AI for recruiting firms and marketing
             ],
         },
         {
-            "title": "Module 2: Proof from Named Logos",
+            "title": 'Module 2: Proof from Named Logos',
             "lessons": [
                 {
-                    "title": "What counts as proof to an enterprise buyer",
-                    "duration": "18 min",
+                    "title": 'What counts as proof to an enterprise buyer',
+                    "duration": '18 min',
                     "body_md": """Claims are cheap and buyers know it. A sentence like we deliver results for our clients moves nobody. A named company with a number a stranger can check moves a committee.
 
 This lesson separates three levels of evidence so you know which to lead with and which to leave out.
@@ -295,8 +275,8 @@ Notice what is not in the table. The funding claims do not say the product cause
 - Using a named logo in paid ads before checking you are allowed to.""",
                 },
                 {
-                    "title": "Build a proof library you can reuse",
-                    "duration": "20 min",
+                    "title": 'Build a proof library you can reuse',
+                    "duration": '20 min',
                     "body_md": """Most agencies rebuild proof from scratch for every proposal. That wastes hours and produces inconsistent claims. A proof library is one folder and one file that every deck, page and email draws from.
 
 ## What goes in the library
@@ -346,8 +326,8 @@ Set a quarterly review. Re-pull analytics screenshots, update follower counts an
 - Storing contact details for references without their consent.""",
                 },
                 {
-                    "title": "Match the proof to the buyer",
-                    "duration": "18 min",
+                    "title": 'Match the proof to the buyer',
+                    "duration": '18 min',
                     "body_md": """A big number is not always the right number. A buyer cares about proof that looks like their situation. A recruiting firm CEO and a design agency owner can see the same case and read it differently. Proof must be matched, not just displayed.
 
 ## The match test
@@ -403,52 +383,32 @@ Notice that a staffing buyer is not shown the funding numbers first. A funding r
 - Promising the same result to a different type of client.
 - Ignoring the gap cells so you never win the missing proof.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Which of these is the strongest level of proof?",
-                                "options": [
-                                    "A named company with a sourced number and a time window",
-                                    "A general statement that you are experts",
-                                    "A described case without a name",
-                                    "A testimonial you cannot show",
-                                ],
+                                "prompt": 'Which of these is the strongest level of proof?',
+                                "options": ['A named company with a sourced number and a time window', 'A general statement that you are experts', 'A described case without a name', 'A testimonial you cannot show'],
                                 "correct_index": 0,
-                                "explanation": "Named, checkable proof lets a stranger verify the claim in under a minute.",
+                                "explanation": 'Named, checkable proof lets a stranger verify the claim in under a minute.',
                             },
                             {
-                                "prompt": "Why does a proof library hold one claims file as the source of truth?",
-                                "options": [
-                                    "It looks more organised",
-                                    "Every deck, page and email then uses the same wording, so claims do not drift",
-                                    "It removes the need for sources",
-                                    "It lets salespeople adjust numbers per deal",
-                                ],
+                                "prompt": 'Why does a proof library hold one claims file as the source of truth?',
+                                "options": ['It looks more organised', 'Every deck, page and email then uses the same wording, so claims do not drift', 'It removes the need for sources', 'It lets salespeople adjust numbers per deal'],
                                 "correct_index": 1,
-                                "explanation": "A single source prevents each deck from holding a slightly different version of a claim.",
+                                "explanation": 'A single source prevents each deck from holding a slightly different version of a claim.',
                             },
                             {
                                 "prompt": "For a staffing buyer, which case is the best lead from Varritech's library?",
-                                "options": [
-                                    "Go Disco funding",
-                                    "Plentiful pantry reservations",
-                                    "Mitchell Martin and the Gene sales-call copilot",
-                                    "Quinn user growth",
-                                ],
+                                "options": ['Go Disco funding', 'Plentiful pantry reservations', 'Mitchell Martin and the Gene sales-call copilot', 'Quinn user growth'],
                                 "correct_index": 2,
                                 "explanation": "Mitchell Martin matches the industry and the sales-call problem. The other cases do not match the buyer's situation as closely.",
                             },
                             {
-                                "prompt": "How many of the three match dimensions (industry, scale, problem) should a case meet before you lead with it?",
-                                "options": [
-                                    "None, if the number is large",
-                                    "All three or the case is useless",
-                                    "At least one, and ignore the rest",
-                                    "At least two, and say so honestly if you have only one",
-                                ],
+                                "prompt": 'How many of the three match dimensions (industry, scale, problem) should a case meet before you lead with it?',
+                                "options": ['None, if the number is large', 'All three or the case is useless', 'At least one, and ignore the rest', 'At least two, and say so honestly if you have only one'],
                                 "correct_index": 3,
-                                "explanation": "Two of three is a workable match. With only one, you explain the link and avoid overclaiming.",
+                                "explanation": 'Two of three is a workable match. With only one, you explain the link and avoid overclaiming.',
                             },
                         ],
                     },
@@ -456,11 +416,11 @@ Notice that a staffing buyer is not shown the funding numbers first. A funding r
             ],
         },
         {
-            "title": "Module 3: The One-Line Positioning Test",
+            "title": 'Module 3: The One-Line Positioning Test',
             "lessons": [
                 {
-                    "title": "Write the one line",
-                    "duration": "20 min",
+                    "title": 'Write the one line',
+                    "duration": '20 min',
                     "body_md": """A position that cannot be said in one line will not travel. Your clients, your referrers and your own team need to repeat it without notes. This lesson gives you a sentence structure and a drafting method.
 
 ## The structure
@@ -515,8 +475,8 @@ Do not promise an earnings result in the line. The line names the buyer, the bui
 - Promising a revenue result in the line itself.""",
                 },
                 {
-                    "title": "Stress-test the line before you publish",
-                    "duration": "18 min",
+                    "title": 'Stress-test the line before you publish',
+                    "duration": '18 min',
                     "body_md": """A line that looks good to you can fail the moment a stranger reads it. Baker's work stresses that positioning is checked by the market, not by the team. These three tests take a week and save months.
 
 ## The three tests
@@ -563,52 +523,32 @@ If strangers describe the wrong buyer, the buyer blank is too vague. If clients 
 - Treating the test as a one-time event instead of a yearly review.
 - Publishing before the competitor swap, then discovering you sound like everyone else.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "What are the three blanks in the one-line positioning template?",
-                                "options": [
-                                    "Price, timeline and location",
-                                    "Specific buyer, specific outcome and specific method",
-                                    "Service, tool and team size",
-                                    "Industry, awards and years of experience",
-                                ],
-                                "correct_index": 1,
-                                "explanation": "The line names who it is for, what they get and how you make that believable.",
-                            },
-                            {
-                                "prompt": "What does a pass look like on the competitor swap test?",
-                                "options": [
-                                    "Competitors cannot say the same line without it becoming odd or false",
-                                    "Competitors say something similar",
-                                    "Your name is the longest in the sentence",
-                                    "Competitors do not have a website",
-                                ],
+                                "prompt": 'What are the three blanks in the one-line positioning template?',
+                                "options": ['Specific buyer, specific outcome and specific method', 'Price, timeline and location', 'Service, tool and team size', 'Industry, awards and years of experience'],
                                 "correct_index": 0,
-                                "explanation": "If a competitor could say your line unchanged, it is not a position yet.",
+                                "explanation": 'The line names who it is for, what they get and how you make that believable.',
                             },
                             {
-                                "prompt": "Why should the stranger test use people outside your network?",
-                                "options": [
-                                    "They are cheaper to recruit",
-                                    "They will be more polite",
-                                    "They are more likely to buy",
-                                    "Your team and friends already know the answer and cannot read the line cold",
-                                ],
-                                "correct_index": 3,
-                                "explanation": "A cold read shows what the market understands, not what insiders already know.",
-                            },
-                            {
-                                "prompt": "Where should results claims such as earnings numbers sit relative to the line?",
-                                "options": [
-                                    "Inside the line",
-                                    "In the proof layer below the line, with sources",
-                                    "In the footer only",
-                                    "Nowhere at all",
-                                ],
+                                "prompt": 'What does a pass look like on the competitor swap test?',
+                                "options": ['Competitors say something similar', 'Competitors cannot say the same line without it becoming odd or false', 'Your name is the longest in the sentence', 'Competitors do not have a website'],
                                 "correct_index": 1,
-                                "explanation": "The line names the buyer, build and method. Results belong in proof with sources, one layer down.",
+                                "explanation": 'If a competitor could say your line unchanged, it is not a position yet.',
+                            },
+                            {
+                                "prompt": 'Why should the stranger test use people outside your network?',
+                                "options": ['They are cheaper to recruit', 'They will be more polite', 'Your team and friends already know the answer and cannot read the line cold', 'They are more likely to buy'],
+                                "correct_index": 2,
+                                "explanation": 'A cold read shows what the market understands, not what insiders already know.',
+                            },
+                            {
+                                "prompt": 'Where should results claims such as earnings numbers sit relative to the line?',
+                                "options": ['Inside the line', 'In the footer only', 'Nowhere at all', 'In the proof layer below the line, with sources'],
+                                "correct_index": 3,
+                                "explanation": 'The line names the buyer, build and method. Results belong in proof with sources, one layer down.',
                             },
                         ],
                     },
@@ -616,11 +556,11 @@ If strangers describe the wrong buyer, the buyer blank is too vague. If clients 
             ],
         },
         {
-            "title": "Module 4: Price Premium from Narrowness",
+            "title": 'Module 4: Price Premium from Narrowness',
             "lessons": [
                 {
-                    "title": "Why narrow earns more",
-                    "duration": "18 min",
+                    "title": 'Why narrow earns more',
+                    "duration": '18 min',
                     "body_md": """Pricing follows position. A generalist is compared on cost because nothing else is comparable. A specialist is compared on risk, and the less risky choice can cost more. This is Baker's most useful idea for your fee schedule.
 
 ## The three sources of premium
@@ -672,8 +612,8 @@ Contrast that with selling hours. An hourly rate rewards slow delivery and invit
 - Assuming the premium appears the day you narrow. It builds as proof builds.""",
                 },
                 {
-                    "title": "Set specialist prices and the escalator",
-                    "duration": "20 min",
+                    "title": 'Set specialist prices and the escalator',
+                    "duration": '20 min',
                     "body_md": """Once you are narrow, your pricing structure should signal it. A clear, dated price ladder tells the buyer that your work is a product with a real schedule, not a favour that depends on how the call went.
 
 ## Three pricing rules for specialists
@@ -733,8 +673,8 @@ Varritech's standing approach is to sell the menu of packaged offers, not to wri
 - Forgetting that custom work must sit above the standard price.""",
                 },
                 {
-                    "title": "Defend the premium in the room",
-                    "duration": "18 min",
+                    "title": 'Defend the premium in the room',
+                    "duration": '18 min',
                     "body_md": """A premium can be won in marketing and lost in a meeting. When a buyer pushes on price, a generalist discounts. A specialist explains what the buyer is paying for. This lesson gives you language and a method.
 
 ## Why buyers push
@@ -791,52 +731,32 @@ That is the pattern. Change when and how the money moves, not the amount, and th
 - Negotiating with someone who cannot approve the deal.
 - Confusing a procurement reflex with a real budget limit.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
-                                "prompt": "Why can a specialist charge more than a generalist for similar work?",
-                                "options": [
-                                    "Specialists work more hours",
-                                    "Specialists have better offices",
-                                    "The buyer sees lower risk, effort and time to a more certain outcome",
-                                    "Specialists avoid contracts",
-                                ],
-                                "correct_index": 2,
-                                "explanation": "The premium comes from reduced risk, reduced effort and reduced time, not from extra hours.",
-                            },
-                            {
-                                "prompt": "In the Varritech proposal ladder with a $10,000 list price, what is the Week 2 price?",
-                                "options": [
-                                    "$12,100",
-                                    "$9,000",
-                                    "$11,000",
-                                    "$13,310",
-                                ],
+                                "prompt": 'Why can a specialist charge more than a generalist for similar work?',
+                                "options": ['The buyer sees lower risk, effort and time to a more certain outcome', 'Specialists work more hours', 'Specialists have better offices', 'Specialists avoid contracts'],
                                 "correct_index": 0,
-                                "explanation": "The first 24 hours are $9,000, Week 1 is $11,000, Week 2 is $12,100, and reopening a closed proposal costs $13,310.",
+                                "explanation": 'The premium comes from reduced risk, reduced effort and reduced time, not from extra hours.',
                             },
                             {
-                                "prompt": "When a buyer asks for a lower price, what is the recommended response?",
-                                "options": [
-                                    "Cut the price immediately to keep the deal",
-                                    "Offer a smaller scope or a different payment structure instead of a bare discount",
-                                    "End the conversation",
-                                    "Send a longer proposal",
-                                ],
+                                "prompt": 'In the Varritech proposal ladder with a $10,000 list price, what is the Week 2 price?',
+                                "options": ['$9,000', '$12,100', '$11,000', '$13,310'],
                                 "correct_index": 1,
-                                "explanation": "Change scope or structure so the position stays intact. A discount on the same scope teaches the buyer your price is negotiable.",
+                                "explanation": 'The first 24 hours are $9,000, Week 1 is $11,000, Week 2 is $12,100, and reopening a closed proposal costs $13,310.',
                             },
                             {
-                                "prompt": "What makes a dated price ladder legitimate?",
-                                "options": [
-                                    "Saying that spots are filling up",
-                                    "Keeping the schedule private",
-                                    "The dates and price moves are real, visible to the client and enforced",
-                                    "Extending it whenever the buyer asks",
-                                ],
+                                "prompt": 'When a buyer asks for a lower price, what is the recommended response?',
+                                "options": ['Cut the price immediately to keep the deal', 'End the conversation', 'Offer a smaller scope or a different payment structure instead of a bare discount', 'Send a longer proposal'],
                                 "correct_index": 2,
-                                "explanation": "A ladder is honest only when it is a real time schedule that you show and keep.",
+                                "explanation": 'Change scope or structure so the position stays intact. A discount on the same scope teaches the buyer your price is negotiable.',
+                            },
+                            {
+                                "prompt": 'What makes a dated price ladder legitimate?',
+                                "options": ['Saying that spots are filling up', 'Keeping the schedule private', 'Extending it whenever the buyer asks', 'The dates and price moves are real, visible to the client and enforced'],
+                                "correct_index": 3,
+                                "explanation": 'A ladder is honest only when it is a real time schedule that you show and keep.',
                             },
                         ],
                     },
@@ -844,11 +764,11 @@ That is the pattern. Change when and how the money moves, not the amount, and th
             ],
         },
         {
-            "title": "Module 5: Apply It to Your Agency",
+            "title": 'Module 5: Apply It to Your Agency',
             "lessons": [
                 {
                     "title": "Case study: Varritech's own positioning",
-                    "duration": "22 min",
+                    "duration": '22 min',
                     "body_md": """This lesson walks through a real positioning decision from start to finish, using the steps from the earlier modules. The case is Varritech's own move on 2026-11-30.
 
 ## The starting point
@@ -904,8 +824,8 @@ When the lines go into outreach, the copy cannot imply results that are not in t
 - Forgetting to write down the open questions.""",
                 },
                 {
-                    "title": "Your positioning worksheet",
-                    "duration": "24 min",
+                    "title": 'Your positioning worksheet',
+                    "duration": '24 min',
                     "body_md": """You now have every piece. This lesson turns them into one worksheet you can complete in an afternoon and test within a week. Work through it with your own agency's data.
 
 ## Complete the worksheet
@@ -970,52 +890,32 @@ You can explain your agency in one breath. Your proof library supports each word
 - Making the position so narrow that the market is too small.
 - Leaving the ninety-day review off the calendar.""",
                     "quiz": {
-                        "title": "Knowledge Check",
+                        "title": 'Knowledge Check',
                         "pass_pct": 70,
                         "questions": [
                             {
                                 "prompt": "What was the first step in Varritech's 2026-11-30 positioning decision?",
-                                "options": [
-                                    "Writing a new logo",
-                                    "Buying more advertising",
-                                    "Hiring a sales team",
-                                    "Looking at who was already paying: established firms buying AI systems built and run for them",
-                                ],
-                                "correct_index": 3,
-                                "explanation": "The decision started from evidence about who was paying, not from brainstorming.",
+                                "options": ['Looking at who was already paying: established firms buying AI systems built and run for them', 'Writing a new logo', 'Buying more advertising', 'Hiring a sales team'],
+                                "correct_index": 0,
+                                "explanation": 'The decision started from evidence about who was paying, not from brainstorming.',
                             },
                             {
                                 "prompt": "Which pair names Varritech's two vertical lines?",
-                                "options": [
-                                    "Varritech for Recruiting and Varritech for Marketing Agencies",
-                                    "Varritech for Retail and Varritech for Finance",
-                                    "Varritech for Startups and Varritech for Schools",
-                                    "Varritech Studio and Varritech Labs",
-                                ],
-                                "correct_index": 0,
-                                "explanation": "The two named lines are one per vertical, each pairing a vertical with custom AI builds.",
-                            },
-                            {
-                                "prompt": "In the case study, what stayed open after the position was set?",
-                                "options": [
-                                    "The company name",
-                                    "The specific offer, which was not yet chosen",
-                                    "The two verticals",
-                                    "The proof library",
-                                ],
+                                "options": ['Varritech for Retail and Varritech for Finance', 'Varritech for Recruiting and Varritech for Marketing Agencies', 'Varritech for Startups and Varritech for Schools', 'Varritech Studio and Varritech Labs'],
                                 "correct_index": 1,
-                                "explanation": "A position can come before the final offer. The offer is built in the next course.",
+                                "explanation": 'The two named lines are one per vertical, each pairing a vertical with custom AI builds.',
                             },
                             {
-                                "prompt": "What should you do with market keyword data when writing outreach?",
-                                "options": [
-                                    "Present it as proof of your results",
-                                    "Quote search volumes as client outcomes",
-                                    "Use it to judge demand, but keep claims limited to what is in your proof library",
-                                    "Ignore it completely",
-                                ],
+                                "prompt": 'In the case study, what stayed open after the position was set?',
+                                "options": ['The company name', 'The two verticals', 'The specific offer, which was not yet chosen', 'The proof library'],
                                 "correct_index": 2,
-                                "explanation": "Market data shows demand. It does not prove that you delivered results, so claims stay inside the proof library.",
+                                "explanation": 'A position can come before the final offer. The offer is built in the next course.',
+                            },
+                            {
+                                "prompt": 'What should you do with market keyword data when writing outreach?',
+                                "options": ['Present it as proof of your results', 'Quote search volumes as client outcomes', 'Ignore it completely', 'Use it to judge demand, but keep claims limited to what is in your proof library'],
+                                "correct_index": 3,
+                                "explanation": 'Market data shows demand. It does not prove that you delivered results, so claims stay inside the proof library.',
                             },
                         ],
                     },
